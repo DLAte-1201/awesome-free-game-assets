@@ -62,6 +62,7 @@
   .lic { padding:2px 7px; border:1px solid; font-family:Silkscreen, monospace; }
   footer { text-align:center; color:var(--muted); font-size:13px; padding:30px 20px; border-top:2px solid var(--line); }
   .empty { color:var(--muted); padding:40px 0; text-align:center; }
+  footer a { color:inherit; }
 </style>
 </head>
 <body>
@@ -88,12 +89,13 @@
   <div class="grid" id="grid"></div>
 </main>
 <footer>Links go to the creators' own pages. Licenses change, so the creator's page is the final word.
-  This site hosts no asset files.</footer>
+  This site hosts no asset files.
+  <br>Building with an AI agent? Give it <a href="llms.txt">llms.txt</a>.</footer>
 <script>
 const LIC = [
   ["All licenses", () => true],
   ["CC0", (l) => l.startsWith("CC0")],
-  ["Commercial OK", (l) => /^(CC0|CC BY|CC BY-SA, credit required|Free, no redistribution|CC0 or CC BY, per model)$/.test(l)],
+  ["Commercial OK", (l, a) => a.commercial === true],
   ["CC BY", (l) => l.startsWith("CC BY")],
 ];
 const color = (l) => l.startsWith("CC0") ? "var(--cc0)" : l.startsWith("CC BY") ? "var(--by)"
@@ -124,9 +126,15 @@ function render() {
   const cats = ["All", ...new Set(all.map((a) => a.category))];
   fill(document.getElementById("cats"), cats.map((c) => c === "All" ? "All categories" : short(c)), cats.indexOf(cat), (i) => { cat = cats[i]; render(); });
   fill(document.getElementById("lics"), LIC.map((x) => x[0]), lic, (i) => { lic = i; render(); });
-  const q = query.toLowerCase();
-  const list = all.filter((a) => (cat === "All" || a.category === cat) && LIC[lic][1](a.license)
-    && (!q || `${a.name} ${a.what} ${a.category}`.toLowerCase().includes(q)));
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = all.filter((a) => (cat === "All" || a.category === cat) && LIC[lic][1](a.license, a)
+    && words.every((w) => `${a.name} ${a.what} ${a.category}`.toLowerCase().includes(w)));
+  // Keep the filters in the address, so a search can be shared or bookmarked.
+  const p = new URLSearchParams();
+  if (query) p.set("q", query);
+  if (cat !== "All") p.set("category", cat);
+  if (lic) p.set("license", LIC[lic][0]);
+  history.replaceState(null, "", p.size ? `?${p}` : location.pathname);
   document.getElementById("count").textContent = `${list.length} of ${all.length} assets`;
   document.getElementById("grid").innerHTML = list.length ? list.map((a) => `
     <a class="card" href="${esc(a.url)}" target="_blank" rel="noopener">
@@ -148,6 +156,11 @@ document.getElementById("q").addEventListener("input", (e) => {
 });
 fetch("assets.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
   all = d;
+  const p = new URLSearchParams(location.search);
+  query = p.get("q") || "";
+  document.getElementById("q").value = query;
+  if (all.some((a) => a.category === p.get("category"))) cat = p.get("category");
+  lic = Math.max(0, LIC.findIndex((x) => x[0] === p.get("license")));
   render();
 });
 </script>
