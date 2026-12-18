@@ -182,6 +182,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Tiny Nin](https://churrogelato.itch.io/tiny-nin) | Small animated platformer pixel ninja | CC BY |
 | [Top-Down Prototype Character (Snoblin)](https://snoblin.itch.io/top-down-prototype-character-free) | 4-directional pixel hero base for RPG prototyping | Check page |
 | [Tradefolk: 32 Townsfolk NPCs](https://hopefulsham.itch.io/tradefolk) | 32 top down 16x16 townsfolk NPCs with portraits | Check page |
+| [Liberated Pixel Cup](https://lpc.opengameart.org) | Large shared set of top down RPG characters, tiles and items in one style | CC BY-SA, credit required |
 
 ## 2D tilesets and environments
 
@@ -421,6 +422,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [SFU Motion Capture Database](https://mocap.cs.sfu.ca) | Academic human and martial arts motion capture data | Free, non-commercial |
 | [Smithsonian 3D Digitization](https://3d.si.edu) | Photogrammetry 3D scans of museum artifacts, fossils and specimens | Check page |
 | [Stark Crafts](https://starkcrafts.itch.io) | PS1-style dark fantasy horror, forest and dungeon 3D packs | Check page |
+| [The Base Mesh](https://www.thebasemesh.com) | Clean base meshes of people, animals, props and vehicles | CC0 |
 | [The Fool's Foundry](https://the-fools-foundry.itch.io) | Modular low poly medieval tavern and village kits | CC0 |
 | [Tiny Treats](https://tinytreats.itch.io) | Stylized low poly interiors, furniture, cafes and food props | Check page |
 | [To.ony](https://to-ony.itch.io) | Stylized 3D western town, tree and nature environment packs | Check page |
@@ -462,6 +464,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [TextureCan](https://www.texturecan.com) | Seamless 4K PBR materials and procedural textures | Check page |
 | [Textures.com](https://www.textures.com) | Large PBR and photo texture library with free daily credits | Check page |
 | [Yughues (Nobiax) on OpenGameArt](https://opengameart.org/users/yughues) | Large archive of seamless PBR surface textures and 3D foliage | Check page |
+| [3DTexel](https://3dtexel.com/free-library/) | Handmade PBR materials, HDRIs, decals and models | CC0 |
+| [CC0 Materials](https://cc0materials.com) | PBR textures up to 4K with OpenGL and DirectX normal maps | CC0 |
 
 ## Sound effects
 
@@ -557,6 +561,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [VOiD1 Gaming HALFTONE SFX Pack Lite](https://void1gaming.itch.io/halftone-sound-effects-pack-lite) | Retro arcade, UI, weapon and pickup sound effects | Free, no redistribution |
 | [Wikimedia Commons Sound Effects](https://commons.wikimedia.org/wiki/Category:Sound_effects) | Openly licensed sound effects uploaded by the Wikimedia community | Varies |
 | [Zombies Sound Pack](https://opengameart.org/content/zombies-sound-pack) | Zombie groans, bites and vocalizations by artisticdude | CC0 |
+| [Signature Sounds](https://signaturesounds.org) | 50+ sound packs: foley, impacts, ambience and more | CC0 |
 
 ## Music
 
