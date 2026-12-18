@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;width:1280px;height:640px;overflow:hidden;background:#120e1f;font-family:Inter,sans-serif}
+  .wrap{display:grid;grid-template-columns:560px 1fr;height:100%;
+        background:radial-gradient(ellipse at 20% 10%,#2b1f4d 0%,#120e1f 65%)}
+  .left{padding:70px 40px 60px 64px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+  h1{font-family:Silkscreen,monospace;font-weight:400;font-size:64px;line-height:1.05;margin:0;color:#ffcd4a;
+     text-shadow:5px 5px 0 #6b3fd1}
+  p{margin:0;color:#c9bfe8;font-size:24px;line-height:1.4}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{font-family:Silkscreen,monospace;font-size:15px;padding:6px 10px;border:2px solid #4fd88a;color:#4fd88a}
+  .tags span.b{border-color:#5aa8ff;color:#5aa8ff}.tags span.c{border-color:#ffb340;color:#ffb340}
+  .url{font-family:Silkscreen,monospace;color:#a89dc8;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:10px;padding:26px 26px 26px 0;
+        transform:rotate(-4deg) scale(1.12);transform-origin:center}
+  .grid div{background:#0c0915 center/cover no-repeat;border:3px solid #2e2547;image-rendering:pixelated}
+</style></head><body><div class="wrap">
+  <div class="left">
+    <h1>Free Game Assets</h1>
+    <p>Hand-checked sprites, tilesets, 3D, sound, music and fonts. Every pack shows its license.</p>
+    <div class="tags"><span>CC0</span><span class="b">CC BY</span><span class="c">Commercial OK</span></div>
+    <div class="url">github.com/loocnguyn/awesome-free-game-assets</div>
+  </div>
+  <div class="grid" id="g"></div>
+</div>
+<script>
+const imgs = IMAGES;
+document.getElementById("g").innerHTML = imgs.map(u => `<div style="background-image:url('${u}')"></div>`).join("");
+</script></body></html>
