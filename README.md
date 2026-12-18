@@ -102,22 +102,18 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Free Robot Warfare Pack](https://mattwalkden.itch.io/free-robot-warfare-pack) | Animated robots, mechs and projectiles | CC0 |
 | [Universal LPC Character Generator](https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator/) | Build your own RPG character sheet in the browser | CC BY-SA, credit required |
 | [2-Bit Doodle People (Buch)](https://opengameart.org/content/2-bit-doodle-people) | Retro 4-color pixel characters | CC0 |
-| [2D Characters - Casual Monsters](https://layerlab.itch.io/2d-characters-casual-monsters) | Cartoon vector monster characters | Free, no redistribution |
 | [2D Top-Down Character Template (Zegley)](https://zegley.itch.io/2d-pixel-art-top-down-character-template) | 3/4 view animated pixel character base template | Free, no redistribution |
 | [Animated Character Pack (Szadi art)](https://szadiart.itch.io/animated-character-pack) | Side view animated fantasy pixel characters | Free, no redistribution |
 | [Animated Mini Characters 3 (LimeZu)](https://limezu.itch.io/animated-mini-characters-3-platform-free) | Small animated pixel characters for platformers | Free, no redistribution |
 | [Animated Pixel Knight (rvros)](https://rvros.itch.io/animated-pixel-knight-game-asset) | Side view animated pixel knight for RPGs and platformers | Check page |
 | [Animated Pixel Slime (rvros)](https://rvros.itch.io/animated-pixel-slime) | Side view animated pixel slime enemy | Free, no redistribution |
-| [Animated Slimes 16x16](https://stealthix.itch.io/animated-slimes-16x16-px) | Multi-color animated 16x16 pixel slime enemies | Check page |
 | [Animated Stick Figure Character 2D](https://rgsdev.itch.io/animated-stick-figure-character-2d-free-cc0) | Hand drawn animated vector stick figure | CC0 |
-| [Arcane Mage](https://nightcatworks.itch.io/arcane-mage) | Dark fantasy animated pixel wizard with 9 actions | Free, no redistribution |
 | [AW - Lich King](https://artistworld.itch.io/aw-lich-king) | Animated floating lich boss with 4 color palettes | Free, no redistribution |
 | [AW - Skeleton Warrior](https://artistworld.itch.io/aw-skeleton-warrior) | Animated side view sword and shield skeleton | Free, no redistribution |
 | [Bandits (Sven)](https://sventhole.itch.io/bandits) | Light and heavy animated side view pixel bandit enemies | Free, no redistribution |
 | [Birds (Onocentaur)](https://onocentaur.itch.io/birds) | Animated pixel bird sprites for games | Free |
 | [Boss Pack LITE: King Slime](https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss) | 64x64 4-directional animated slime boss | Check page |
 | [Boss: Mecha-Stone Golem](https://darkpixel-kronovi.itch.io/boss-mecha-stone-golem) | Animated pixel stone golem boss with 8 actions | Free, no redistribution |
-| [Boss: Undead Executioner](https://darkpixel-kronovi.itch.io/boss-undead-executioner) | Animated pixel reaper boss with attack and spell frames | Free, no redistribution |
 | [Brackeys Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle) | 16x16 platformer knight, slime enemies and level tiles | Check page |
 | [Calciumtrice RPG Sprites](https://opengameart.org/users/calciumtrice) | Animated 32x32 pixel heroes, monsters and animals | CC BY |
 | [Cats Pixel Asset Pack (Pop Shop Packs)](https://pop-shop-packs.itch.io/cats-pixel-asset-pack) | Animated pixel cat sprites in multiple coats | Free, no redistribution |
@@ -131,7 +127,6 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Fantasy Knight (aamatniekss)](https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character) | Side view animated pixel knight with sword attacks | Free, no redistribution |
 | [Flame Demons (Sven)](https://sventhole.itch.io/flame-demons) | 64x64 animated pixel fire demon enemies | Free |
 | [Foozle: Legend Main Character](https://foozlecc.itch.io/legend-main-character) | Animated top down fantasy RPG hero | Check page |
-| [Foozle: Realm of Critters Enemy Pack 1](https://foozlecc.itch.io/realm-of-critters-enemy-pack-1-pixel-art) | Animated pixel fantasy creature enemies | Check page |
 | [Free 3 Cyberpunk Sprites](https://free-game-assets.itch.io/free-3-cyberpunk-sprites-pixel-art) | Animated side view cyberpunk man, woman and cyborg sprites | Free, no redistribution |
 | [Free 3 Zombies Pixelated Pack](https://free-game-assets.itch.io/free-3-zombies-pixelated-pack) | Three animated side view pixel zombie enemies | Free, no redistribution |
 | [Free Animated Slime Enemy Sprites](https://atelier-10e.itch.io/free-animated-slime-enemy-sprites) | 16x16 animated slimes in 8 colors | Free, no redistribution |
@@ -141,7 +136,6 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Free Space Runner Pack](https://mattwalkden.itch.io/free-space-runner-pack) | Animated sci-fi astronaut and alien character sprites | Check page |
 | [Froggo!](https://duckhive.itch.io/froggo) | 16-bit animated pixel frog character | Check page |
 | [Garden Birds Pixel Asset Pack](https://pop-shop-packs.itch.io/garden-birds-pixel-asset-pack) | Animated pixel songbirds and garden birds | Free, no redistribution |
-| [Generic Dungeon Pack](https://vacaroxa.itch.io/generic-dungeon-pack) | Pixel dungeon heroes, enemies and environment tiles | Check page |
 | [Glitch Public Domain Game Art](https://archive.org/details/glitch-public-domain-game-art) | Hand drawn 2D characters, animals and creatures from Glitch | CC0 |
 | [Gobu-Gobu Goblins](https://chiecola.itch.io/gobu-gobu-goblins) | Animated pixel goblin enemy sprites | Free, no redistribution |
 | [GrafxKid Sprite Packs](https://grafxkid.itch.io) | Retro 8-bit and 16-bit platformer characters and enemies | Check page |
@@ -173,13 +167,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Pixel Frog: Tiny Swords](https://pixelfrog-assets.itch.io/tiny-swords) | Top down knights, goblins, buildings and terrain | CC0 |
 | [Pixel Frog: Treasure Hunters](https://pixelfrog-assets.itch.io/treasure-hunters) | Pirate platformer hero, enemies, traps and terrain | Check page |
 | [Pixel Monster RPG Pack (BDragon1727)](https://bdragon1727.itch.io/pixel-monster-rpg-pack) | Retro RPG monster sprites (free version non-commercial) | Free, non-commercial |
-| [Platform Character Free (La Red Games)](https://laredgames.itch.io/platform-character-free) | Cartoon 2D animated platformer character | Free |
 | [Platformer/Metroidvania Asset Pack (o-lobster)](https://o-lobster.itch.io/platformer-metroidvania-asset-pack) | Side view platformer hero, enemies and tiles | CC BY |
 | [playerSprites (Analog Studios)](https://analogstudios.itch.io/playersprites) | Small retro animated platformer hero sprite sheets | Check page |
 | [Retro Hell Space](https://petricakegames.itch.io/retro-hell-space-sci-fi-tileset) | Animated pixel astronaut, sci-fi enemies and tiles | Free, no redistribution |
 | [Rocky Roads](https://essssam.itch.io/rocky-roads) | 16x16 platformer characters, enemies, animals and terrain | CC0 |
 | [Rogue Knight (Kronovi)](https://darkpixel-kronovi.itch.io/rogue-knight) | Dark fantasy animated side view pixel knight | Free, no redistribution |
-| [Skeleton Sprite Pack (Jesse Munguia)](https://jesse-m.itch.io/skeleton-sprite-pack) | Side view animated pixel skeleton enemy | Free, no redistribution |
 | [Slime Character (NYKNCK)](https://nyknck.itch.io/slime-character) | Animated pixel slime character sprites | CC BY |
 | [Sole Female (PixiVan)](https://pixivan.itch.io/sole-female-free-version) | Side view animated pixel heroine with platformer moves | Free, no redistribution |
 | [Space Man 2D Game Character](https://marwamj.itch.io/space-man-2d-game-character) | Cartoon 2D animated astronaut sprite | Free, no redistribution |
@@ -188,10 +180,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Tiny Adventure Pack Plus](https://vryell.itch.io/tiny-adventure-pack-plus) | Top down animated pixel protagonist and adventure sprites | Free, no redistribution |
 | [Tiny Axolotl (Pop Shop Packs)](https://pop-shop-packs.itch.io/tiny-axolotl) | Animated pixel axolotl sprites in several colors | Free, no redistribution |
 | [Tiny Nin](https://churrogelato.itch.io/tiny-nin) | Small animated platformer pixel ninja | CC BY |
-| [Top-Down NPC Walking Animation](https://schwarnhild.itch.io/free-top-down-npc-walking-animation-in-4-directions) | 30x48 villager NPC with 4-directional walk and idle cycles | Check page |
 | [Top-Down Prototype Character (Snoblin)](https://snoblin.itch.io/top-down-prototype-character-free) | 4-directional pixel hero base for RPG prototyping | Check page |
 | [Tradefolk: 32 Townsfolk NPCs](https://hopefulsham.itch.io/tradefolk) | 32 top down 16x16 townsfolk NPCs with portraits | Check page |
-| [Undead Asset Pack 16x16 (DeepDiveGameStudio)](https://deepdivegamestudio.itch.io/undead-asset-pack-16x16) | Top down 16x16 skeleton, zombie and undead sprites | Free, no redistribution |
 
 ## 2D tilesets and environments
 
@@ -464,7 +454,6 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [OpenFootage](https://www.openfootage.net) | 360 HDRIs and textures for non-commercial projects | Free, non-commercial |
 | [PhilipK Texture Sets](https://www.philipk.net/) | Modular sci-fi, industrial and ancient seamless texture packs | CC BY |
 | [Planet Surface Skyboxes](https://screamingbrainstudios.itch.io/planet-surface-skyboxes) | 64 alien and planetary surface skyboxes in cubemap and panorama formats | CC0 |
-| [PSX Texture Pack Free Sampler](https://lothbroklabs.itch.io/psx-texture-pack-free-sampler) | 20 seamless PS1-style wall, floor and metal textures | Free, no redistribution |
 | [ShareTextures](https://www.sharetextures.com) | Seamless PBR materials up to 4K and 3D models | Free, no redistribution |
 | [Solar System Scope Textures](https://www.solarsystemscope.com/textures/) | Equirectangular planet, moon and Milky Way skybox textures | CC BY |
 | [StylizedTextures](https://stylizedtextures.com) | Seamless stylized PBR material sets up to 4K | Check page |
