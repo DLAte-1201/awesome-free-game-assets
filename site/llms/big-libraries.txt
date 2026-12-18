@@ -1,0 +1,13 @@
+# Big libraries
+name | license | what | page
+
+Kenney | CC0 | Thousands of 2D, 3D, UI and audio assets in a clean, consistent style | https://kenney.nl/assets
+OpenGameArt | Varies | Community library of art, music and sound | https://opengameart.org
+CraftPix freebies | Check page | Free 2D sprites, tilesets, GUI and backgrounds | https://craftpix.net/freebies/
+Brackeys | Check page | 2D platformer, 3D and audio starter bundles | https://brackeys.itch.io
+Fab free assets | Varies | Free 3D models, Megascans materials, environments and audio | https://www.fab.com/search?is_free=1
+GameDev Market | Free, no redistribution | Game asset store with free 2D, 3D, GUI and audio sections | https://www.gamedevmarket.net
+Godot Asset Library | Varies | Community plugins, materials, shaders, templates and demo assets | https://godotengine.org/asset-library/asset
+Reiner's Tilesets | Check page | Isometric 2D sprites, tilesets, 3D meshes, textures and sounds | https://www.reinerstilesets.de
+Screaming Brain Studios | Check page | Seamless textures, isometric and top-down tiles, backgrounds and UI | https://screamingbrainstudios.com
+Unity Asset Store (Free) | Check page | Free 3D models, 2D sprites, audio, shaders and tools | https://assetstore.unity.com/top-assets/top-free

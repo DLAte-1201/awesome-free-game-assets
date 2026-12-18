@@ -1,0 +1,53 @@
+# Music
+name | license | what | page
+
+Music Loop Bundle (Abstraction) | CC0 | Dozens of loopable game tracks | https://tallbeard.itch.io/music-loop-bundle
+Soundimage (Eric Matyas) | Check page | Hundreds of game tracks and loops | https://soundimage.org
+OpenGameArt music | Varies | Community game music | https://opengameart.org
+Incompetech (Kevin MacLeod) | CC BY | Hundreds of tracks in every mood | https://incompetech.com/music/royalty-free/
+Free Music Archive | Varies | Large library of free music | https://freemusicarchive.org
+Free Action Music Pack | Check page | Battle and action loops | https://void1gaming.itch.io/free-action-music-pack
+16-Bit Fantasy and Adventure Music Pack | Free, no redistribution | SNES-style RPG and adventure tracks by xDeviruchi | https://xdeviruchi.itch.io/16-bit-fantasy-adventure-music-pack
+16-Bit Starter Pack (Bit By Bit Sound) | CC BY | Retro 16-bit tracks by Bert Cole | https://bit-by-bit-sound.itch.io/16-bit-starter-pack
+4 Chiptunes (Adventure) | CC0 | Four loopable retro adventure tracks by Juhani Junkala | https://opengameart.org/content/4-chiptunes-adventure
+5 Chiptunes (Action) | CC0 | Five fast-paced 8-bit action loops by Juhani Junkala | https://opengameart.org/content/5-chiptunes-action
+8 Free Horror Chiptune Tracks | CC0 | Eight loopable spooky chiptune tracks by lentikula | https://lentikula.itch.io/8-free-horror-chiptune-tracks-loopable
+8-Bit Fantasy and Adventure Music Pack | CC BY-SA, credit required | NES-style fantasy exploration and battle loops by xDeviruchi | https://xdeviruchi.itch.io/8-bit-fantasy-adventure-music-pack
+A Journey To Remember (Cyberleaf Studio) | CC BY | Orchestral adventure music kit by Andrea Baroni | https://cyberleaf.itch.io/a-journey-to-remember
+Alkakrab | Check page | Fantasy RPG, sci-fi, cozy and piano free music packs | https://alkakrab.itch.io
+BoxCat Games | CC BY | Upbeat electronic and retro game soundtracks | https://boxcat.bandcamp.com
+ccMixter | Varies | Community music and instrumental loops under Creative Commons | https://dig.ccmixter.org
+Chosic free music | Varies | Searchable background music catalog with license filters | https://www.chosic.com/free-music/all/
+CreatorChords (Alexander Nakarada) | CC BY | Fantasy, medieval, folk, metal and cinematic game tracks | https://creatorchords.com
+Darren Curtis Music | CC BY | Horror, fantasy, medieval and orchestral background tracks | https://www.darrencurtismusic.com
+DavidKBD | CC BY | Synthwave, metal, dungeon and cosmic game music packs | https://davidkbd.itch.io
+Eric Skiff: Resistor Anthems | CC BY | Upbeat 8-bit chiptune tracks for retro games | https://ericskiff.com/music/
+Free Stock Music | Varies | Curated library of Creative Commons tracks by independent composers | https://www.free-stock-music.com
+Helton Yan | Check page | Sci-fi horror, dark ambient and pixel RPG music packs | https://heltonyan.itch.io
+High Quality 16-bit RPG Music | CC0 | Twenty-eight SNES-style RPG tracks by HydroGene | https://hydrogene.itch.io/high-quality-16-bit-music
+JDSherbert | Check page | Ambient, minigame and nostalgia game music packs | https://jdsherbert.itch.io
+Kenney Music Jingles | CC0 | Short musical stingers and jingles for game events and menus | https://kenney.nl/assets/music-jingles
+Leohpaz Space Music Pack | Free, no redistribution | Ambient and electronic tracks for sci-fi and space games | https://leohpaz.itch.io/space-music-pack
+Loyalty Freak Music | Check page | Electronic, chiptune, upbeat and quirky music catalog | https://loyaltyfreakmusic.com
+Musopen | Check page | Public domain classical and orchestral recordings | https://musopen.org/music/
+NES Shooter Music | CC0 | Five NES shoot-em-up tracks and three jingles by SketchyLogic | https://opengameart.org/content/nes-shooter-music-5-tracks-3-jingles
+Not Jam Music Pack | CC0 | Chiptune loops made for game jams and indie games | https://not-jam.itch.io/not-jam-music-pack
+Patrick de Arteaga | CC BY | Loopable arcade, chiptune, RPG and action music | https://patrickdearteaga.com/royalty-free-music/
+PeriTune | CC BY | Orchestral, fantasy, folk, gothic and battle game tracks | https://peritune.com
+Pixabay Music | Free, no redistribution | Large searchable library of music across many genres | https://pixabay.com/music/
+PlayOnLoop | CC BY | Short seamless music loops for menus, action and casual games | https://www.playonloop.com
+Rolemusic | CC BY | Retro chiptune and tracker albums for arcade and platformer games | https://freemusicarchive.org/music/Rolemusic/
+RPG Orchestral Essentials | CC BY | Orchestral RPG themes for exploration, towns and battles | https://opengameart.org/content/rpg-orchestral-essentials
+Scott Buckley | CC BY | Cinematic, orchestral, ambient and dramatic music library | https://www.scottbuckley.com.au/library/
+Silverman Sound Studios | CC BY | Royalty-free tracks across cinematic, jazz, rock and ambient styles | https://www.silvermansound.com/free-music
+Tabletop Audio | Free, non-commercial | Ten-minute ambient and orchestral soundscapes for fantasy and sci-fi | https://tabletopaudio.com
+TeknoAXE | CC BY | Large catalog of rock, metal, electronic, synth and orchestral tracks | https://teknoaxe.com
+The Game Creator's Pack (Jonathan So) | CC0 | Chiptune FamiTracker music and retro game sprites | https://jonathan-so.itch.io/creatorpack
+Tim Beek Royalty Free Music Pack | CC BY | Multi-genre game music bundle with loopable tracks | https://timbeek.itch.io/royalty-free-music-pack
+TomMusic Cyberpunk and Synthwave Pack | Free, no redistribution | Synthwave and cyberpunk tracks for sci-fi games | https://tommusic.itch.io/free-cyberpunk-and-synthwave-music-pack-fluorescent-horizons
+VOiD1 Gaming Free Horror Music Pack | Check page | Tense horror and thriller background music loops | https://void1gaming.itch.io/free-horror-music-pack
+White Bat Audio (Karl Casey) | Check page | Synthwave, cyberpunk, darksynth and horror tracks | https://whitebataudio.com
+Yogi (Tronimal) | CC BY | Game Boy music packs and sound effects in UGE and WAV | https://tronimal.itch.io
+CC Hound | Varies | Curated Creative Commons music, filterable by mood and genre | https://cchound.com
+Free Loop Project | Check page | Free music loops for games | https://sleepfacingwest.com/
+Purple Planet | Check page | Royalty free music tracks by mood | https://www.purple-planet.com/

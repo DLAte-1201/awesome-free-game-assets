@@ -1,0 +1,33 @@
+# Effects and particles
+name | license | what | page
+
+Pixel Art Effect Pack | CC BY | Explosions, hits, magic and smoke | https://codemanu.itch.io/pixelart-effect-pack
+Kenney Particle Pack | CC0 | Particle textures for engines | https://kenney.nl/assets/particle-pack
+Pimen | Check page | Animated pixel spell and skill effects | https://pimen.itch.io
+BDragon1727 | Check page | Pixel effects, icons and UI | https://bdragon1727.itch.io
+2D Pixel-Art Spell/Magic FX | Check page | Animated pixel magic and spell spritesheets with Aseprite files | https://ppeldo.itch.io/2d-pixel-art-game-spellmagic-fx
+32x32 Explosion | CC0 | 32x32 pixel explosion spritesheet | https://opengameart.org/content/32x32-explosion
+Ansimuz Explosion Animations Pack | CC0 | Animated pixel explosion sprite sheets | https://ansimuz.itch.io/explosion-animations-pack
+Explosion (Cuzco) | CC0 | Pre-rendered explosion animation frames | https://opengameart.org/content/explosion
+Explosion Effects and More | CC0 | Animated explosions and impact sprite sheets | https://opengameart.org/content/explosion-effects-and-more
+Explosion Set 1 (M484 Games) | CC0 | Retro arcade explosion sprite sheets | https://opengameart.org/content/explosion-set-1-m484-games
+Fireball Spell | CC BY | Animated fireball projectile and impact sprites | https://opengameart.org/content/fireball-spell
+Five Free Pixel Explosions | Check page | Five animated pixel explosion sprite sheets by unTied Games | https://untiedgames.itch.io/five-free-pixel-explosions
+Foozle Pixel Magic Effects | CC0 | Animated pixel fireballs, portals, wind and elemental spells | https://foozlecc.itch.io/pixel-magic-effects
+Free Pixel FX for Jams | CC0 | Pixel fire, smoke and elemental sprite sheets | https://skulitom.itch.io/free-pixel-fx-and-sounds-for-jams
+Frostwindz Fire Explosions | Free, no redistribution | Animated pixel fire blasts and explosion sprites | https://frostwindz.itch.io/pixel-art-vfx-fire-explosions-free-version
+Frostwindz Smoke and Dust | Free, no redistribution | Animated pixel smoke clouds and dust puffs | https://frostwindz.itch.io/pixel-art-vfx-smoke-dust-free-version
+Godot Particle and VFX Textures | CC0 | Glow, flare, spark and smoke textures for particle systems | https://github.com/RPicster/Godot-particle-and-vfx-textures
+Kenney Smoke Particles | CC0 | Cartoon smoke, puff and explosion particle sprites | https://kenney.nl/assets/smoke-particles
+Kenney Splat Pack | CC0 | Paint, mud and liquid splash sprites | https://kenney.nl/assets/splat-pack
+Lightning Shock Spell | CC BY | Animated lightning bolt and shock effect frames | https://opengameart.org/content/lightning-shock-spell
+Magic Missiles | CC BY | Animated magic projectile sprites | https://opengameart.org/content/magic-missiles
+NYKNCK | Check page | Animated pixel hit, fire, wind and magic effect sprites | https://nyknck.itch.io
+PVFX Foundry | CC0 | Pixel explosions, slashes, spells and hit effects with JSON data | https://nerijs.itch.io/pvfx-foundry
+Smoke Aura | CC0 | Animated smoke ring and aura spritesheet | https://opengameart.org/content/smoke-aura
+Spellspark Free | CC0 | 12 pixel combat effects including slashes, hits, lightning and fireballs | https://khurdbeen.itch.io/spellspark-free
+Stealthix Animated Effects | Free, no redistribution | Pixel art hit, smoke and action effect sprites | https://stealthix.itch.io/animated-effects
+Stealthix Animated Fires | CC0 | Looping pixel art fire and flame animations | https://stealthix.itch.io/animated-fires
+Super Pixel Effects Mini Pack 1 | Check page | Animated pixel explosions, smoke and impact effects | https://untiedgames.itch.io/super-pixel-effects-mini-pack-1
+XYEzawr | Free, no redistribution | Over 20 free pixel effect packs for fire, explosions, blood and magic | https://xyezawr.itch.io
+pixelfx.io | Free | Animated pixel art effects with recoloring and sprite sheet export | https://pixelfx.io/

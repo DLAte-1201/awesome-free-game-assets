@@ -1,0 +1,30 @@
+# Awesome Free Game Assets
+
+> 616 free game asset packs with the license of each one. Links go to the creators' pages; no files are hosted here.
+
+Pick the category you need and read only that list. Each line is: name | license | what | page.
+
+## Lists
+
+- [Big libraries](https://awesome-free-game-assets.vercel.app/llms/big-libraries.txt): 10 packs
+- [2D characters and heroes](https://awesome-free-game-assets.vercel.app/llms/2d-characters-and-heroes.txt): 84 packs
+- [2D tilesets and environments](https://awesome-free-game-assets.vercel.app/llms/2d-tilesets-and-environments.txt): 99 packs
+- [Effects and particles](https://awesome-free-game-assets.vercel.app/llms/effects-and-particles.txt): 30 packs
+- [Icons and UI](https://awesome-free-game-assets.vercel.app/llms/icons-and-ui.txt): 52 packs
+- [3D models](https://awesome-free-game-assets.vercel.app/llms/3d-models.txt): 66 packs
+- [Textures and HDRIs](https://awesome-free-game-assets.vercel.app/llms/textures-and-hdris.txt): 33 packs
+- [Sound effects](https://awesome-free-game-assets.vercel.app/llms/sound-effects.txt): 97 packs
+- [Music](https://awesome-free-game-assets.vercel.app/llms/music.txt): 50 packs
+- [Fonts](https://awesome-free-game-assets.vercel.app/llms/fonts.txt): 36 packs
+- [Tools to make your own](https://awesome-free-game-assets.vercel.app/llms/tools-to-make-your-own.txt): 59 packs
+
+## Data
+
+- [assets.json](https://awesome-free-game-assets.vercel.app/assets.json): every pack with name, url, what, category, license, and commercial, credit, redistribute (true, false, or null when the creator's page must be read)
+
+## Rules
+
+- For a game that will be sold, use packs with commercial = true: CC0, CC BY, CC BY-SA, or "Free, no redistribution".
+- CC BY and CC BY-SA need a credit line in the game. Keep a CREDITS file with name, author, license and page.
+- "Free, no redistribution" files may ship inside a game, but must not sit in a public repository.
+- Open the creator's page and confirm the license before using a pack. That page is the final word.

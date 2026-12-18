@@ -1,0 +1,62 @@
+# Tools to make your own
+name | license | what | page
+
+ChipTone | Free | Retro sound effect generator, sounds you make are CC0 | https://sfbgames.itch.io/chiptone
+jsfxr | Free | Browser sound effect generator | https://sfxr.me
+Bfxr | Free | Sound effect generator | https://www.bfxr.net
+Piskel | Free | Browser pixel art and animation editor | https://www.piskelapp.com
+LibreSprite | Free | Desktop pixel art and animation editor | https://libresprite.github.io
+Tiled | Free | Tile map editor | https://www.mapeditor.org
+LDtk | Free | Modern 2D level editor | https://ldtk.io
+Blockbench | Free | Low poly 3D modeling and animation | https://www.blockbench.net
+Pixel Planet Generator | Free | Make animated pixel planets in the browser | https://deep-fold.itch.io/pixel-planet-generator
+Space Background Generator | Free | Make pixel space backgrounds in the browser | https://deep-fold.itch.io/space-background-generator
+Audacity | Free | Open-source audio recorder and editor for sound effects and loops | https://www.audacityteam.org
+Azgaar's Fantasy Map Generator | Free | Browser procedural fantasy world and continent map generator | https://azgaar.github.io/Fantasy-Map-Generator/
+BeepBox | Free | Browser chiptune and instrumental loop composer | https://www.beepbox.co
+BitFontMaker2 | Free | Browser bitmap pixel font editor | https://www.pentacom.jp/pentacom/bitfontmaker2/
+Blender | Free | Open-source 3D modeling, sculpting, rigging and animation suite | https://www.blender.org
+Bosca Ceoil Blue | Free | Open-source remake of the grid-based game music loop maker | https://yurisizov.itch.io/boscaceoil-blue
+Dust3D | Free | Open-source 3D modeler with auto-rigging and UV unwrapping | https://dust3d.org
+Effekseer | Free | Open-source 2D and 3D particle effect editor with engine plugins | https://effekseer.github.io/en/
+FamiStudio | Free | Open-source NES and Famicom chiptune music editor | https://famistudio.org
+FontForge | Free | Open-source desktop font editor for outline and bitmap fonts | https://fontforge.org
+Free Texture Packer | Free | Open-source sprite sheet and texture atlas packer | https://github.com/odrick/free-tex-packer
+Furnace | Free | Open-source multi-system chiptune tracker for retro sound chips | https://github.com/tildearrow/furnace
+GIMP | Free | Open-source raster image, sprite and texture editor | https://www.gimp.org
+Goxel | Free | Open-source cross-platform 3D voxel editor | https://goxel.xyz
+GrafX2 | Free | Classic open-source indexed-color bitmap pixel art editor | https://gitlab.com/GrafX2/grafX2
+GraphicsGale | Free | Freeware Windows pixel art and frame animation editor | https://graphicsgale.com/us/
+hUGETracker | Free | Open-source music tracker built for Nintendo Game Boy audio | https://github.com/SuperDisk/hUGETracker
+Inkscape | Free | Open-source vector editor for UI, icons and 2D game art | https://inkscape.org
+Instant Meshes | Free | Open-source automatic quad retopology tool for 3D models | https://github.com/wjakob/instant-meshes
+Krita | Free | Open-source digital painting and 2D frame-by-frame animation tool | https://krita.org
+LabChirp | Free | Lightweight Windows generator for retro and sci-fi sound effects | https://labbed.net/software/labchirp/
+Laigter | Free | Open-source normal, specular and parallax map generator for 2D sprites | https://azagaya.itch.io/laigter
+Leshy SpriteSheet Tool | Free | Browser sprite sheet packer and atlas generator | https://www.leshylabs.com/apps/sstool/
+LMMS | Free | Open-source digital audio workstation for composing game music | https://lmms.io
+Lospec Pixel Editor | Free | Lightweight browser pixel art editor with built-in palettes | https://lospec.com/pixel-editor
+MagicaVoxel | Free | Free voxel model editor and path-tracing renderer | https://ephtracy.github.io
+Material Maker | Free | Open-source node-based procedural PBR texture generator | https://www.materialmaker.org
+MeshLab | Free | Open-source 3D mesh cleaning, decimation and processing tool | https://www.meshlab.net
+MilkyTracker | Free | Open-source cross-platform Fasttracker II chiptune tracker | https://milkytracker.org
+MuseScore Studio | Free | Open-source music notation and orchestral composition software | https://musescore.org
+NormalMap-Online | Free | Browser generator for normal, displacement, specular and AO maps | https://cpetry.github.io/NormalMap-Online/
+Ogmo Editor 3 | Free | Open-source 2D tile and entity level editor | https://ogmo-editor-3.github.io
+OpenMPT | Free | Open-source Windows module tracker for MOD, XM, S3M and IT files | https://openmpt.org
+OpenToonz | Free | Open-source 2D hand-drawn and cutout animation software | https://opentoonz.github.io/e/
+Pixelorama | Free | Open-source desktop and browser pixel art and sprite editor | https://pixelorama.org
+PixiEditor | Free | Open-source 2D pixel, vector and procedural graphics editor | https://pixieditor.net
+Pixilart | Free | Browser pixel art drawing and animation tool | https://www.pixilart.com
+rFXGen | Free | Simple retro sound effect generator by raylib technologies | https://raylibtech.itch.io/rfxgen
+Sonic Pi | Free | Open-source live coding synthesizer for electronic music and loops | https://sonic-pi.net
+Sprite Fusion | Free | Browser 2D tilemap editor with auto-tiling and engine export | https://www.spritefusion.com
+SunVox | Free | Modular synthesizer and pattern tracker, free on desktop | https://warmplace.ru/soft/sunvox/
+Surge XT | Free | Open-source hybrid wavetable and FM synthesizer plugin | https://surge-synthesizer.github.io
+TIC-80 | Free | Open-source fantasy computer with built-in sprite, map and music editors | https://tic80.com
+TreeIt | Free | Free 3D tree and foliage generator with mesh export | https://www.evolved-software.com/treeit/treeit
+TrenchBroom | Free | Open-source 3D brush level editor for Quake, Godot and Unity | https://trenchbroom.github.io
+UltraBox | Free | BeepBox mod supporting custom samples and extra synths | https://ultraabox.github.io
+VRoid Studio | Check page | Free 3D anime-style character creator with VRM export | https://vroid.com/en/studio
+Watabou's Procgen Arcana | Free | Browser generators for medieval cities, villages and dungeons | https://watabou.github.io
+FreeMoCap | Free | Free motion capture from ordinary webcams | https://freemocap.org

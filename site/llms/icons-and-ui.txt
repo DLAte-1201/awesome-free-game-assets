@@ -1,0 +1,55 @@
+# Icons and UI
+name | license | what | page
+
+game-icons.net | CC BY | Over 4000 vector game icons, recolor online | https://game-icons.net
+Kenney UI Pack | CC0 | Buttons, panels, sliders and more | https://kenney.nl/assets/ui-pack
+Lospec palettes | Free | Pixel art color palettes to keep a consistent look | https://lospec.com/palette-list
+Complete UI Essential Pack | CC BY | Pixel buttons, bars, panels and icons | https://crusenho.itch.io/complete-ui-essential-pack
+0x72 DungeonUI | CC0 | 16x16 pixel dungeon frames, bars and menu panels | https://0x72.itch.io/dungeonui
+100 Glitch Icons | CC0 | 100 painted fantasy icons and inventory items | https://opengameart.org/content/100-glitch-icons
+13 Unique Cursors | CC0 | Fantasy and stylized game mouse pointers | https://opengameart.org/content/13-unique-cursors
+16x16 RPG Item Pack | CC0 | 16x16 pixel weapons, potions and inventory items | https://alexs-assets.itch.io/16x16-rpg-item-pack
+496 Pixel Art RPG Icons | CC0 | 496 medieval fantasy weapons, armor, food and loot icons | https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+700+ RPG Icons | CC BY | Fantasy RPG item, gear and skill icons | https://opengameart.org/content/700-rpg-icons
+Admurin's Freebies Mega Pack | Free, no redistribution | Pixel RPG items, weapons, potions, food and UI icons | https://admurin.itch.io/mega-admurins-freebies
+Controller & Keyboard Icons | Free, no redistribution | Pixel input prompts for PC, Xbox, PlayStation and Switch | https://vryell.itch.io/controller-keyboard-icons
+Controllercons | Free | SVG and webfont icons for retro and modern controllers | https://github.com/controllercons/controllercons.github.io
+Fantasy Icon Pack (Ravenmore) | CC BY | Painted fantasy item icons for inventories and shops | https://opengameart.org/content/fantasy-icon-pack-by-ravenmore-0
+Fantasy Wooden GUI | Check page | Hand-drawn wooden RPG panels, buttons and windows | https://kanekizlf.itch.io/fantasy-wooden-gui-free
+Franuka RPG Icon Pack Demo | Free, no redistribution | 16x16 pixel weapons, potions, food and loot icons | https://franuka.itch.io/rpg-icon-pack-demo
+Franuka RPG UI Pack Demo | Free, no redistribution | Pixel RPG menu frames, buttons and HUD elements | https://franuka.itch.io/rpg-ui-pack-demo
+Free Pixel Food (Henry Software) | CC0 | 64 pixel art 16x16 food and drink icons | https://henrysoftware.itch.io/pixel-food
+Free UI Asset Pack 1 | CC0 | Clean panels, buttons and icons for game menus | https://opengameart.org/content/free-ui-asset-pack-1
+Godot Controller Icons | CC0 | Keyboard and gamepad prompt sprites for Xbox, PlayStation and Switch | https://github.com/rsubtil/controller_icons
+Golden UI | CC BY-SA, credit required | Gold-trimmed medieval RPG frames, windows and buttons | https://opengameart.org/content/golden-ui-bigger-than-ever-edition
+Karsiori | Check page | Pixel buttons, keys, food and prop icons | https://karsiori.itch.io
+Kenney Board Game Icons | CC0 | Dice, cards, tokens and tabletop UI icons | https://kenney.nl/assets/board-game-icons
+Kenney Cursor Pack | CC0 | Vector mouse pointers, hands and crosshair cursors | https://kenney.nl/assets/cursor-pack
+Kenney Fantasy UI Borders | CC0 | Decorative frames and nine-slice borders for fantasy menus | https://kenney.nl/assets/fantasy-ui-borders
+Kenney Game Icons | CC0 | Vector icons for menus, settings and HUDs | https://kenney.nl/assets/game-icons
+Kenney Input Prompts | CC0 | Keyboard, mouse and console controller button icons | https://kenney.nl/assets/input-prompts
+Kenney UI Pack: Pixel Adventure | CC0 | Pixel art buttons, panels and bars for adventure games | https://kenney.nl/assets/ui-pack-pixel-adventure
+Kenney UI Pack: Sci-Fi | CC0 | Clean sci-fi panels, bars and buttons | https://kenney.nl/assets/ui-pack-sci-fi
+Keyboard Keys for UI | Check page | Pixel art keyboard key sprites with pressed states | https://dreammix.itch.io/keyboard-keys-for-ui
+Kyrise's Free 16x16 RPG Icon Pack | CC BY | 16x16 pixel RPG items, weapons, armor and consumables | https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack
+Painterly Spell Icons | CC BY-SA, credit required | Hand-painted fantasy spell and ability icons | https://opengameart.org/content/painterly-spell-icons-part-1
+Pixel Mart | CC0 | 32x32 pixel grocery, snack and shop item icons | https://ghostpixxells.itch.io/pixel-mart
+Pixel Potions Pack (Free Samples) | Free, no redistribution | Pixel art potion bottles and flasks | https://pixelcampgames.itch.io/pixel-potions-pack-free-samples
+Pocket Inventory Player UI | Free, no redistribution | Pixel HUD status bars, hearts and inventory UI | https://humblepixel.itch.io/pocket-inventory-series-5-player-status
+Prinbles | Check page | Flat and cartoon GUI kits and button packs | https://prinbles.itch.io
+Roguelike/RPG Items | CC BY-SA, credit required | Pixel art weapons, potions, scrolls and dungeon loot | https://opengameart.org/content/roguelikerpg-items
+RPG Game UI | CC0 | Fantasy HUD panels, bars and inventory frames | https://opengameart.org/content/rpg-game-ui
+RPG GUI Construction Kit | CC BY | Stone and wood RPG panels, frames, bars and buttons | https://opengameart.org/content/rpg-gui-construction-kit-v10
+Shikashi's Fantasy Icons Pack | CC BY | 32x32 pixel weapons, potions, food and RPG item icons | https://shikashipx.itch.io/shikashis-fantasy-icons-pack
+Simple Pixel Cursors | CC0 | Light and dark pixel mouse pointers in CUR and ANI formats | https://gabl18.itch.io/simple-pixel-cursors
+Sprout Lands UI Pack | Free, non-commercial | Cozy pixel menu frames, buttons, sliders and icons | https://cupnooble.itch.io/sprout-lands-ui-pack
+ToffeeCraft | Check page | Cozy, retro and fantasy pixel UI kits and buttons | https://toffeecraft.itch.io
+Wenrexa | Check page | Sci-fi, minimal and casual game UI kits and icons | https://wenrexa.itch.io
+2D Cartoon Mobile Game UI Pack | Check page | Layered PSD of cartoon buttons, panels and icons | https://graphicburger.com/mobile-game-gui/
+420 Pixel Art Icons for RPGs | Check page | Item, weapon and skill icons for RPGs | https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453
+Controller and Keyboard Prompts | CC0 | Button prompts for Xbox, PlayStation, Switch, Steam Deck and keyboard | https://thoseawesomeguys.com/prompts/
+Google Material Icons | Free | Thousands of clean interface icons as SVG, PNG and font | https://fonts.google.com/icons
+Iconify | Varies | Search across 200,000+ open source icons | https://icon-sets.iconify.design/
+Iconito Game Food Icons | Free | Food icons for cooking, farming and cozy games | https://iconi.to/game-food-icons
+Iconmonstr | Check page | Simple black interface icons | https://iconmonstr.com/
+Kenney Playing Cards Pack | CC0 | Full card deck with backs, chips and dice | https://kenney.nl/assets/playing-cards-pack

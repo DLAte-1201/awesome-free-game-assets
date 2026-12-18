@@ -1,0 +1,36 @@
+# Textures and HDRIs
+name | license | what | page
+
+Poly Haven | CC0 | HDRIs, PBR textures and models | https://polyhaven.com
+ambientCG | CC0 | PBR materials, HDRIs and decals | https://ambientcg.com
+Tiny Texture Pack | CC0 | Small seamless retro textures | https://screamingbrainstudios.itch.io/tiny-texture-pack
+cgbookcase | CC0 | PBR textures | https://www.cgbookcase.com
+3DTextures.me | CC0 | Seamless PBR materials | https://3dtextures.me
+3DAssets.one | Varies | Search engine indexing free PBR textures, HDRIs and models across sites | https://3dassets.one
+Crunch PSX Free | CC0 | 10 tileable 64px and 128px PS1-style textures | https://khurdbeen.itch.io/crunch-psx-free
+FreePBR | Check page | Seamless PBR texture sets for game engines | https://freepbr.com
+FreeStylized | Check page | Hand-painted stylized PBR materials, textures and skyboxes | https://freestylized.com
+HDRI-Skies | Free, no redistribution | Panoramic 360 HDRI sky maps, free section | https://hdri-skies.com/free-hdri/
+HDRMaps Freebies | Check page | High-resolution EXR HDRI skies and environment maps | https://hdrmaps.com/freebies/
+Kenney Prototype Textures | CC0 | Over 75 grid textures for 3D level greyboxing and blockouts | https://kenney.nl/assets/prototype-textures
+LazyTextures | CC0 | Seamless PBR materials and environment textures | https://lazytextures.com
+Little Martian | Check page | Retro low-resolution texture packs for PS1-style 3D projects | https://little-martian.itch.io
+LotPixel | Free, no redistribution | Scanned PBR materials and decals with a free tier | https://www.lotpixel.com
+NASA SVS Deep Star Maps | Check page | High-resolution EXR 360 starfield and Milky Way skyboxes | https://svs.gsfc.nasa.gov/4851/
+Nidorx MatCaps | Varies | Library of PNG MatCap shading spheres for 3D materials | https://github.com/nidorx/matcaps
+NoEmotion HDRs | Check page | 150 spherical 15K HDRI sky and daylight maps | https://noemotionhdrs.net
+OpenFootage | Free, non-commercial | 360 HDRIs and textures for non-commercial projects | https://www.openfootage.net
+PhilipK Texture Sets | CC BY | Modular sci-fi, industrial and ancient seamless texture packs | https://www.philipk.net/
+Planet Surface Skyboxes | CC0 | 64 alien and planetary surface skyboxes in cubemap and panorama formats | https://screamingbrainstudios.itch.io/planet-surface-skyboxes
+ShareTextures | Free, no redistribution | Seamless PBR materials up to 4K and 3D models | https://www.sharetextures.com
+Solar System Scope Textures | CC BY | Equirectangular planet, moon and Milky Way skybox textures | https://www.solarsystemscope.com/textures/
+StylizedTextures | Check page | Seamless stylized PBR material sets up to 4K | https://stylizedtextures.com
+Texture Ninja | Check page | Photo-based public domain surface textures by Joost Vanhoutte | https://texture.ninja
+TextureBox | Check page | Seamless PBR materials, free account and credit required | https://texturebox.com
+TextureCan | Check page | Seamless 4K PBR materials and procedural textures | https://www.texturecan.com
+Textures.com | Check page | Large PBR and photo texture library with free daily credits | https://www.textures.com
+Yughues (Nobiax) on OpenGameArt | Check page | Large archive of seamless PBR surface textures and 3D foliage | https://opengameart.org/users/yughues
+3DTexel | CC0 | Handmade PBR materials, HDRIs, decals and models | https://3dtexel.com/free-library/
+CC0 Materials | CC0 | PBR textures up to 4K with OpenGL and DirectX normal maps | https://cc0materials.com
+TextureKing | Check page | Free stock textures of stone, wood, metal and more | https://www.textureking.com/
+Textures for Free | Check page | 4,500+ high resolution photo textures | https://texturesforfree.com/

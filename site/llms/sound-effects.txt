@@ -1,0 +1,100 @@
+# Sound effects
+name | license | what | page
+
+Kenney audio | CC0 | UI clicks, impacts, voices and retro sounds | https://kenney.nl/assets/category:Audio
+512 Sound Effects (8-bit) | CC0 | Large retro sound pack by Juhani Junkala | https://opengameart.org/content/512-sound-effects-8-bit-style
+Kronbits Free SFX | CC0 | Retro game sounds | https://kronbits.itch.io/freesfx
+RPG Essentials SFX | Free, no redistribution | Spells, hits, items and UI for RPGs | https://leohpaz.itch.io/rpg-essentials-sfx-free
+Sonniss GDC bundles | Free, no redistribution | Many gigabytes of pro sound effects released each year | https://sonniss.com/gameaudiogdc
+Freesound | Varies | Huge community sound library | https://freesound.org
+Mixkit game sounds | Free, no redistribution | Clean game sound effects | https://mixkit.co/free-sound-effects/game/
+Pixabay sound effects | Free, no redistribution | Large sound library | https://pixabay.com/sound-effects/
+Universal UI Soundpack | CC BY | Menu and interface sounds | https://ellr.itch.io/universal-ui-soundpack
+Retro Sounds | CC BY | Retro game sound effects | https://dagurasusk.itch.io/retrosounds
+FilmCow SFX | Check page | Big general sound effects library | https://filmcow.itch.io/filmcow-sfx
+Shapeforms Free SFX | Check page | Sci-fi, UI and impact sounds | https://shapeforms.itch.io/shapeforms-audio-free-sfx
+8-bit and 16-bit SFX | Check page | Short retro sound pack | https://jdwasabi.itch.io/8-bit-16-bit-sound-effects-pack
+Zapsplat | Check page | Large sound library, free account | https://www.zapsplat.com
+10 8-Bit Coin Sounds | CC0 | Retro 8-bit coin and collectible chimes by Luke.RUSTLTD | https://opengameart.org/content/10-8bit-coin-sounds
+100 CC0 Metal and Wood SFX | CC0 | 100 metallic and wooden hits, clangs and foley by rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+100 CC0 SFX | CC0 | 100 general game sound effects by rubberduck | https://opengameart.org/content/100-cc0-sfx
+100 CC0 SFX #2 | CC0 | Second collection of 100 general game sounds by rubberduck | https://opengameart.org/content/100-cc0-sfx-2
+100+ Game Sound Effects | CC BY | General arcade, action and platformer sounds by Damaged Panda | https://opengameart.org/content/100-plus-game-sound-effects-wavoggm4a
+11 Male Human Pain and Death Sounds | CC BY | Male character hurt, grunt and death vocalizations | https://opengameart.org/content/11-male-human-paindeath-sounds
+20 Sword Sound Effects (Attacks and Clashes) | Check page | Sword swings, blade clashes and metallic hits by StarNinjas | https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+35 Wooden Cracks, Hits and Destructions | CC0 | Wood impacts, splinters and breaking foley by independent.nu | https://opengameart.org/content/35-wooden-crackshitsdestructions
+50 CC0 Retro Synth SFX | CC0 | 50 retro synth and arcade sound effects by rubberduck | https://opengameart.org/content/50-cc0-retro-synth-sfx
+50 CC0 Sci-Fi SFX | CC0 | 50 sci-fi lasers, engines and futuristic sounds by rubberduck | https://opengameart.org/content/50-cc0-sci-fi-sfx
+75 CC0 Breaking, Falling and Hit SFX | CC0 | 75 impacts, crashes, falls and breakage sounds by rubberduck | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+8 Magic Attacks | CC BY | Fantasy magic attack sound effects by Leohpaz | https://opengameart.org/content/8-magic-attacks
+8-bit Sound Effect Pack | Check page | Retro 8-bit jumps, coins, hits and arcade sounds | https://opengameart.org/content/8-bit-sound-effect-pack
+8-Bit Sound Effects Library | CC BY | Retro 8-bit jumps, hits, menus and pickups by Little Robot Sound Factory | https://opengameart.org/content/8-bit-sound-effects-library
+80 CC0 Creature SFX | CC0 | 80 creature vocalizations, growls and monster noises by rubberduck | https://opengameart.org/content/80-cc0-creature-sfx
+8bit-sfx | Free | Open-source synthesized 8-bit chiptune sound effects library | https://github.com/cportka/8bit-sfx
+99Sounds | Free, no redistribution | Curated sci-fi, cinematic, foley and ambient sound design packs | https://99sounds.org/
+Adobe Audition Sound Effects | Free, no redistribution | Thousands of uncompressed WAV foley, footsteps, ambience and UI sounds | https://www.adobe.com/products/audition/offers/AdobeAuditionDLCSFX.html
+BBC Sound Effects | Free, non-commercial | Over 33,000 archive field recordings and everyday sound effects | https://sound-effects.bbcrewind.co.uk/
+BigSoundBank | Check page | Foley, nature, animals, vehicles and everyday sound recordings | https://bigsoundbank.com/
+blip8 sounds | CC0 | 181 synthesized 8-bit chiptune sound effects | https://sindriax.itch.io/blip8-sounds
+Cici Fyre Bright Female Voice Clips | CC0 | Bright female character voice reactions, laughs and greetings | https://cicifyre.itch.io/free-voice-clips-pack-bright-female
+Cici Fyre RPG Voice Starter Pack | CC0 | RPG combat grunts, magic chants and vocal cues | https://cicifyre.itch.io/rpg-voice-starter-pack
+ColorAlpha 50 Menu Interface SFX | CC BY | 50 UI button, hover, confirm and menu navigation sounds | https://coloralpha.itch.io/50-menu-interface-sfx
+Door Open, Door Close Set | CC0 | Recorded door opening and closing foley by qubodup | https://opengameart.org/content/door-open-door-close-set
+Fantasy Sound Effects Library | CC BY | Fantasy spells, creatures, traps and RPG sounds by Little Robot Sound Factory | https://opengameart.org/content/fantasy-sound-effects-library
+Fantozzi's Footsteps (Grass, Sand, Stone) | CC0 | Outdoor footstep recordings on grass, sand and stone | https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+Footsteps on Different Surfaces | CC BY | Walking and running footsteps across wood, gravel, stone and dirt | https://opengameart.org/content/footsteps-on-different-surfaces
+Free To Use Sounds | Check page | Field recordings, cityscapes and nature ambiences (selected free packs) | https://www.freetousesounds.com/
+GameSounds.xyz | Varies | Searchable browser for Sonniss GDC and other royalty-free game sound packs | https://gamesounds.xyz/
+Ghosthack Free Sample Packs | Free, no redistribution | Free cinematic impacts, risers, foley and sci-fi sound packs | https://www.ghosthack.de/free_sample_packs/
+Horror Sound Effects Library | CC BY | Eerie stingers, drones and horror foley by Little Robot Sound Factory | https://opengameart.org/content/horror-sound-effects-library
+Hove Audio Free Sci-Fi UI SFX Pack | Check page | Futuristic sci-fi HUD beeps, alerts and interface clicks | https://hoveaudio.itch.io/free-sci-fi-ui-sound-effects-pack
+Hove Audio Lightning Magic SFX (Free) | Check page | Electric spell casts, thunder cracks and magic zaps | https://hoveaudio.itch.io/lightning-magic-sound-effects-pack-free-version
+Hove Audio Sword Combat SFX (Free) | Check page | Sword swings, blade clashes and melee hit sound effects | https://hoveaudio.itch.io/sword-combat-sound-effects-pack-free-version
+Interface Sounds Starter Pack | CC BY-SA, credit required | Menu clicks, switches and interface cues by p0ss | https://opengameart.org/content/interface-sounds-starter-pack
+Inventory Sound Effects | Check page | Coins, potions, armor, bags and item handling sounds by artisticdude | https://opengameart.org/content/inventory-sound-effects
+Krotos Free Sound Effects | Free, no redistribution | Free cinematic, weapon and monster sound packs (newsletter signup) | https://www.krotosaudio.com/free-krotos-sound-effects/
+Lasers and Beams | CC0 | Sci-fi laser shots and energy beam sounds by Rawdanitsu | https://opengameart.org/content/lasers-and-beams
+Level Up, Power Up, Coin Get (13 Sounds) | CC0 | Short pickup, coin and power-up jingles | https://opengameart.org/content/level-up-power-up-coin-get-13-sounds
+Library of Game Sounds | Varies | Community compiled collection of general game sound effects | https://opengameart.org/content/library-of-game-sounds
+Magic SFX: Spells, Sparkles, Teleports & Portals | CC0 | 21 synthesized magic spells, sparkles and teleport sounds | https://qvantor.itch.io/magic-sfx-spells-sparkles-teleports-portals
+Mayra Free Footsteps Sound Effects | Check page | Footstep foley across common indoor and outdoor surfaces | https://mayragandra.itch.io/free-footsteps-sound-effects
+Monster Sound Effects 2 | CC0 | Additional monster growls, screeches and vocalizations by Ogrebane | https://opengameart.org/content/monster-sound-effects-2
+Monster Sound Pack Volume 1 | CC0 | Monster roars, growls and attack sounds by Ogrebane | https://opengameart.org/content/monster-sound-pack-volume-1
+NASA on SoundCloud | Check page | Downloadable spaceflight, launch and mission audio clips | https://soundcloud.com/nasa
+NES 8-Bit Sound Effects | CC0 | NES chip sound effects by shiru8bit | https://opengameart.org/content/nes-8-bit-sound-effects
+Nox Sound Essentials Series | CC0 | Over 1,600 field-recorded foley, impact, UI and environment sounds | https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+ObsydianX Horror SFX Volume 1 | CC BY | Dark drones, stingers and retro horror sound effects | https://obsydianx.itch.io/horror-sfx-volume-1
+ObsydianX Interface SFX Pack 1 | CC0 | Retro and clean menu clicks, selections and UI cues | https://obsydianx.itch.io/interface-sfx-pack-1
+Orange Free Sounds | Varies | General sound effects, ambience and audio clips | https://www.orangefreesounds.com/
+PacDV Free Sound Effects | Free, no redistribution | Interface, mechanical, ambience and everyday foley clips | https://www.pacdv.com/sounds/
+plinkfx | CC0 | 300 procedural game sound effects with CLI WAV and OGG export | https://github.com/maximilianfeix/plinkfx
+Pro Sound Effects Core Free Sampler | Free, no redistribution | Free sampler of film and game sound effects | https://hello.prosoundeffects.com/core-free-sampler
+PSX Ambient Pack | Free, no redistribution | Retro PS1-style atmospheric and liminal ambient loops | https://captnphantom.itch.io/psx-ambient-pack
+Punches, Hits, Swords and Squishes | CC BY-SA, credit required | Melee punches, blade hits and wet impacts by Socapex | https://opengameart.org/content/punches-hits-swords-and-squishes
+Retro 8-Bit SFX Pack (380 Sounds) | CC0 | 380 synthesized retro platformer, shooter and UI sound effects | https://alfa-afdas.itch.io/retro-8-bit-sfx-pack-380-chiptune-sound-effects-cc0
+RPG Sound Pack | CC0 | Fantasy RPG combat, interface, spell and item sounds by artisticdude | https://opengameart.org/content/rpg-sound-pack
+SampleSwap | Varies | Community collection of sound effects, field recordings and samples | https://sampleswap.org/
+Sci-Fi Sound Effects Library | CC BY | Lasers, explosions, alarms and computer sounds by Little Robot Sound Factory | https://opengameart.org/content/sci-fi-sound-effects-library
+sfx-kit | CC0 | 320 original UI, animation and transition sound effects | https://github.com/wyzowl/sfx-kit
+SoundBible | Varies | Community sound clips covering animals, weapons, cartoons and foley | https://soundbible.com/
+SoundEffects+ | Free, no redistribution | Free foley, UI, mechanical and everyday sound effects | https://www.soundeffectsplus.com/
+SoundJay | Free, no redistribution | Everyday foley, button clicks, mechanical and nature sounds | https://www.soundjay.com/
+Soundly | Free, no redistribution | Sound effects desktop browser with a free cloud library | https://getsoundly.com/
+Spell Sounds Starter Pack | CC BY-SA, credit required | Fantasy spell casts and magical impacts by p0ss | https://opengameart.org/content/spell-sounds-starter-pack
+Swishes Sound Pack | CC0 | Melee weapon swings and air whooshes by artisticdude | https://opengameart.org/content/swishes-sound-pack
+Sword Fighter SFX Vol. 1 | Check page | Sword slashes, parries, guards and fighter footsteps | https://crevient.itch.io/sfx-focus-package-vol1-sword-fighter
+The Free Firearm Sound Library | CC0 | Recorded gunshots, reloads and firearm mechanical foley | https://opengameart.org/content/the-free-firearm-sound-library
+Tim Beek Casual SoundFX Pack | CC BY | Casual and puzzle game clicks, pops, chimes and rewards | https://timbeek.itch.io/casual-soundfx-pack
+TomMusic Free Fantasy 200 SFX Pack | Free, no redistribution | 200 fantasy combat, magic, foley and RPG sound effects | https://tommusic.itch.io/free-fantasy-200-sfx-pack
+UI Sound Effects Library | CC BY | Interface clicks, hovers, alerts and menu cues by Little Robot Sound Factory | https://opengameart.org/content/ui-sound-effects-library
+Uppbeat SFX | Check page | Game and video sound effects with a credit-required free tier | https://uppbeat.io/sfx
+VOiD1 Gaming HALFTONE SFX Pack Lite | Free, no redistribution | Retro arcade, UI, weapon and pickup sound effects | https://void1gaming.itch.io/halftone-sound-effects-pack-lite
+Wikimedia Commons Sound Effects | Varies | Openly licensed sound effects uploaded by the Wikimedia community | https://commons.wikimedia.org/wiki/Category:Sound_effects
+Zombies Sound Pack | CC0 | Zombie groans, bites and vocalizations by artisticdude | https://opengameart.org/content/zombies-sound-pack
+Signature Sounds | CC0 | 50+ sound packs: foley, impacts, ambience and more | https://signaturesounds.org
+8-Bit Arcade SFX Free Lite | Free | 24 synthesized 8-bit sounds: coins, jumps, lasers, jingles | https://yetiancai.itch.io/8-bit-arcade-sfx-free-lite-24-sounds
+Circuit UI SFX Free Sample | CC0 | 12 retro UI sound effects in WAV | https://secondwindmc.github.io/circuit-ui-sfx.html
+DailySounds | Check page | Searchable sound effects with browser previews | https://dailysounds.org/
+Kenney Impact Sounds | CC0 | Hits and footsteps on wood, metal, glass and more | https://kenney.nl/assets/impact-sounds
+Kenney RPG Audio | CC0 | Doors, books, coins, knives and cloth for RPGs | https://kenney.nl/assets/rpg-audio
+Kenney Sci-Fi Sounds | CC0 | Lasers, engines, force fields and explosions | https://kenney.nl/assets/sci-fi-sounds

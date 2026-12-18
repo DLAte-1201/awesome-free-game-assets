@@ -1,0 +1,39 @@
+# Fonts
+name | license | what | page
+
+monogram | CC0 | Monospace pixel font | https://datagoblin.itch.io/monogram
+Google Fonts | Free | Over 1500 font families | https://fonts.google.com
+DaFont bitmap fonts | Varies | Pixel and bitmap fonts | https://www.dafont.com/bitmap.php
+Public Pixel | CC0 | Clean 8x8 pixel font | https://ggbot.itch.io/public-pixel-font
+m5x7 | CC0 | Small readable pixel font | https://managore.itch.io/m5x7
+1001 Fonts pixel fonts | Varies | Over 500 pixel fonts | https://www.1001fonts.com/pixel-fonts.html
+Ark Pixel Font | Free | Pan-CJK open source pixel font in 10px, 12px and 16px sizes | https://github.com/TakWolf/ark-pixel-font
+Collletttivo | Free | Open source display and title typefaces | https://www.collletttivo.it
+Cozette | Free | Crisp bitmap pixel font for UI and terminals | https://github.com/slavfox/Cozette
+Departure Mono | Free | Retro-futuristic monospace pixel font | https://departuremono.com
+Fibberish | CC0 | Chunky 7x9 pixel font for UI and speech bubbles | https://caffinate.itch.io/fibberish
+Font End Dev (jeti) | CC BY | Over 35 pixel fonts in fantasy, sci-fi and retro styles | https://fontenddev.com/fonts
+Font Library | Varies | Directory of libre and open source fonts | https://fontlibrary.org/
+Font Squirrel | Varies | Curated directory of free commercial-use fonts | https://www.fontsquirrel.com/
+Fontshare | Free, no redistribution | Free display and body typefaces for commercial projects | https://www.fontshare.com/
+Fusion Pixel Font | Free | Multilingual pixel font in 8px, 10px and 12px sizes | https://github.com/TakWolf/fusion-pixel-font
+Humble Fonts (Free) | Check page | Free sampler of RPG pixel fonts by somepx | https://somepx.itch.io/humble-fonts-free
+Kenney Fonts | CC0 | Pixel and bold display fonts for game UIs | https://kenney.nl/assets/kenney-fonts
+LanaPixel | CC BY | Localization-friendly pixel font covering Latin, Cyrillic and CJK | https://opengameart.org/content/lanapixel-localization-friendly-pixel-font
+m3x6 | Check page | Compact pixel font for low-resolution games | https://managore.itch.io/m3x6
+m6x11 | Check page | Chunky readable pixel font for menus and dialogue | https://managore.itch.io/m6x11
+Monocraft | Free | Blocky pixel monospace font | https://github.com/IdreesInc/Monocraft
+NB Pixel Font Bundle | CC0 | 20 pixel fonts with built-in game icon glyphs | https://nimblebeastscollective.itch.io/nb-pixel-font-bundle
+NB Pixel Font Bundle 2 | CC0 | Second bundle of 20 public domain pixel fonts | https://nimblebeastscollective.itch.io/nb-pixel-font-bundle-2
+Not Jam Font Pack | CC0 | Collection of around 30 pixel fonts in varied styles | https://not-jam.itch.io/not-jam-font-pack
+Open Foundry | Varies | Curated catalog of open source fonts | https://open-foundry.com/
+Peaberry Pixel Font | Free | Rounded readable pixel font for UI and dialogue | https://emhuo.itch.io/peaberry-pixel-font
+Silver | CC BY | Multilingual pixel font with embedded controller glyphs | https://poppyworks.itch.io/silver
+Thaleah | CC BY | Bold fantasy-style pixel display font | https://tinyworlds.itch.io/free-pixel-font-thaleah
+The League of Moveable Type | Free | Open source display and UI fonts | https://www.theleagueofmoveabletype.com/
+The Oldschool PC Font Resource | CC BY-SA, credit required | Bitmap fonts from classic DOS and home computers | https://int10h.org/oldschool-pc-fonts/
+Three Little Bitmap Fonts | CC0 | Three tiny bitmap pixel fonts by Buch | https://opengameart.org/content/three-little-bitmap-fonts
+Uncut | Varies | Contemporary open source display and sans fonts | https://uncut.wtf
+V3X3D | Check page | Fantasy, retro and micro pixel font packs | https://v3x3d.itch.io
+Velvetyne Type Foundry | Varies | Open source display and stylized typefaces | https://velvetyne.fr/
+Bitmap Fonts (ianhan) | Check page | Bitmap fonts collected from demoscene archives | https://github.com/ianhan/BitmapFonts

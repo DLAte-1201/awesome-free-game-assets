@@ -1,0 +1,69 @@
+# 3D models
+name | license | what | page
+
+Quaternius | CC0 | Rigged and animated low poly characters and props | https://quaternius.com
+Kay Lousberg (KayKit) | Varies | Stylized 3D characters, dungeons and props | https://kaylousberg.itch.io
+Poly Haven models | CC0 | Photoreal scanned props | https://polyhaven.com/models
+Poly Pizza | CC0 or CC BY, per model | Low poly model search | https://poly.pizza
+Sketchfab free models | Varies | Huge searchable 3D model library | https://sketchfab.com/features/free-3d-models
+Mixamo | Check page | Free rigging and motion capture animations for 3D characters | https://www.mixamo.com
+ACCAD Open Motion Project | CC BY | Human motion capture clips from Ohio State University | https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+Ace Spectre | Check page | PS1-style low poly weapons, trains and rural house prefabs | https://ace-spectre.itch.io
+AlmsyONE | Check page | Low poly dungeon, medieval village, western and sci-fi kits | https://almsyone.itch.io
+Amano007 | Check page | Free low poly and PSX samplers for interiors, taverns and roadside stops | https://amano007.itch.io
+AssetHunts | Check page | Free modular 3D prototyping kits and stylized game props | https://assethunts.itch.io
+Avramania | CC0 | Low poly medieval, dungeon, ruins, food and market prop packs | https://avramania.itch.io
+Bandai Namco Research Motion Dataset | Free, non-commercial | Stylized and everyday human motion capture clips in BVH format | https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset
+BigFe | Check page | Free PSX prop samplers for horror and winter cabin scenes | https://bigfe.itch.io
+Bitkiln | Check page | Free PSX starter samplers for horror monsters, rooms and FPS arms | https://bitkiln.itch.io
+Blend Swap | Varies | Community library of Blender 3D models and rigs, free account | https://blendswap.com
+Blender Demo Files | Varies | Official Blender demo scenes and CC0 human base meshes | https://www.blender.org/download/demo-files/
+Blendkit | Varies | Searchable Blender 3D model library with a free tier | https://www.blendkit.com
+Broken Vector: Free Low Poly Pack | Free, no redistribution | Low poly trees, rocks, vehicles and environment props | https://brokenvector.itch.io/free-low-poly-pack
+Broken Vector: Ultimate Low Poly Dungeon | CC BY | Stylized modular dungeon tiles, walls and props | https://brokenvector.itch.io/ultimate-low-poly-dungeon
+CC0Tree | CC0 | Low poly 3D props, structures and nature models in FBX format | https://github.com/SkywolfGameStudios/CC0Tree
+Cenji | Check page | Low poly modular dungeon, interior and vehicle packs | https://cenji.itch.io
+Cinevva Animations | Check page | Browser library of humanoid animations and static poses | https://cinevva.itch.io
+Deezbunz | Check page | Low poly PS1-style horror clutter, furniture and graveyard props | https://deezbunz.itch.io
+Dev Assets | Free, no redistribution | Game-ready 3D packs including weapons, terrain and environments | https://devassets.com
+Elbolilloduro | Check page | PSX-style low poly buildings, interiors, roads, props and characters | https://elbolilloduro.itch.io
+Fab | Varies | Marketplace with free 3D models, characters and environments | https://www.fab.com
+Fertile Soil Productions | Check page | Modular low poly villages, temples, terrain and spaceship blocks | https://fertile-soil-productions.itch.io
+Gobkit | CC0 | Rigged and animated low poly characters, animals and dinosaurs | https://gobkit.itch.io
+Gravy Assets | Free, no redistribution | Low poly nature kits, PSX trees, grass and horror props | https://gravyassets.itch.io
+Jinvira | Check page | Free low poly rock, tree and Unreal character animation samples | https://jinvira.itch.io
+Kenney 3D assets | Check page | Modular low poly kits for cities, nature, cars, space and dungeons | https://kenney.nl/assets/category:3D
+Khronos glTF Sample Assets | Varies | Reference glTF and GLB 3D models with PBR materials | https://github.com/KhronosGroup/glTF-Sample-Assets
+KinemIQ Studio | Varies | Browser library of game-ready humanoid animations in FBX, GLB and BVH | https://kinemiq.app
+LIFTLINE Frames: Pack 01 | CC BY | 4 rigged and textured mech characters in GLB and FBX | https://gallaex253.itch.io/liftline-frames-pack-01
+Low Poly People | CC BY | 18 rigged low poly humanoid characters by David Jalbert | https://davidjalbert.itch.io/low-poly-people
+Lowbit Lab | Free, no redistribution | Free PSX horror NPC, house and environment samplers | https://lowbitlab.itch.io
+Monogon | Check page | Voxel towns, dungeons, robots, spaceships and vehicles by Max Parata | https://monogon.itch.io
+NaiveGoblin | Check page | Low poly winter, western town and modular environment kits | https://naivegoblin.itch.io
+NASA 3D Resources | Check page | Official 3D models of spacecraft, rovers, satellites and planets | https://science.nasa.gov/3d-resources/
+Orvakoz | CC0 | Low poly modular fishing village and nature environment kits | https://orvakoz.itch.io
+Polyfork Catalog | CC BY | Low poly GLB 3D model catalog for web and game engines | https://github.com/lucas-martinic/polyfork-catalog
+Polygonal Mind CC0 3D Models | CC0 | Over 900 low poly GLB buildings, props and environment pieces | https://github.com/ToxSam/cc0-models-Polygonal-Mind
+PSX Style Cars | CC0 | Retro low poly cars with textures and sound effects by GGBotNet | https://ggbot.itch.io/psx-style-cars
+Retro 3D Graphics Collection | Check page | Community collection of PS1-style retro 3D models | https://github.com/Miziziziz/Retro3DGraphicsCollection
+SciFi Vehicles Demo Pack | Free, no redistribution | 10 stylized sci-fi vehicles in GLB, FBX and OBJ formats | https://vaelntn.itch.io/scifi-vehicles-demo-pack
+SFU Motion Capture Database | Free, non-commercial | Academic human and martial arts motion capture data | https://mocap.cs.sfu.ca
+Smithsonian 3D Digitization | Check page | Photogrammetry 3D scans of museum artifacts, fossils and specimens | https://3d.si.edu
+Stark Crafts | Check page | PS1-style dark fantasy horror, forest and dungeon 3D packs | https://starkcrafts.itch.io
+The Base Mesh | CC0 | Clean base meshes of people, animals, props and vehicles | https://www.thebasemesh.com
+The Fool's Foundry | CC0 | Modular low poly medieval tavern and village kits | https://the-fools-foundry.itch.io
+Tiny Treats | Check page | Stylized low poly interiors, furniture, cafes and food props | https://tinytreats.itch.io
+Vuena | Check page | Free low poly and PBR samplers for animals, interiors and props | https://vuena.itch.io
+WillowBoxArt | Check page | Stylized toon modular props, kitchen and seasonal 3D samples | https://willowboxart.itch.io
+Zsky | CC BY | Low poly medieval villages, RPG props, animals, food and weapons | https://zsky2000.itch.io
+Blender 3D models | Varies | Community Blender models and effects | https://www.blender-models.com/
+Free Character Animations (rancidmilk) | Check page | 2,000+ humanoid motion capture animations | https://rancidmilk.itch.io/free-character-animations
+SceneCrate | CC0 | Walkable 3D scenes with buildings, terrain and props as GLB | https://scenecrate.com/free-3d-game-assets
+Kenney Castle Kit | CC0 | Modular low poly castle walls, towers and siege weapons | https://kenney.nl/assets/castle-kit
+Kenney Food Kit | CC0 | Low poly food, drinks and kitchen items | https://kenney.nl/assets/food-kit
+Kenney Furniture Kit | CC0 | Low poly furniture for every room of a house | https://kenney.nl/assets/furniture-kit
+Kenney Nature Kit | CC0 | Low poly trees, rocks, plants, cliffs and paths | https://kenney.nl/assets/nature-kit
+Kenney Pirate Kit | CC0 | Low poly ships, islands, cannons and treasure | https://kenney.nl/assets/pirate-kit
+Kenney Platformer Kit | CC0 | Low poly platforms, hazards, coins and characters | https://kenney.nl/assets/platformer-kit
+Kenney Racing Kit | CC0 | Low poly race track pieces, cars and scenery | https://kenney.nl/assets/racing-kit
+Kenney Space Kit | CC0 | Low poly space base parts, rockets and astronauts | https://kenney.nl/assets/space-kit
