@@ -15,16 +15,42 @@ New here? Pick a [good first issue](https://github.com/loocnguyn/awesome-free-ga
 
 ## Use it with an AI agent
 
-Building a game with Claude Code, Cursor or another agent? Tell it:
+**Any agent** (Claude Code, Cursor, Codex and others): paste this into the chat.
 
 ```
 Use https://awesome-free-game-assets.vercel.app/llms.txt to find free assets for this game.
 ```
 
-The agent gets a short plain text list per category instead of the whole page. For code there is
-[assets.json](https://awesome-free-game-assets.vercel.app/assets.json), which says if a pack allows commercial use,
-needs credit, or may be redistributed. Claude Code users can copy [skills/free-game-assets](skills/free-game-assets) into
-`~/.claude/skills/` so it happens without asking.
+The agent reads a short plain text list per category instead of this whole page.
+
+**Claude Code**: install the skill once, and Claude can use the list on its own whenever a game needs art or audio.
+
+macOS, Linux or Git Bash:
+
+```bash
+mkdir -p ~/.claude/skills/free-game-assets
+curl -fsSL https://raw.githubusercontent.com/loocnguyn/awesome-free-game-assets/main/skills/free-game-assets/SKILL.md -o ~/.claude/skills/free-game-assets/SKILL.md
+```
+
+Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.claude\skills\free-game-assets" | Out-Null
+Invoke-WebRequest -UseBasicParsing https://raw.githubusercontent.com/loocnguyn/awesome-free-game-assets/main/skills/free-game-assets/SKILL.md -OutFile "$HOME\.claude\skills\free-game-assets\SKILL.md"
+```
+
+Then ask for what you need, or type `/free-game-assets`:
+
+```
+/free-game-assets 16x16 top down dungeon tiles, a hero and sword sounds, for a game I will sell
+```
+
+The skill picks packs that fit together, checks each license on the creator's page, asks before downloading, and keeps a
+`CREDITS.md`. The pack list is read from the website, so it is always current. Run the install command again to update
+the skill itself.
+
+**Your own tools**: [assets.json](https://awesome-free-game-assets.vercel.app/assets.json) has every pack with
+`commercial`, `credit` and `redistribute` set to true, false, or null when the creator's page must be read.
 
 ## Contents
 
