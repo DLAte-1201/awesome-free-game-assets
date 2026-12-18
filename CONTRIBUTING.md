@@ -13,7 +13,8 @@ Thanks for helping other game developers find free assets.
 
 3. Use one of the tags from the License key: CC0, CC BY, Free no redistribution, Free non-commercial, Varies,
    Check page. If the page is unclear, use Check page.
-4. Open a pull request with one asset or one small group of assets per request.
+4. Only edit README.md. The website rebuilds its gallery from the README on every deploy.
+5. Open a pull request with one asset or one small group of assets per request.
 
 ## Rules
 

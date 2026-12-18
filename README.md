@@ -1,5 +1,9 @@
 # Awesome Free Game Assets
 
+[![Free Game Assets](site/og.png)](https://awesome-free-game-assets.vercel.app)
+
+**Browse the gallery with previews, search and license filters: [awesome-free-game-assets.vercel.app](https://awesome-free-game-assets.vercel.app)**
+
 A hand-checked list of free game assets from itch.io, GitHub and the wider web: characters, monsters, tilesets,
 items, effects, 3D models, textures, sound effects, music, fonts and the tools to make your own.
 
