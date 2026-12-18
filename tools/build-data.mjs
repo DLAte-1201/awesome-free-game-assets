@@ -21,6 +21,7 @@ const UNKNOWN = { commercial: null, credit: null, redistribute: null };
 // Pages whose own preview image is blank, an error or a bot check: the site draws a cover instead.
 const NO_IMAGE = new Set(["ghosthack-free-sample-packs", "smithsonian-3d-digitization", "incompetech-kevin-macleod", "peritune", "signature-sounds", "teknoaxe"]);
 
+const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const items = [];
 let section = null;
 for (const line of readme.split(/\r?\n/)) {
@@ -46,11 +47,12 @@ async function ogImage(url) {
 
 for (let i = 0; i < items.length; i += 8) {
   await Promise.all(items.slice(i, i + 8).map(async (a) => {
-    a.image = (await ogImage(a.url)) ?? cached.get(a.url) ?? null;
+    // A pack that already has a thumbnail needs no request, so a deploy takes seconds.
+    const done = existsSync(`site/thumbs/${slug(a.name)}.jpg`);
+    a.image = (done ? null : await ogImage(a.url)) ?? cached.get(a.url) ?? null;
   }));
 }
 // Prefer the local thumbnail made by tools/thumbs.py: it always loads and shows the whole image.
-const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 for (const a of items) {
   const t = `thumbs/${slug(a.name)}.jpg`;
   if (existsSync(`site/${t}`)) a.thumb = t;
