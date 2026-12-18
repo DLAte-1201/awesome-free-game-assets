@@ -1,0 +1,15 @@
+name: Report a dead link
+description: A link on the list is broken, moved or no longer free.
+labels: ["dead link"]
+body:
+  - type: input
+    id: row
+    attributes:
+      label: Pack name or link
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong
+      placeholder: The page returns 404. The pack moved to ...
