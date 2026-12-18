@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Free Game Assets</title>
+<meta name="description" content="Hand-checked free game assets from itch.io, GitHub and more: sprites, tilesets, 3D, sound, music, fonts. Every one shows its license.">
+<meta property="og:title" content="Awesome Free Game Assets">
+<meta property="og:description" content="Hand-checked free game assets with the license of each one.">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23171226'/><rect x='3' y='3' width='10' height='10' fill='%23ffcd4a'/><rect x='6' y='6' width='4' height='4' fill='%23171226'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#120e1f; --panel:#1d1730; --line:#2e2547; --text:#ece6ff; --muted:#a89dc8; --gold:#ffcd4a;
+          --cc0:#4fd88a; --by:#5aa8ff; --nored:#ffb340; --nc:#ff6b6b; --var:#b66dff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 Inter, system-ui, sans-serif; }
+  a { color:inherit; }
+  header { padding:48px 20px 24px; text-align:center;
+           background: radial-gradient(ellipse at top, #2b1f4d 0%, var(--bg) 70%); }
+  h1 { font-family:Silkscreen, monospace; font-weight:400; font-size:clamp(28px,5vw,48px); margin:0 0 8px;
+       color:var(--gold); text-shadow:4px 4px 0 #6b3fd1; letter-spacing:1px; }
+  header p { margin:0 auto 20px; max-width:620px; color:var(--muted); }
+  .links { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .btn { font-family:Silkscreen, monospace; text-decoration:none; padding:10px 16px; border:2px solid var(--gold);
+         color:var(--gold); box-shadow:4px 4px 0 #6b3fd1; background:var(--panel); }
+  .btn:hover { transform:translate(-1px,-1px); box-shadow:5px 5px 0 #6b3fd1; }
+  main { max-width:1240px; margin:0 auto; padding:0 20px 60px; }
+  .bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:14px 0; border-bottom:2px solid var(--line); }
+  input { width:100%; padding:12px 14px; background:var(--panel); border:2px solid var(--line); color:var(--text);
+          font:inherit; outline:none; }
+  input:focus { border-color:var(--gold); }
+  .chips { display:flex; gap:6px; margin-top:10px; overflow-x:auto; scrollbar-width:none; }
+  .chips::-webkit-scrollbar { display:none; }
+  .chip { cursor:pointer; padding:5px 10px; border:2px solid var(--line); background:transparent; color:var(--muted);
+          font:12px Silkscreen, monospace; white-space:nowrap; flex:none; }
+  .chip.on { border-color:var(--gold); color:var(--gold); background:#2a2140; }
+  .count { color:var(--muted); font-size:13px; margin:14px 0 10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:16px; }
+  .card { display:flex; flex-direction:column; text-decoration:none; background:var(--panel); border:2px solid var(--line);
+          transition:transform .12s, border-color .12s; }
+  .card:hover { transform:translateY(-3px); border-color:var(--gold); }
+  .thumb { aspect-ratio:16/10; background:#0c0915; overflow:hidden; display:grid; place-items:center; }
+  .thumb img { width:100%; height:100%; object-fit:cover; image-rendering:pixelated; }
+  .ph { font-family:Silkscreen, monospace; font-size:34px; color:#3d3260; }
+  .body { padding:12px 14px 14px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .name { font-weight:600; font-size:16px; }
+  .what { color:var(--muted); font-size:13px; flex:1; }
+  .meta { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:11px; }
+  .cat { color:var(--muted); }
+  .lic { padding:2px 7px; border:1px solid; font-family:Silkscreen, monospace; white-space:nowrap; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:30px 20px; border-top:2px solid var(--line); }
+  .empty { color:var(--muted); padding:40px 0; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Free Game Assets</h1>
+  <p>Hand-checked sprites, tilesets, 3D models, sound, music and fonts from itch.io, GitHub and the web.
+     Every pack shows its license, so you know what you can ship.</p>
+  <div class="links">
+    <a class="btn" href="https://github.com/loocnguyn/awesome-free-game-assets">Star on GitHub</a>
+    <a class="btn" href="https://github.com/loocnguyn/awesome-free-game-assets/blob/main/CONTRIBUTING.md">Add an asset</a>
+  </div>
+</header>
+<main>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search: knight, dungeon, 8-bit, ui..." aria-label="Search assets">
+    <div class="chips" id="cats"></div>
+    <div class="chips" id="lics"></div>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>Links go to the creators' own pages. Licenses change, so the creator's page is the final word.
+  This site hosts no asset files.</footer>
+<script>
+const LIC = [
+  ["All licenses", () => true],
+  ["CC0", (l) => l.startsWith("CC0")],
+  ["Commercial OK", (l) => !/non-commercial|Check page|Varies/.test(l)],
+  ["CC BY", (l) => l.startsWith("CC BY")],
+];
+const color = (l) => l.startsWith("CC0") ? "var(--cc0)" : l.startsWith("CC BY") ? "var(--by)"
+  : /non-commercial/.test(l) ? "var(--nc)" : /no redistribution/.test(l) ? "var(--nored)" : "var(--var)";
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let all = [], cat = "All", lic = 0, query = "";
+
+function chips(el, labels, active, onPick) {
+  el.innerHTML = labels.map((l, i) => `<button class="chip${i === active ? " on" : ""}" data-i="${i}">${esc(l)}</button>`).join("");
+  el.onclick = (e) => { const b = e.target.closest(".chip"); if (b) onPick(+b.dataset.i); };
+}
+
+function render() {
+  const cats = ["All", ...new Set(all.map((a) => a.category))];
+  chips(document.getElementById("cats"), cats, cats.indexOf(cat), (i) => { cat = cats[i]; render(); });
+  chips(document.getElementById("lics"), LIC.map((x) => x[0]), lic, (i) => { lic = i; render(); });
+  const q = query.toLowerCase();
+  const list = all.filter((a) => (cat === "All" || a.category === cat) && LIC[lic][1](a.license)
+    && (!q || `${a.name} ${a.what} ${a.category}`.toLowerCase().includes(q)));
+  document.getElementById("count").textContent = `${list.length} of ${all.length} assets`;
+  document.getElementById("grid").innerHTML = list.length ? list.map((a) => `
+    <a class="card" href="${esc(a.url)}" target="_blank" rel="noopener">
+      <div class="thumb">${a.image
+        ? `<img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'${esc(a.name[0])}'}))">`
+        : `<span class="ph">${esc(a.name[0])}</span>`}</div>
+      <div class="body">
+        <div class="name">${esc(a.name)}</div>
+        <div class="what">${esc(a.what)}</div>
+        <div class="meta"><span class="cat">${esc(a.category)}</span>
+          <span class="lic" style="color:${color(a.license)}">${esc(a.license)}</span></div>
+      </div>
+    </a>`).join("") : `<div class="empty">Nothing matches. Know a pack? Add it on GitHub.</div>`;
+}
+
+let t;
+document.getElementById("q").addEventListener("input", (e) => {
+  clearTimeout(t); t = setTimeout(() => { query = e.target.value.trim(); render(); }, 150);
+});
+fetch("assets.json").then((r) => r.json()).then((d) => { all = d; render(); });
+</script>
+</body>
+</html>
