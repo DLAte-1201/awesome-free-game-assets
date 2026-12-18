@@ -183,6 +183,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Top-Down Prototype Character (Snoblin)](https://snoblin.itch.io/top-down-prototype-character-free) | 4-directional pixel hero base for RPG prototyping | Check page |
 | [Tradefolk: 32 Townsfolk NPCs](https://hopefulsham.itch.io/tradefolk) | 32 top down 16x16 townsfolk NPCs with portraits | Check page |
 | [Liberated Pixel Cup](https://lpc.opengameart.org) | Large shared set of top down RPG characters, tiles and items in one style | CC BY-SA, credit required |
+| [SpriteLib](https://www.widgetworx.com/spritelib/) | Classic set of static and animated 2D sprites | Check page |
 
 ## 2D tilesets and environments
 
@@ -319,6 +320,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Stealthix Animated Fires](https://stealthix.itch.io/animated-fires) | Looping pixel art fire and flame animations | CC0 |
 | [Super Pixel Effects Mini Pack 1](https://untiedgames.itch.io/super-pixel-effects-mini-pack-1) | Animated pixel explosions, smoke and impact effects | Check page |
 | [XYEzawr](https://xyezawr.itch.io) | Over 20 free pixel effect packs for fire, explosions, blood and magic | Free, no redistribution |
+| [pixelfx.io](https://pixelfx.io/) | Animated pixel art effects with recoloring and sprite sheet export | Free |
 
 ## Icons and UI
 
@@ -368,6 +370,13 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Sprout Lands UI Pack](https://cupnooble.itch.io/sprout-lands-ui-pack) | Cozy pixel menu frames, buttons, sliders and icons | Free, non-commercial |
 | [ToffeeCraft](https://toffeecraft.itch.io) | Cozy, retro and fantasy pixel UI kits and buttons | Check page |
 | [Wenrexa](https://wenrexa.itch.io) | Sci-fi, minimal and casual game UI kits and icons | Check page |
+| [2D Cartoon Mobile Game UI Pack](https://graphicburger.com/mobile-game-gui/) | Layered PSD of cartoon buttons, panels and icons | Check page |
+| [420 Pixel Art Icons for RPGs](https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453) | Item, weapon and skill icons for RPGs | Check page |
+| [Controller and Keyboard Prompts](https://thoseawesomeguys.com/prompts/) | Button prompts for Xbox, PlayStation, Switch, Steam Deck and keyboard | CC0 |
+| [Google Material Icons](https://fonts.google.com/icons) | Thousands of clean interface icons as SVG, PNG and font | Free |
+| [Iconify](https://icon-sets.iconify.design/) | Search across 200,000+ open source icons | Varies |
+| [Iconito Game Food Icons](https://iconi.to/game-food-icons) | Food icons for cooking, farming and cozy games | Free |
+| [Iconmonstr](https://iconmonstr.com/) | Simple black interface icons | Check page |
 
 ## 3D models
 
@@ -430,6 +439,10 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Vuena](https://vuena.itch.io) | Free low poly and PBR samplers for animals, interiors and props | Check page |
 | [WillowBoxArt](https://willowboxart.itch.io) | Stylized toon modular props, kitchen and seasonal 3D samples | Check page |
 | [Zsky](https://zsky2000.itch.io) | Low poly medieval villages, RPG props, animals, food and weapons | CC BY |
+| [Blender 3D models](https://www.blender-models.com/) | Community Blender models and effects | Varies |
+| [Free Character Animations (rancidmilk)](https://rancidmilk.itch.io/free-character-animations) | 2,000+ humanoid motion capture animations | Check page |
+| [NASA 3D Resources](https://nasa3d.arc.nasa.gov/models) | Spacecraft, planets and space objects from NASA | Check page |
+| [SceneCrate](https://scenecrate.com/free-3d-game-assets) | Walkable 3D scenes with buildings, terrain and props as GLB | CC0 |
 
 ## Textures and HDRIs
 
@@ -466,6 +479,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Yughues (Nobiax) on OpenGameArt](https://opengameart.org/users/yughues) | Large archive of seamless PBR surface textures and 3D foliage | Check page |
 | [3DTexel](https://3dtexel.com/free-library/) | Handmade PBR materials, HDRIs, decals and models | CC0 |
 | [CC0 Materials](https://cc0materials.com) | PBR textures up to 4K with OpenGL and DirectX normal maps | CC0 |
+| [TextureKing](https://www.textureking.com/) | Free stock textures of stone, wood, metal and more | Check page |
+| [Textures for Free](https://texturesforfree.com/) | 4,500+ high resolution photo textures | Check page |
 
 ## Sound effects
 
@@ -562,6 +577,10 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Wikimedia Commons Sound Effects](https://commons.wikimedia.org/wiki/Category:Sound_effects) | Openly licensed sound effects uploaded by the Wikimedia community | Varies |
 | [Zombies Sound Pack](https://opengameart.org/content/zombies-sound-pack) | Zombie groans, bites and vocalizations by artisticdude | CC0 |
 | [Signature Sounds](https://signaturesounds.org) | 50+ sound packs: foley, impacts, ambience and more | CC0 |
+| [8-Bit Arcade SFX Free Lite](https://yetiancai.itch.io/8-bit-arcade-sfx-free-lite-24-sounds) | 24 synthesized 8-bit sounds: coins, jumps, lasers, jingles | Free |
+| [Circuit UI SFX Free Sample](https://secondwindmc.github.io/circuit-ui-sfx.html) | 12 retro UI sound effects in WAV | CC0 |
+| [DailySounds](https://dailysounds.org/) | Searchable sound effects with browser previews | Check page |
+| [PacDV](https://www.pacdv.com/sounds/index.html) | Royalty free sound effects by category | Check page |
 
 ## Music
 
@@ -614,6 +633,9 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [VOiD1 Gaming Free Horror Music Pack](https://void1gaming.itch.io/free-horror-music-pack) | Tense horror and thriller background music loops | Check page |
 | [White Bat Audio (Karl Casey)](https://whitebataudio.com) | Synthwave, cyberpunk, darksynth and horror tracks | Check page |
 | [Yogi (Tronimal)](https://tronimal.itch.io) | Game Boy music packs and sound effects in UGE and WAV | CC BY |
+| [CC Hound](https://cchound.com) | Curated Creative Commons music, filterable by mood and genre | Varies |
+| [Free Loop Project](https://sleepfacingwest.com/) | Free music loops for games | Check page |
+| [Purple Planet](https://www.purple-planet.com/) | Royalty free music tracks by mood | Check page |
 
 ## Fonts
 
@@ -654,6 +676,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Uncut](https://uncut.wtf) | Contemporary open source display and sans fonts | Varies |
 | [V3X3D](https://v3x3d.itch.io) | Fantasy, retro and micro pixel font packs | Check page |
 | [Velvetyne Type Foundry](https://velvetyne.fr/) | Open source display and stylized typefaces | Varies |
+| [Bitmap Fonts (ianhan)](https://github.com/ianhan/BitmapFonts) | Bitmap fonts collected from demoscene archives | Check page |
 
 ## Tools to make your own
 
@@ -717,6 +740,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [UltraBox](https://ultraabox.github.io) | BeepBox mod supporting custom samples and extra synths | Free |
 | [VRoid Studio](https://vroid.com/en/studio) | Free 3D anime-style character creator with VRM export | Check page |
 | [Watabou's Procgen Arcana](https://watabou.github.io) | Browser generators for medieval cities, villages and dungeons | Free |
+| [FreeMoCap](https://freemocap.org) | Free motion capture from ordinary webcams | Free |
+| [Material Maker](https://github.com/RodZill4/material-maker) | Node based procedural texture and material editor | Free |
 
 ## Other curated lists
 
