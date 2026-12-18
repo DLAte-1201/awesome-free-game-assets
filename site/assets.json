@@ -45,6 +45,62 @@
   "thumb": "thumbs/quaternius.jpg"
  },
  {
+  "name": "Brackeys",
+  "url": "https://brackeys.itch.io",
+  "what": "2D platformer, 3D and audio starter bundles",
+  "license": "Check page",
+  "category": "Big libraries",
+  "image": null
+ },
+ {
+  "name": "Fab free assets",
+  "url": "https://www.fab.com/search?is_free=1",
+  "what": "Free 3D models, Megascans materials, environments and audio",
+  "license": "Varies",
+  "category": "Big libraries",
+  "image": "https://static.fab.com/static/builds/web/dist/frontend/assets/images/seo/fdf942ac474b5c4825413520bb6fd4eb-v1.webp"
+ },
+ {
+  "name": "GameDev Market",
+  "url": "https://www.gamedevmarket.net",
+  "what": "Game asset store with free 2D, 3D, GUI and audio sections",
+  "license": "Free, no redistribution",
+  "category": "Big libraries",
+  "image": null
+ },
+ {
+  "name": "Godot Asset Library",
+  "url": "https://godotengine.org/asset-library/asset",
+  "what": "Community plugins, materials, shaders, templates and demo assets",
+  "license": "Varies",
+  "category": "Big libraries",
+  "image": null
+ },
+ {
+  "name": "Reiner's Tilesets",
+  "url": "https://www.reinerstilesets.de",
+  "what": "Isometric 2D sprites, tilesets, 3D meshes, textures and sounds",
+  "license": "Check page",
+  "category": "Big libraries",
+  "image": null
+ },
+ {
+  "name": "Screaming Brain Studios",
+  "url": "https://screamingbrainstudios.com",
+  "what": "Seamless textures, isometric and top-down tiles, backgrounds and UI",
+  "license": "Check page",
+  "category": "Big libraries",
+  "image": null
+ },
+ {
+  "name": "Unity Asset Store (Free)",
+  "url": "https://assetstore.unity.com/top-assets/top-free",
+  "what": "Free 3D models, 2D sprites, audio, shaders and tools",
+  "license": "Check page",
+  "category": "Big libraries",
+  "image": "https://unity-assetstorev2-prd.storage.googleapis.com/cdn-origin/images/logo.png?v=1"
+ },
+ {
   "name": "LuizMelo",
   "url": "https://luizmelo.itch.io",
   "what": "Detailed animated pixel heroes, wizards, warriors and bosses",
@@ -202,6 +258,734 @@
   "url": "https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator/",
   "what": "Build your own RPG character sheet in the browser",
   "license": "CC BY-SA, credit required",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "2-Bit Doodle People (Buch)",
+  "url": "https://opengameart.org/content/2-bit-doodle-people",
+  "what": "Retro 4-color pixel characters",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/2bitfaces-pre.png"
+ },
+ {
+  "name": "2D Characters - Casual Monsters",
+  "url": "https://layerlab.itch.io/2d-characters-casual-monsters",
+  "what": "Cartoon vector monster characters",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "2D Top-Down Character Template (Zegley)",
+  "url": "https://zegley.itch.io/2d-pixel-art-top-down-character-template",
+  "what": "3/4 view animated pixel character base template",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI5ODk1MDI1LmdpZg==/original/2yFSzD.gif"
+ },
+ {
+  "name": "Animated Character Pack (Szadi art)",
+  "url": "https://szadiart.itch.io/animated-character-pack",
+  "what": "Side view animated fantasy pixel characters",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI3MDE1NTcucG5n/original/Fp1g91.png"
+ },
+ {
+  "name": "Animated Mini Characters 3 (LimeZu)",
+  "url": "https://limezu.itch.io/animated-mini-characters-3-platform-free",
+  "what": "Small animated pixel characters for platformers",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI3NTA5MjguZ2lm/original/udYnDH.gif"
+ },
+ {
+  "name": "Animated Pixel Knight (rvros)",
+  "url": "https://rvros.itch.io/animated-pixel-knight-game-asset",
+  "what": "Side view animated pixel knight for RPGs and platformers",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Animated Pixel Slime (rvros)",
+  "url": "https://rvros.itch.io/animated-pixel-slime",
+  "what": "Side view animated pixel slime enemy",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Animated Slimes 16x16",
+  "url": "https://stealthix.itch.io/animated-slimes-16x16-px",
+  "what": "Multi-color animated 16x16 pixel slime enemies",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Animated Stick Figure Character 2D",
+  "url": "https://rgsdev.itch.io/animated-stick-figure-character-2d-free-cc0",
+  "what": "Hand drawn animated vector stick figure",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzEzNDUwNDgzLnBuZw==/original/F8orru.png"
+ },
+ {
+  "name": "Arcane Mage",
+  "url": "https://nightcatworks.itch.io/arcane-mage",
+  "what": "Dark fantasy animated pixel wizard with 9 actions",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "AW - Lich King",
+  "url": "https://artistworld.itch.io/aw-lich-king",
+  "what": "Animated floating lich boss with 4 color palettes",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzMyNzQxNjYyLnBuZw==/original/iWlpin.png"
+ },
+ {
+  "name": "AW - Skeleton Warrior",
+  "url": "https://artistworld.itch.io/aw-skeleton-warrior",
+  "what": "Animated side view sword and shield skeleton",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzMyNjc5Njc2LnBuZw==/original/zcu6Dv.png"
+ },
+ {
+  "name": "Bandits (Sven)",
+  "url": "https://sventhole.itch.io/bandits",
+  "what": "Light and heavy animated side view pixel bandit enemies",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzMxMzExNzUucG5n/original/26irOc.png"
+ },
+ {
+  "name": "Birds (Onocentaur)",
+  "url": "https://onocentaur.itch.io/birds",
+  "what": "Animated pixel bird sprites for games",
+  "license": "Free",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE0MTAyMTY0LmdpZg==/original/H%2FoLLR.gif"
+ },
+ {
+  "name": "Boss Pack LITE: King Slime",
+  "url": "https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss",
+  "what": "64x64 4-directional animated slime boss",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzMyNjUzMDE0LmdpZg==/original/Q1N%2BBG.gif"
+ },
+ {
+  "name": "Boss: Mecha-Stone Golem",
+  "url": "https://darkpixel-kronovi.itch.io/boss-mecha-stone-golem",
+  "what": "Animated pixel stone golem boss with 8 actions",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Boss: Undead Executioner",
+  "url": "https://darkpixel-kronovi.itch.io/boss-undead-executioner",
+  "what": "Animated pixel reaper boss with attack and spell frames",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Brackeys Platformer Bundle",
+  "url": "https://brackeysgames.itch.io/brackeys-platformer-bundle",
+  "what": "16x16 platformer knight, slime enemies and level tiles",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE1Mzk1MDYyLnBuZw==/original/tvwdSw.png"
+ },
+ {
+  "name": "Calciumtrice RPG Sprites",
+  "url": "https://opengameart.org/users/calciumtrice",
+  "what": "Animated 32x32 pixel heroes, monsters and animals",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/pictures/picture-23112-1676550941.png"
+ },
+ {
+  "name": "Cats Pixel Asset Pack (Pop Shop Packs)",
+  "url": "https://pop-shop-packs.itch.io/cats-pixel-asset-pack",
+  "what": "Animated pixel cat sprites in multiple coats",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzExMTUyMjg1LmdpZg==/original/4ypNdV.gif"
+ },
+ {
+  "name": "Crab Enemy 16x16",
+  "url": "https://camacebra.itch.io/crab-enemy-pixel-art-16x16",
+  "what": "Animated 16x16 pixel crab enemy",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Creature Lair - Goblins",
+  "url": "https://caiomarcelpixel.itch.io/creature-lair-goblins",
+  "what": "Animated pixel goblin enemies and lair elements",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Dino Characters (Arks)",
+  "url": "https://arks.itch.io/dino-characters",
+  "what": "4 animated 24x24 pixel dinosaur characters",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzUxNTU0MTUuZ2lm/original/%2BSpagG.gif"
+ },
+ {
+  "name": "Dungeon Crawl 32x32 Tiles",
+  "url": "https://opengameart.org/content/dungeon-crawl-32x32-tiles",
+  "what": "32x32 roguelike library of heroes, monsters and items",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/tiles_tiny_sample_2.png"
+ },
+ {
+  "name": "Dungeon Hero (Pixel-Poem)",
+  "url": "https://pixel-poem.itch.io/dungeon-hero",
+  "what": "Animated top down 16x16 RPG dungeon hero",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzExNDAyODg3LmdpZg==/original/F%2FgP6%2B.gif"
+ },
+ {
+  "name": "Elementals: Leaf Ranger",
+  "url": "https://chierit.itch.io/elementals-leaf-ranger",
+  "what": "Animated side view pixel archer with nature bow attacks",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzkwMTIyMDYuZ2lm/original/Uk4HqB.gif"
+ },
+ {
+  "name": "Elementals: Water Priestess",
+  "url": "https://chierit.itch.io/elementals-water-priestess",
+  "what": "Animated side view pixel spellcaster with water skill effects",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzg3MjU2MTcuZ2lm/original/4vxSzw.gif"
+ },
+ {
+  "name": "Fantasy Knight (aamatniekss)",
+  "url": "https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character",
+  "what": "Side view animated pixel knight with sword attacks",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzcxNDkyNjAuZ2lm/original/t4xEzG.gif"
+ },
+ {
+  "name": "Flame Demons (Sven)",
+  "url": "https://sventhole.itch.io/flame-demons",
+  "what": "64x64 animated pixel fire demon enemies",
+  "license": "Free",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Foozle: Legend Main Character",
+  "url": "https://foozlecc.itch.io/legend-main-character",
+  "what": "Animated top down fantasy RPG hero",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE2ODYzNTIyLnBuZw==/original/h5f4U6.png"
+ },
+ {
+  "name": "Foozle: Realm of Critters Enemy Pack 1",
+  "url": "https://foozlecc.itch.io/realm-of-critters-enemy-pack-1-pixel-art",
+  "what": "Animated pixel fantasy creature enemies",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Free 3 Cyberpunk Sprites",
+  "url": "https://free-game-assets.itch.io/free-3-cyberpunk-sprites-pixel-art",
+  "what": "Animated side view cyberpunk man, woman and cyborg sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzU5MTI4OTguanBn/original/pdCjlR.jpg"
+ },
+ {
+  "name": "Free 3 Zombies Pixelated Pack",
+  "url": "https://free-game-assets.itch.io/free-3-zombies-pixelated-pack",
+  "what": "Three animated side view pixel zombie enemies",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Free Animated Slime Enemy Sprites",
+  "url": "https://atelier-10e.itch.io/free-animated-slime-enemy-sprites",
+  "what": "16x16 animated slimes in 8 colors",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Free Pixel Art Dragons",
+  "url": "https://magicae-games.itch.io/free-pixel-art-dragons",
+  "what": "4-directional 32x32 animated dragon sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzIxNzQ4ODY4LnBuZw==/original/k9UXmt.png"
+ },
+ {
+  "name": "Free Pixel Art Enemies (jaelim)",
+  "url": "https://jaelim.itch.io/free-pixel-art-enemies-side-view-platformer-sprites",
+  "what": "Side view animated skeleton, slime and bat enemies",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Free Pixel Knight Sprites (jaelim)",
+  "url": "https://jaelim.itch.io/free-pixel-knight-sprites",
+  "what": "Side view animated sword and shield pixel knight",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Free Space Runner Pack",
+  "url": "https://mattwalkden.itch.io/free-space-runner-pack",
+  "what": "Animated sci-fi astronaut and alien character sprites",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzQ2NzkyODQucG5n/original/oFkCU1.png"
+ },
+ {
+  "name": "Froggo!",
+  "url": "https://duckhive.itch.io/froggo",
+  "what": "16-bit animated pixel frog character",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzEzMDEwMzQzLmdpZg==/original/pQyANS.gif"
+ },
+ {
+  "name": "Garden Birds Pixel Asset Pack",
+  "url": "https://pop-shop-packs.itch.io/garden-birds-pixel-asset-pack",
+  "what": "Animated pixel songbirds and garden birds",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Generic Dungeon Pack",
+  "url": "https://vacaroxa.itch.io/generic-dungeon-pack",
+  "what": "Pixel dungeon heroes, enemies and environment tiles",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Glitch Public Domain Game Art",
+  "url": "https://archive.org/details/glitch-public-domain-game-art",
+  "what": "Hand drawn 2D characters, animals and creatures from Glitch",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://archive.org/services/img/glitch-public-domain-game-art/full/pct:300/0/default.jpg"
+ },
+ {
+  "name": "Gobu-Gobu Goblins",
+  "url": "https://chiecola.itch.io/gobu-gobu-goblins",
+  "what": "Animated pixel goblin enemy sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE1NTU0NDAyLmdpZg==/original/l%2F04sH.gif"
+ },
+ {
+  "name": "GrafxKid Sprite Packs",
+  "url": "https://grafxkid.itch.io",
+  "what": "Retro 8-bit and 16-bit platformer characters and enemies",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzU5MjU3MzIuanBn/508x254%23bb/MqmDwZ.jpg"
+ },
+ {
+  "name": "Hand-Drawn Square Characters (8 Directions)",
+  "url": "https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0",
+  "what": "Top down hand drawn characters animated in 8 directions",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzEzNTQyNzUxLnBuZw==/original/axxGR6.png"
+ },
+ {
+  "name": "Hero Knight (Sven)",
+  "url": "https://sventhole.itch.io/hero-knight",
+  "what": "Side view pixel knight with sword, shield and block animations",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzMwMTA3NDIuZ2lm/original/zH%2FYCo.gif"
+ },
+ {
+  "name": "Hooded Protagonist (Penzilla)",
+  "url": "https://penzilla.itch.io/hooded-protagonist",
+  "what": "Side view animated hooded pixel hero",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzEzMDU2OTQ5LmdpZg==/original/sjKX%2Fc.gif"
+ },
+ {
+  "name": "Idle Animals (ToffeeCraft)",
+  "url": "https://toffeecraft.itch.io/idle-animals-free",
+  "what": "10 retro pixel animals with idle animations",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzIwOTM1NTQ1LmdpZg==/original/OuaF3g.gif"
+ },
+ {
+  "name": "Kenney Animal Pack Redux",
+  "url": "https://kenney.nl/assets/animal-pack-redux",
+  "what": "30 round cartoon 2D animal sprites and vectors",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://kenney.nl/media/pages/assets/animal-pack-remastered/e08024dab7-1677666930/preview.png"
+ },
+ {
+  "name": "Kenney Modular Characters",
+  "url": "https://kenney.nl/assets/modular-characters",
+  "what": "425 modular 2D vector character limbs, clothes and armor",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://kenney.nl/media/pages/assets/modular-characters/38079a52c2-1677670334/sample.png"
+ },
+ {
+  "name": "Kenney Monster Builder Pack",
+  "url": "https://kenney.nl/assets/monster-builder-pack",
+  "what": "Over 170 modular vector parts to build 2D monsters",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://kenney.nl/media/pages/assets/monster-builder-pack/82ac296d53-1677495442/sample.png"
+ },
+ {
+  "name": "Kenney Toon Characters 1",
+  "url": "https://kenney.nl/assets/toon-characters-1",
+  "what": "6 vector cartoon characters with 45 poses each",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://kenney.nl/media/pages/assets/toon-characters/90a61601f7-1677693113/preview.png"
+ },
+ {
+  "name": "LPC Character Bases",
+  "url": "https://opengameart.org/content/lpc-character-bases",
+  "what": "Modular top down RPG character bodies and animations",
+  "license": "CC BY-SA, credit required",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/preview_1126.png"
+ },
+ {
+  "name": "LPC Monsters",
+  "url": "https://opengameart.org/content/lpc-monsters",
+  "what": "Top down RPG monster sprites in Liberated Pixel Cup style",
+  "license": "CC BY-SA, credit required",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/monsters_6.png"
+ },
+ {
+  "name": "LPC Style Farm Animals",
+  "url": "https://opengameart.org/content/lpc-style-farm-animals",
+  "what": "Top down cows, pigs, chickens and farm animals",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/animalpreview_1.png"
+ },
+ {
+  "name": "Male and Female Sidescroller Characters",
+  "url": "https://gandalfhardcore.itch.io/free-pixel-art",
+  "what": "Side view animated male and female pixel characters",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE1ODkxOTMyLnBuZw==/original/EDcCts.png"
+ },
+ {
+  "name": "Medieval Fantasy Character Pack (OcO)",
+  "url": "https://oco.itch.io/medieval-fantasy-character-pack",
+  "what": "Side view animated fantasy hero and enemy sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzIyMzgwMTIuZ2lm/original/%2BLBnB8.gif"
+ },
+ {
+  "name": "MiniFolks - Villagers",
+  "url": "https://lyaseek.itch.io/minifolks-villagers",
+  "what": "Animated 32x32 pixel villagers and townsfolk",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Monster Asset Pack 16x16 (DeepDiveGameStudio)",
+  "url": "https://deepdivegamestudio.itch.io/monster-asset-pack-16x16",
+  "what": "Top down 16x16 fantasy monster sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Monster Pack Character (Admurin)",
+  "url": "https://admurin.itch.io/free-monster-pack-character",
+  "what": "Animated pixel monster enemy sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE0MzY1NDI5LmdpZg==/original/6Lg0%2Bq.gif"
+ },
+ {
+  "name": "Mr Placeholder Jr.",
+  "url": "https://stealthix.itch.io/mr-placeholder-jr-character",
+  "what": "Modular animated platformer character with source files",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Mystic Woods",
+  "url": "https://game-endeavor.itch.io/mystic-woods",
+  "what": "16x16 top down hero, slime enemies and forest tiles",
+  "license": "Free, non-commercial",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzc2OTY1NjEucG5n/original/ad14v4.png"
+ },
+ {
+  "name": "Necromancer (CreativeKind)",
+  "url": "https://creativekind.itch.io/necromancer-free",
+  "what": "Animated dark fantasy pixel necromancer with spell frames",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzgyMDM3MDAuZ2lm/original/wodCjv.gif"
+ },
+ {
+  "name": "NightBorne Warrior",
+  "url": "https://creativekind.itch.io/nightborne-warrior",
+  "what": "Dark fantasy animated pixel warrior and boss sprite",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzU2OTQ0NDIuZ2lm/original/RLQ74g.gif"
+ },
+ {
+  "name": "Ninja Adventure Free Sprites (pzUH)",
+  "url": "https://pzuh.itch.io/ninja-adventure-free-sprites",
+  "what": "Side view animated ninja boy and girl sprites",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI4NDY5NzcuanBn/original/gigI2w.jpg"
+ },
+ {
+  "name": "Pipoya Free RPG Monster Pack",
+  "url": "https://pipoya.itch.io/pipoya-free-rpg-monster-pack",
+  "what": "Front view RPG battle monster sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Pipoya RPG Character Sprites 32x32",
+  "url": "https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32",
+  "what": "Top down 4-directional RPG heroes and NPCs",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI0NzI3OTMucG5n/original/iO%2BHiV.png"
+ },
+ {
+  "name": "Pixel Astronaut",
+  "url": "https://dizabanik.itch.io/pixel-astronaut",
+  "what": "16x16 animated pixel astronaut with jump and repair moves",
+  "license": "Free",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Pixel Frog: Pirate Bomb",
+  "url": "https://pixelfrog-assets.itch.io/pirate-bomb",
+  "what": "Bomb throwing pirate hero and animated enemy crew",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI1NzYyOTEucG5n/original/xF8kUM.png"
+ },
+ {
+  "name": "Pixel Frog: Tiny Swords",
+  "url": "https://pixelfrog-assets.itch.io/tiny-swords",
+  "what": "Top down knights, goblins, buildings and terrain",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzIzMzE1ODI5LnBuZw==/original/9se6fT.png"
+ },
+ {
+  "name": "Pixel Frog: Treasure Hunters",
+  "url": "https://pixelfrog-assets.itch.io/treasure-hunters",
+  "what": "Pirate platformer hero, enemies, traps and terrain",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzQyMDM2MTMuZ2lm/original/ZD9Se3.gif"
+ },
+ {
+  "name": "Pixel Monster RPG Pack (BDragon1727)",
+  "url": "https://bdragon1727.itch.io/pixel-monster-rpg-pack",
+  "what": "Retro RPG monster sprites (free version non-commercial)",
+  "license": "Free, non-commercial",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzUyNzQyNzEuZ2lm/original/cqxbQo.gif"
+ },
+ {
+  "name": "Platform Character Free (La Red Games)",
+  "url": "https://laredgames.itch.io/platform-character-free",
+  "what": "Cartoon 2D animated platformer character",
+  "license": "Free",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Platformer/Metroidvania Asset Pack (o-lobster)",
+  "url": "https://o-lobster.itch.io/platformer-metroidvania-asset-pack",
+  "what": "Side view platformer hero, enemies and tiles",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "playerSprites (Analog Studios)",
+  "url": "https://analogstudios.itch.io/playersprites",
+  "what": "Small retro animated platformer hero sprite sheets",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzExMzIxMTQ3LmdpZg==/original/Q283dg.gif"
+ },
+ {
+  "name": "Retro Hell Space",
+  "url": "https://petricakegames.itch.io/retro-hell-space-sci-fi-tileset",
+  "what": "Animated pixel astronaut, sci-fi enemies and tiles",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzczMTAwNzMucG5n/original/oGrDd4.png"
+ },
+ {
+  "name": "Rocky Roads",
+  "url": "https://essssam.itch.io/rocky-roads",
+  "what": "16x16 platformer characters, enemies, animals and terrain",
+  "license": "CC0",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzExMjMwNTg2LmdpZg==/original/a2VqGx.gif"
+ },
+ {
+  "name": "Rogue Knight (Kronovi)",
+  "url": "https://darkpixel-kronovi.itch.io/rogue-knight",
+  "what": "Dark fantasy animated side view pixel knight",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzQzMjUxNzAucG5n/original/qMwkl2.png"
+ },
+ {
+  "name": "Skeleton Sprite Pack (Jesse Munguia)",
+  "url": "https://jesse-m.itch.io/skeleton-sprite-pack",
+  "what": "Side view animated pixel skeleton enemy",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Slime Character (NYKNCK)",
+  "url": "https://nyknck.itch.io/slime-character",
+  "what": "Animated pixel slime character sprites",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI2NjI3NTgucG5n/original/Cyti5x.png"
+ },
+ {
+  "name": "Sole Female (PixiVan)",
+  "url": "https://pixivan.itch.io/sole-female-free-version",
+  "what": "Side view animated pixel heroine with platformer moves",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzE4NTE3MTgwLnBuZw==/original/d5SpE7.png"
+ },
+ {
+  "name": "Space Man 2D Game Character",
+  "url": "https://marwamj.itch.io/space-man-2d-game-character",
+  "what": "Cartoon 2D animated astronaut sprite",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1hZ2UvMjYyNDI2LzEyNjE2MDkucG5n/original/5zFsJw.png"
+ },
+ {
+  "name": "Time Fantasy Mini Sprites",
+  "url": "https://finalbossblues.itch.io/time-fantasy-expansion-mini-sprites",
+  "what": "Top down 16-bit miniature RPG characters",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Tiny 16: Basic (Sharm)",
+  "url": "https://opengameart.org/content/tiny-16-basic",
+  "what": "16x16 top down RPG characters, monsters and tiles",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://opengameart.org/sites/default/files/basic.png"
+ },
+ {
+  "name": "Tiny Adventure Pack Plus",
+  "url": "https://vryell.itch.io/tiny-adventure-pack-plus",
+  "what": "Top down animated pixel protagonist and adventure sprites",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1hZ2UvMzA3NDExLzE1MTAyNjYucG5n/original/8na1DE.png"
+ },
+ {
+  "name": "Tiny Axolotl (Pop Shop Packs)",
+  "url": "https://pop-shop-packs.itch.io/tiny-axolotl",
+  "what": "Animated pixel axolotl sprites in several colors",
+  "license": "Free, no redistribution",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzI3MzA1MzY1LmdpZg==/original/1v55TK.gif"
+ },
+ {
+  "name": "Tiny Nin",
+  "url": "https://churrogelato.itch.io/tiny-nin",
+  "what": "Small animated platformer pixel ninja",
+  "license": "CC BY",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzQzMzM0MjAucG5n/original/gLDnTw.png"
+ },
+ {
+  "name": "Top-Down NPC Walking Animation",
+  "url": "https://schwarnhild.itch.io/free-top-down-npc-walking-animation-in-4-directions",
+  "what": "30x48 villager NPC with 4-directional walk and idle cycles",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Top-Down Prototype Character (Snoblin)",
+  "url": "https://snoblin.itch.io/top-down-prototype-character-free",
+  "what": "4-directional pixel hero base for RPG prototyping",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": null
+ },
+ {
+  "name": "Tradefolk: 32 Townsfolk NPCs",
+  "url": "https://hopefulsham.itch.io/tradefolk",
+  "what": "32 top down 16x16 townsfolk NPCs with portraits",
+  "license": "Check page",
+  "category": "2D characters and heroes",
+  "image": "https://img.itch.zone/aW1nLzM0MDk1NDk1LnBuZw==/original/W8u%2BCh.png"
+ },
+ {
+  "name": "Undead Asset Pack 16x16 (DeepDiveGameStudio)",
+  "url": "https://deepdivegamestudio.itch.io/undead-asset-pack-16x16",
+  "what": "Top down 16x16 skeleton, zombie and undead sprites",
+  "license": "Free, no redistribution",
   "category": "2D characters and heroes",
   "image": null
  },
@@ -427,8 +1211,583 @@
   "what": "Large LPC style RPG tiles and sprites",
   "license": "Check page",
   "category": "2D tilesets and environments",
-  "image": null,
-  "thumb": "thumbs/bluecarrot16.jpg"
+  "image": null
+ },
+ {
+  "name": "0x72 16x16 Industrial Tileset",
+  "url": "https://0x72.itch.io/16x16-industrial-tileset",
+  "what": "16x16 factory and industrial platformer tiles",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1hZ2UvMTYyMzY0Lzc0Nzk4Mi5wbmc=/original/IwYfRf.png"
+ },
+ {
+  "name": "16 Planet Sprites",
+  "url": "https://opengameart.org/content/16-planet-sprites",
+  "what": "2D planet sprites for space backgrounds by Viktor Hahn",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/preview_16_1.jpg"
+ },
+ {
+  "name": "16x16 Indoor RPG Tileset",
+  "url": "https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline",
+  "what": "16x16 house interior walls, floors, tables and furniture by Redshrike",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/tilesetprev7.png"
+ },
+ {
+  "name": "16x16 Overworld Tiles",
+  "url": "https://opengameart.org/content/16x16-overworld-tiles",
+  "what": "16x16 top down RPG grass, water, trees and village tiles by MrBeast",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/set.gif"
+ },
+ {
+  "name": "16x16 Puny Dungeon Tileset",
+  "url": "https://opengameart.org/content/16x16-puny-dungeon-tileset",
+  "what": "16x16 top down pixel art dungeon walls, floors and traps by Shade",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/a4.png"
+ },
+ {
+  "name": "2D Pixel Art Isometric Blocks",
+  "url": "https://devilsworkshop.itch.io/isometric-pixel-blocks",
+  "what": "Modular pixel art isometric blocks and terrain cubes",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzM0OTczMDAucG5n/original/rEEjpI.png"
+ },
+ {
+  "name": "32x32 Fantasy Tileset",
+  "url": "https://opengameart.org/content/32x32-fantasy-tileset",
+  "what": "32x32 top down fantasy grass, trees, houses and dungeons by Jerom",
+  "license": "CC BY-SA, credit required",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/fantasy-tileset_0.png"
+ },
+ {
+  "name": "A Platformer in the Forest",
+  "url": "https://opengameart.org/content/a-platformer-in-the-forest",
+  "what": "Retro forest platformer tileset and background by Buch",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/pre-small.png"
+ },
+ {
+  "name": "Bit Bonanza",
+  "url": "https://v3x3d.itch.io/bit-bonanza",
+  "what": "10x10 1-bit RPG overworld and dungeon tileset",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMzMjU5NTcyLnBuZw==/original/ZTegqD.png"
+ },
+ {
+  "name": "Bountiful Bits",
+  "url": "https://v3x3d.itch.io/bountiful-bits",
+  "what": "10x10 minimal palette top down RPG tileset",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMzNjgzNzk4LnBuZw==/original/Jp9hV7.png"
+ },
+ {
+  "name": "Breakdown",
+  "url": "https://adamatomic.itch.io/breakdown",
+  "what": "Retro facility and sci-fi platformer tiles",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzk3MjM2NDAucG5n/original/THC02%2B.png"
+ },
+ {
+  "name": "Buch (OpenGameArt)",
+  "url": "https://opengameart.org/users/buch",
+  "what": "Retro pixel art RPG, dungeon and platformer tilesets",
+  "license": "Varies",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/pictures/picture-645-1390323399.png"
+ },
+ {
+  "name": "Buch Dungeon Tileset",
+  "url": "https://opengameart.org/content/dungeon-tileset",
+  "what": "Top down pixel art stone dungeon walls, floors and props",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/dungeon_pre.png"
+ },
+ {
+  "name": "Castle Tiles for RPGs",
+  "url": "https://opengameart.org/content/castle-tiles-for-rpgs",
+  "what": "32x32 castle walls, banners, stone floors and furniture for top down RPGs",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/Castle2_4.png"
+ },
+ {
+  "name": "Cave Free Top Down Tileset",
+  "url": "https://ludicarts.itch.io/cave-free-top-down-tileset",
+  "what": "Hand painted high resolution top down cave tiles and props",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMxNDM3ODkyLmpwZw==/original/PPNOaw.jpg"
+ },
+ {
+  "name": "Cavernas",
+  "url": "https://adamatomic.itch.io/cavernas",
+  "what": "Retro 8x8 underground cave platformer tileset",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1hZ2UvMjI4NjUxLzEwODE5NzkucG5n/original/beWf3S.png"
+ },
+ {
+  "name": "City Pack Top Down",
+  "url": "https://nyknck.itch.io/citypackpixelart",
+  "what": "Top down pixel art city buildings, roads, cars and bridges",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzUwNjc2MzcucG5n/original/F345UF.png"
+ },
+ {
+  "name": "Cozy Town",
+  "url": "https://shubibubi.itch.io/cozy-town",
+  "what": "16x16 cozy village buildings, paths and interiors (free version)",
+  "license": "Free, non-commercial",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzgxNjU5NjUucG5n/original/g5G8NC.png"
+ },
+ {
+  "name": "DawnLike 16x16 Universal Roguelike Tileset",
+  "url": "https://opengameart.org/content/dawnlike-16x16-universal-rogue-like-tileset-v181",
+  "what": "16x16 roguelike tileset using the DawnBringer 16 color palette",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/Dungeon_0.gif"
+ },
+ {
+  "name": "Dithart Free Sci-Fi Tileset",
+  "url": "https://dithart.itch.io/ditharts-free-sci-fi-tileset",
+  "what": "32x32 top down sci-fi floors, walls and panels with Tiled map",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzIyNzg3ODQ2LnBuZw==/original/5fi9OZ.png"
+ },
+ {
+  "name": "Forest Lite Pixel Art Tileset",
+  "url": "https://sanctumpixel.itch.io/forest-lite-pixel-art-tileset",
+  "what": "16x16 side view forest tiles with five layer parallax background",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMwNzU0NzIuanBn/original/bVg0ss.jpg"
+ },
+ {
+  "name": "Free 16x16 Puny World Tileset",
+  "url": "https://merchant-shade.itch.io/16x16-puny-world",
+  "what": "16x16 top down RPG overworld, cliffs, buildings and animated water",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzEyNjIyNzc1LmdpZg==/original/xDOJz7.gif"
+ },
+ {
+  "name": "Free Ice Forest Platformer Tileset",
+  "url": "https://ludicarts.itch.io/free-ice-forest-platformer-tileset",
+  "what": "Hand painted high resolution snowy forest platformer tiles",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE5NTA1MDI4LmpwZw==/original/z2YXB9.jpg"
+ },
+ {
+  "name": "Free Pixel Art Hill",
+  "url": "https://edermunizz.itch.io/free-pixel-art-hill",
+  "what": "Layered pixel art hillside and sky parallax background",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1hZ2UvMTc4ODM2LzgzNTI2Mi5wbmc=/original/1kKPPr.png"
+ },
+ {
+  "name": "Free Platformer Pixel Art Assets",
+  "url": "https://wishforge.itch.io/free-platformer-pixel-art-assets",
+  "what": "Side view grass, stone and platformer environment tiles",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzQ4ODUwMjUuanBn/original/GJVzYc.jpg"
+ },
+ {
+  "name": "Glacial Mountains Parallax Background",
+  "url": "https://vnitti.itch.io/glacial-mountains-parallax-background",
+  "what": "Layered snowy mountain pixel art background",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE3NDI2MTIucG5n/original/6ZmP1x.png"
+ },
+ {
+  "name": "Grassy Mountains Parallax Background",
+  "url": "https://vnitti.itch.io/grassy-mountains-parallax-background",
+  "what": "Layered pixel art green hills, clouds and mountains",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE3NDEwNjUucG5n/original/j3NyaN.png"
+ },
+ {
+  "name": "Hand Drawn Isometric Dungeon Assets",
+  "url": "https://markgosbell.itch.io/hand-drawn-isometric-dungeon-assets",
+  "what": "Over 50 greyscale hand drawn isometric dungeon map pieces",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzQ3Mjk3NTgucG5n/original/JNklXB.png"
+ },
+ {
+  "name": "Hex and Tile Terrain Sample Set",
+  "url": "https://dgbaumgart.itch.io/hex-and-tile-terrain-sample-set",
+  "what": "Hand painted hexagonal and square map terrain tiles",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE4OTc2Nzc3LmpwZw==/original/Gly9bZ.jpg"
+ },
+ {
+  "name": "Hyptosis (OpenGameArt)",
+  "url": "https://opengameart.org/users/hyptosis",
+  "what": "Fantasy RPG, town, castle and dungeon tilesets",
+  "license": "Varies",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/pictures/picture-2937-1493468235.jpg"
+ },
+ {
+  "name": "Industrial Parallax Background",
+  "url": "https://opengameart.org/content/industrial-parallax-background",
+  "what": "Layered factory and pipe silhouette parallax background",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/parallax-industrial-anim_x2_0.gif"
+ },
+ {
+  "name": "Isometric Tiles Pixel Art (Devil's Workshop)",
+  "url": "https://devilsworkshop.itch.io/isometric-tiles-pixel-art",
+  "what": "Pixel art isometric grass, stone, water and block tiles",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzM0OTczMDAucG5n/original/rEEjpI.png"
+ },
+ {
+  "name": "Japanese City Game Assets (Free)",
+  "url": "https://guttykreum.itch.io/free-japanese-city-game-assets",
+  "what": "32x32 Japanese storefronts, streets, sidewalks and vending machines",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE1MDYyMTc2LnBuZw==/original/LqYKIZ.png"
+ },
+ {
+  "name": "Kenney 1-Bit Pack",
+  "url": "https://kenney.nl/assets/1-bit-pack",
+  "what": "Over 1000 monochrome tiles across fantasy, modern and sci-fi",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://kenney.nl/media/pages/assets/1-bit-pack/263abe0f15-1677578508/sample_fantasy.png"
+ },
+ {
+  "name": "Kenney Abstract Platformer",
+  "url": "https://kenney.nl/assets/abstract-platformer",
+  "what": "Over 370 geometric vector platformer tiles and sprites",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://kenney.nl/media/pages/assets/abstract-platformer/c345a6a674-1677579168/sample.png"
+ },
+ {
+  "name": "Kenney Pixel Platformer",
+  "url": "https://kenney.nl/assets/pixel-platformer",
+  "what": "Over 200 pixel art platformer tiles, items and sprites",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://kenney.nl/media/pages/assets/pixel-platformer/bf585643f0-1696667860/samplea.png"
+ },
+ {
+  "name": "Kenney Tiny Dungeon",
+  "url": "https://kenney.nl/assets/tiny-dungeon",
+  "what": "16x16 dungeon crawler tiles, props, items and monsters",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://kenney.nl/media/pages/assets/tiny-dungeon/8c4f705db0-1674742412/sample.png"
+ },
+ {
+  "name": "Kenney Tiny Town",
+  "url": "https://kenney.nl/assets/tiny-town",
+  "what": "16x16 top down village, path, tree and overworld tiles",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://kenney.nl/media/pages/assets/tiny-town/e241a9f6c0-1674742338/sample.png"
+ },
+ {
+  "name": "Kevin's Mom's House (analogStudios)",
+  "url": "https://kevins-moms-house.itch.io",
+  "what": "Many 16x16 biome tilesets including fantasy, forest, dungeon, desert and tundra",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE4MjgyMTMwLmdpZg==/original/aM779%2F.gif"
+ },
+ {
+  "name": "Liberated Pixel Cup Base Assets",
+  "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+  "what": "32x32 RPG terrain, building, interior and prop tiles",
+  "license": "CC BY-SA, credit required",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/house7_0.gif"
+ },
+ {
+  "name": "Lost Garden Zelda Style Tiles 32x32",
+  "url": "https://opengameart.org/content/2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions",
+  "what": "32x32 top down RPG overworld terrain, buildings and mountains",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/mountain_landscape_25.png"
+ },
+ {
+  "name": "Lots of Free 2D Tiles and Sprites",
+  "url": "https://opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis",
+  "what": "32x32 fantasy RPG overworld, castle and dungeon tile sheets by Hyptosis",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/Amulet071007.png"
+ },
+ {
+  "name": "Mage City Arcanos",
+  "url": "https://opengameart.org/content/mage-city-arcanos",
+  "what": "32x32 fantasy town, stone buildings, roofs and props by Hyptosis",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/Arkanos_0.png"
+ },
+ {
+  "name": "Mana Seed Gentle Forest",
+  "url": "https://seliel-the-shaper.itch.io/gentle-forest",
+  "what": "16-bit style RPG forest tileset with hills, rocks and animated water",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzEwMjM2ODMwLnBuZw==/original/KMvO0s.png"
+ },
+ {
+  "name": "Medieval Pixel Art Asset Free",
+  "url": "https://blackspirestudio.itch.io/medieval-pixel-art-asset-free",
+  "what": "Dungeon tileset and medieval props like doors, ladders and chests",
+  "license": "CC BY-SA, credit required",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzE1NDY0MTUuanBn/original/IAUGU6.jpg"
+ },
+ {
+  "name": "Minifantasy Dungeon",
+  "url": "https://krishna-palacio.itch.io/minifantasy-dungeon",
+  "what": "8x8 top down dungeon tiles, props and sprites (free version)",
+  "license": "Free, non-commercial",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzkzODI5MzYucG5n/original/HmHBXn.png"
+ },
+ {
+  "name": "Modern Interiors",
+  "url": "https://limezu.itch.io/moderninteriors",
+  "what": "16x16 modern house and office interiors (free sample)",
+  "license": "Free, non-commercial",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzEwOTY0ODY1LnBuZw==/original/tZX%2FUJ.png"
+ },
+ {
+  "name": "Mountain at Dusk Background",
+  "url": "https://opengameart.org/content/mountain-at-dusk-background",
+  "what": "Multi layer pixel art dusk mountain and forest silhouette background",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/parallax-mountain-animX1.gif"
+ },
+ {
+  "name": "Orthographic Outdoor Tiles",
+  "url": "https://opengameart.org/content/orthographic-outdoor-tiles",
+  "what": "Top down grass, cliff, tree and water RPG tiles by Buch",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/mockup_2.png"
+ },
+ {
+  "name": "Parallax Space Scene",
+  "url": "https://opengameart.org/content/parallax-space-scene-seamlessly-scrolls-too",
+  "what": "Seamlessly scrolling multi layer starfield and space scene",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/bkgd_0.png"
+ },
+ {
+  "name": "Pico 8 Tiles",
+  "url": "https://kicked-in-teeth.itch.io/pico-8-tiles",
+  "what": "Over 1000 PICO-8 palette tiles, backgrounds and items",
+  "license": "CC BY-SA, credit required",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1hZ2UvMjA1NTE1Lzk2MDk2My5naWY=/original/6ZJvNo.gif"
+ },
+ {
+  "name": "Pixel Art Mountains Tileset and Backgrounds",
+  "url": "https://karsiori.itch.io/free-pixel-art-mountains-tileset-and-backgrounds",
+  "what": "32x32 mountain terrain tiles, props and four layer parallax background",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzI0MDc0MjQ4LnBuZw==/original/hVc9T6.png"
+ },
+ {
+  "name": "Pixel Art Platformer Village Props",
+  "url": "https://cainos.itch.io/pixel-art-platformer-village-props",
+  "what": "Medieval village props, crates, signs and lamps for platformers",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzU5MDY2MTIucG5n/original/2ocEzj.png"
+ },
+ {
+  "name": "Pixel Cyberpunk Interior",
+  "url": "https://dylestorm.itch.io/pixel-cyberpunk-interior",
+  "what": "32x32 futuristic room furniture, monitors and control panels",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzEwMDc4MDM2LnBuZw==/original/UTLKtA.png"
+ },
+ {
+  "name": "PtDesigns",
+  "url": "https://ptdesigns.itch.io",
+  "what": "Isometric pixel art town, street, park and seasonal tiles",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMyMjUwMTM5LnBuZw==/original/pI8F1P.png"
+ },
+ {
+  "name": "RPG Nature Tileset Seasons",
+  "url": "https://stealthix.itch.io/rpg-nature-tileset",
+  "what": "32x32 outdoor RPG tiles with standard, snow and autumn variations",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzI3OTk5MDEucG5n/original/BwFYMk.png"
+ },
+ {
+  "name": "RPG Tiles Cobble Stone Paths and Town Objects",
+  "url": "https://opengameart.org/content/rpg-tiles-cobble-stone-paths-town-objects",
+  "what": "32x32 RPG cobblestone paths, trees, fences and village props",
+  "license": "CC BY-SA, credit required",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/PathAndObjects.png"
+ },
+ {
+  "name": "Screaming Brain Studios",
+  "url": "https://screamingbrainstudios.itch.io",
+  "what": "Isometric tiles, hex tiles, space and planet backgrounds",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": null
+ },
+ {
+  "name": "Seamless Space Backgrounds",
+  "url": "https://screamingbrainstudios.itch.io/seamless-space-backgrounds",
+  "what": "Looping starfield and nebula space backgrounds",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": null
+ },
+ {
+  "name": "Space Backgrounds 1",
+  "url": "https://opengameart.org/content/space-backgrounds-1",
+  "what": "High resolution nebula and starfield space backgrounds by Rawdanitsu",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/image4.jpg"
+ },
+ {
+  "name": "Space Backgrounds 3",
+  "url": "https://opengameart.org/content/space-backgrounds-3",
+  "what": "Additional colorful nebula and deep space backdrops by Rawdanitsu",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/preview-1.jpg"
+ },
+ {
+  "name": "Sunnyside World",
+  "url": "https://danieldiggle.itch.io/sunnyside",
+  "what": "16x16 top down farming, village, buildings, interiors and animations",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzU4NDk5MTUuZ2lm/original/jmx4Yc.gif"
+ },
+ {
+  "name": "Super Pixel Cave Tileset",
+  "url": "https://untiedgames.itch.io/super-pixel-cave-tileset",
+  "what": "16-bit style underground cave and mine tileset",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1hZ2UvMTcyMjg4LzgwMTgyNS5wbmc=/original/C4d1ob.png"
+ },
+ {
+  "name": "Superpowers Asset Packs",
+  "url": "https://github.com/sparklinlabs/superpowers-asset-packs",
+  "what": "Collection of 2D tilesets, environments and sprites on GitHub",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengraph.githubassets.com/e32e0ace39cc70c2cef54f435549b54be180bd76ce4a5260f18747458065bebb/sparklinlabs/superpowers-asset-packs"
+ },
+ {
+  "name": "Taiga Asset Pack",
+  "url": "https://vnitti.itch.io/taiga-asset-pack",
+  "what": "16x16 taiga pine forest tiles, stone houses and mountain backgrounds",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMxNzg2NDQucG5n/original/mY7ebv.png"
+ },
+ {
+  "name": "Time Fantasy Ashlands Tileset",
+  "url": "https://finalbossblues.itch.io/ashlands-tileset",
+  "what": "16-bit style volcanic and ash RPG terrain tiles",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1hZ2UvMjUzMjE0LzEyMTE5NTgucG5n/original/Ty0I4F.png"
+ },
+ {
+  "name": "Time Fantasy Atlantis Tileset",
+  "url": "https://finalbossblues.itch.io/atlantis-tileset",
+  "what": "16-bit style underwater ruins and reef RPG tiles",
+  "license": "Free, no redistribution",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzI0ODQ0ODMucG5n/original/fYZTTm.png"
+ },
+ {
+  "name": "Tiny Wonder Forest",
+  "url": "https://butterymilk.itch.io/tiny-wonder-forest",
+  "what": "16x16 top down forest tiles, houses and seasonal variations (free version)",
+  "license": "Check page",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzExMDQwMDUwLnBuZw==/original/JmFl%2B1.png"
+ },
+ {
+  "name": "Top-Down Adventure Pack",
+  "url": "https://o-lobster.itch.io/adventure-pack",
+  "what": "16x16 top down adventure tiles, traps, hero and enemies",
+  "license": "CC BY",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzYxNjY1MTMucG5n/original/nBAQyo.png"
+ },
+ {
+  "name": "Urizen 1Bit Tileset",
+  "url": "https://vurmux.itch.io/urizen-onebit-tileset",
+  "what": "Over 5500 monochrome 12x12 tiles for fantasy, modern and sci-fi",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzMzMTcyNjUucG5n/original/Uw45oX.png"
+ },
+ {
+  "name": "Warped City",
+  "url": "https://ansimuz.itch.io/warped-city",
+  "what": "Cyberpunk city tiles, parallax backgrounds and sprites",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://img.itch.zone/aW1nLzI1NzA2MDc1LnBuZw==/original/0aY2X1.png"
+ },
+ {
+  "name": "Zelda-like Tilesets and Sprites",
+  "url": "https://opengameart.org/content/zelda-like-tilesets-and-sprites",
+  "what": "16x16 top down overworld, dungeon, indoor and cave tiles with sprites",
+  "license": "CC0",
+  "category": "2D tilesets and environments",
+  "image": "https://opengameart.org/sites/default/files/951a7f47f87b1dbe262b27fba196f3bf.png"
  },
  {
   "name": "Pixel Art Effect Pack",
@@ -467,13 +1826,212 @@
   "thumb": "thumbs/bdragon1727.jpg"
  },
  {
+  "name": "2D Pixel-Art Spell/Magic FX",
+  "url": "https://ppeldo.itch.io/2d-pixel-art-game-spellmagic-fx",
+  "what": "Animated pixel magic and spell spritesheets with Aseprite files",
+  "license": "Check page",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzI2OTk4NTIucG5n/original/mFpTYl.png"
+ },
+ {
+  "name": "32x32 Explosion",
+  "url": "https://opengameart.org/content/32x32-explosion",
+  "what": "32x32 pixel explosion spritesheet",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/explosion_pixelfied_0.png"
+ },
+ {
+  "name": "Ansimuz Explosion Animations Pack",
+  "url": "https://ansimuz.itch.io/explosion-animations-pack",
+  "what": "Animated pixel explosion sprite sheets",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png"
+ },
+ {
+  "name": "Explosion (Cuzco)",
+  "url": "https://opengameart.org/content/explosion",
+  "what": "Pre-rendered explosion animation frames",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/exp2_0.jpg"
+ },
+ {
+  "name": "Explosion Effects and More",
+  "url": "https://opengameart.org/content/explosion-effects-and-more",
+  "what": "Animated explosions and impact sprite sheets",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/Sample31.gif"
+ },
+ {
+  "name": "Explosion Set 1 (M484 Games)",
+  "url": "https://opengameart.org/content/explosion-set-1-m484-games",
+  "what": "Retro arcade explosion sprite sheets",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/ExplosionSetPRE1.png"
+ },
+ {
+  "name": "Fireball Spell",
+  "url": "https://opengameart.org/content/fireball-spell",
+  "what": "Animated fireball projectile and impact sprites",
+  "license": "CC BY",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/fireball.gif"
+ },
+ {
+  "name": "Five Free Pixel Explosions",
+  "url": "https://untiedgames.itch.io/five-free-pixel-explosions",
+  "what": "Five animated pixel explosion sprite sheets by unTied Games",
+  "license": "Check page",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1hZ2UvMjY4NTMwLzEyOTkyMTAuZ2lm/original/kiEq7L.gif"
+ },
+ {
+  "name": "Foozle Pixel Magic Effects",
+  "url": "https://foozlecc.itch.io/pixel-magic-effects",
+  "what": "Animated pixel fireballs, portals, wind and elemental spells",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": null
+ },
+ {
+  "name": "Free Pixel FX for Jams",
+  "url": "https://skulitom.itch.io/free-pixel-fx-and-sounds-for-jams",
+  "what": "Pixel fire, smoke and elemental sprite sheets",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzMxNzMwNTYxLmdpZg==/original/li2yDX.gif"
+ },
+ {
+  "name": "Frostwindz Fire Explosions",
+  "url": "https://frostwindz.itch.io/pixel-art-vfx-fire-explosions-free-version",
+  "what": "Animated pixel fire blasts and explosion sprites",
+  "license": "Free, no redistribution",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzI2ODczNjUyLnBuZw==/original/v8fqV0.png"
+ },
+ {
+  "name": "Frostwindz Smoke and Dust",
+  "url": "https://frostwindz.itch.io/pixel-art-vfx-smoke-dust-free-version",
+  "what": "Animated pixel smoke clouds and dust puffs",
+  "license": "Free, no redistribution",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzI2MDg4ODQ4LnBuZw==/original/sBQuDI.png"
+ },
+ {
+  "name": "Godot Particle and VFX Textures",
+  "url": "https://github.com/RPicster/Godot-particle-and-vfx-textures",
+  "what": "Glow, flare, spark and smoke textures for particle systems",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://opengraph.githubassets.com/8276b7811dbdc9edcb41a452d410b6c51ce10479c8dc4daf47f77b7ef1e2f988/RPicster/Godot-particle-and-vfx-textures"
+ },
+ {
+  "name": "Kenney Smoke Particles",
+  "url": "https://kenney.nl/assets/smoke-particles",
+  "what": "Cartoon smoke, puff and explosion particle sprites",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://kenney.nl/media/pages/assets/smoke-particles/1b6cb144a9-1677695166/sample.png"
+ },
+ {
+  "name": "Kenney Splat Pack",
+  "url": "https://kenney.nl/assets/splat-pack",
+  "what": "Paint, mud and liquid splash sprites",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://kenney.nl/media/pages/assets/splat-pack/91cb9b703e-1677495346/preview.png"
+ },
+ {
+  "name": "Lightning Shock Spell",
+  "url": "https://opengameart.org/content/lightning-shock-spell",
+  "what": "Animated lightning bolt and shock effect frames",
+  "license": "CC BY",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/shock.gif"
+ },
+ {
+  "name": "Magic Missiles",
+  "url": "https://opengameart.org/content/magic-missiles",
+  "what": "Animated magic projectile sprites",
+  "license": "CC BY",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Magic%20Missiles.wav.png"
+ },
+ {
+  "name": "NYKNCK",
+  "url": "https://nyknck.itch.io",
+  "what": "Animated pixel hit, fire, wind and magic effect sprites",
+  "license": "Check page",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzE2MTc4NzY2LnBuZw==/508x254%23b/lMaHWj.png"
+ },
+ {
+  "name": "PVFX Foundry",
+  "url": "https://nerijs.itch.io/pvfx-foundry",
+  "what": "Pixel explosions, slashes, spells and hit effects with JSON data",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png"
+ },
+ {
+  "name": "Smoke Aura",
+  "url": "https://opengameart.org/content/smoke-aura",
+  "what": "Animated smoke ring and aura spritesheet",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://opengameart.org/sites/default/files/Preview_33.png"
+ },
+ {
+  "name": "Spellspark Free",
+  "url": "https://khurdbeen.itch.io/spellspark-free",
+  "what": "12 pixel combat effects including slashes, hits, lightning and fireballs",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzMyOTc4ODg2LmdpZg==/original/rH50M8.gif"
+ },
+ {
+  "name": "Stealthix Animated Effects",
+  "url": "https://stealthix.itch.io/animated-effects",
+  "what": "Pixel art hit, smoke and action effect sprites",
+  "license": "Free, no redistribution",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzE5MTkzOTQuZ2lm/original/kV1QXj.gif"
+ },
+ {
+  "name": "Stealthix Animated Fires",
+  "url": "https://stealthix.itch.io/animated-fires",
+  "what": "Looping pixel art fire and flame animations",
+  "license": "CC0",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzIwMTk4ODEuZ2lm/original/crmNOk.gif"
+ },
+ {
+  "name": "Super Pixel Effects Mini Pack 1",
+  "url": "https://untiedgames.itch.io/super-pixel-effects-mini-pack-1",
+  "what": "Animated pixel explosions, smoke and impact effects",
+  "license": "Check page",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzExMDQzNTczLmdpZg==/original/SNZd8A.gif"
+ },
+ {
+  "name": "XYEzawr",
+  "url": "https://xyezawr.itch.io",
+  "what": "Over 20 free pixel effect packs for fire, explosions, blood and magic",
+  "license": "Free, no redistribution",
+  "category": "Effects and particles",
+  "image": "https://img.itch.zone/aW1nLzI1MTkwNzMxLmpwZw==/508x254%23b/w7PAWL.jpg"
+ },
+ {
   "name": "game-icons.net",
   "url": "https://game-icons.net",
   "what": "Over 4000 vector game icons, recolor online",
   "license": "CC BY",
   "category": "Icons and UI",
-  "image": null,
-  "thumb": "thumbs/game-icons-net.jpg"
+  "image": null
  },
  {
   "name": "Kenney UI Pack",
@@ -501,6 +2059,326 @@
   "category": "Icons and UI",
   "image": "https://img.itch.zone/aW1nLzk2MjIyNTEucG5n/original/ErcJJ%2B.png",
   "thumb": "thumbs/complete-ui-essential-pack.jpg"
+ },
+ {
+  "name": "0x72 DungeonUI",
+  "url": "https://0x72.itch.io/dungeonui",
+  "what": "16x16 pixel dungeon frames, bars and menu panels",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzMyMjAyNjEucG5n/original/N7AAxT.png"
+ },
+ {
+  "name": "100 Glitch Icons",
+  "url": "https://opengameart.org/content/100-glitch-icons",
+  "what": "100 painted fantasy icons and inventory items",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/glitch-icons-preview.png"
+ },
+ {
+  "name": "13 Unique Cursors",
+  "url": "https://opengameart.org/content/13-unique-cursors",
+  "what": "Fantasy and stylized game mouse pointers",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/Red_0.png"
+ },
+ {
+  "name": "16x16 RPG Item Pack",
+  "url": "https://alexs-assets.itch.io/16x16-rpg-item-pack",
+  "what": "16x16 pixel weapons, potions and inventory items",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1hZ2UvOTgwODAvNDU5NDMxLnBuZw==/original/FJtmvp.png"
+ },
+ {
+  "name": "496 Pixel Art RPG Icons",
+  "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+  "what": "496 medieval fantasy weapons, armor, food and loot icons",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/spritesheet_7.png"
+ },
+ {
+  "name": "700+ RPG Icons",
+  "url": "https://opengameart.org/content/700-rpg-icons",
+  "what": "Fantasy RPG item, gear and skill icons",
+  "license": "CC BY",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/YWv3L.png"
+ },
+ {
+  "name": "Admurin's Freebies Mega Pack",
+  "url": "https://admurin.itch.io/mega-admurins-freebies",
+  "what": "Pixel RPG items, weapons, potions, food and UI icons",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzg2MTYwODAuZ2lm/original/xkMCRz.gif"
+ },
+ {
+  "name": "Controller & Keyboard Icons",
+  "url": "https://vryell.itch.io/controller-keyboard-icons",
+  "what": "Pixel input prompts for PC, Xbox, PlayStation and Switch",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzI5OTI0NjguZ2lm/original/LkjB6D.gif"
+ },
+ {
+  "name": "Controllercons",
+  "url": "https://github.com/controllercons/controllercons.github.io",
+  "what": "SVG and webfont icons for retro and modern controllers",
+  "license": "Free",
+  "category": "Icons and UI",
+  "image": "https://opengraph.githubassets.com/2c310acda9cd6c2b48bed5fed906d72d955b40f676a06d42040efb72172f580e/controllercons/controllercons.github.io"
+ },
+ {
+  "name": "Fantasy Icon Pack (Ravenmore)",
+  "url": "https://opengameart.org/content/fantasy-icon-pack-by-ravenmore-0",
+  "what": "Painted fantasy item icons for inventories and shops",
+  "license": "CC BY",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/preview2_13.png"
+ },
+ {
+  "name": "Fantasy Wooden GUI",
+  "url": "https://kanekizlf.itch.io/fantasy-wooden-gui-free",
+  "what": "Hand-drawn wooden RPG panels, buttons and windows",
+  "license": "Check page",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzExOTgyMTM1LnBuZw==/original/XYS1mM.png"
+ },
+ {
+  "name": "Franuka RPG Icon Pack Demo",
+  "url": "https://franuka.itch.io/rpg-icon-pack-demo",
+  "what": "16x16 pixel weapons, potions, food and loot icons",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzY1ODUxOTAucG5n/original/05Fbq5.png"
+ },
+ {
+  "name": "Franuka RPG UI Pack Demo",
+  "url": "https://franuka.itch.io/rpg-ui-pack-demo",
+  "what": "Pixel RPG menu frames, buttons and HUD elements",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzE2ODQ3NDQ3LnBuZw==/original/7o4j6m.png"
+ },
+ {
+  "name": "Free Pixel Food (Henry Software)",
+  "url": "https://henrysoftware.itch.io/pixel-food",
+  "what": "64 pixel art 16x16 food and drink icons",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1hZ2UvNDI1NzcvMzIzNTM5LnBuZw==/original/6L8M7x.png"
+ },
+ {
+  "name": "Free UI Asset Pack 1",
+  "url": "https://opengameart.org/content/free-ui-asset-pack-1",
+  "what": "Clean panels, buttons and icons for game menus",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/FPAP4_SS.png"
+ },
+ {
+  "name": "Godot Controller Icons",
+  "url": "https://github.com/rsubtil/controller_icons",
+  "what": "Keyboard and gamepad prompt sprites for Xbox, PlayStation and Switch",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://opengraph.githubassets.com/3f607ac8c9a0ffa458c744e242ae386470afc16669dd6c7cf7ec1e786f819c92/rsubtil/controller_icons"
+ },
+ {
+  "name": "Golden UI",
+  "url": "https://opengameart.org/content/golden-ui-bigger-than-ever-edition",
+  "what": "Gold-trimmed medieval RPG frames, windows and buttons",
+  "license": "CC BY-SA, credit required",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/ui_big_preview_part.png"
+ },
+ {
+  "name": "Karsiori",
+  "url": "https://karsiori.itch.io",
+  "what": "Pixel buttons, keys, food and prop icons",
+  "license": "Check page",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzI5MDY0MDQ2LmdpZg==/original/hfOpu8.gif"
+ },
+ {
+  "name": "Kenney Board Game Icons",
+  "url": "https://kenney.nl/assets/board-game-icons",
+  "what": "Dice, cards, tokens and tabletop UI icons",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/board-game-icons/d5c5bd2f28-1674933139/preview.png"
+ },
+ {
+  "name": "Kenney Cursor Pack",
+  "url": "https://kenney.nl/assets/cursor-pack",
+  "what": "Vector mouse pointers, hands and crosshair cursors",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/cursor-pack/20a4fec3b6-1717599288/preview.png"
+ },
+ {
+  "name": "Kenney Fantasy UI Borders",
+  "url": "https://kenney.nl/assets/fantasy-ui-borders",
+  "what": "Decorative frames and nine-slice borders for fantasy menus",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample.png"
+ },
+ {
+  "name": "Kenney Game Icons",
+  "url": "https://kenney.nl/assets/game-icons",
+  "what": "Vector icons for menus, settings and HUDs",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png"
+ },
+ {
+  "name": "Kenney Input Prompts",
+  "url": "https://kenney.nl/assets/input-prompts",
+  "what": "Keyboard, mouse and console controller button icons",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/input-prompts/521ca9b941-1744026983/preview-xbox-series.png"
+ },
+ {
+  "name": "Kenney UI Pack: Pixel Adventure",
+  "url": "https://kenney.nl/assets/ui-pack-pixel-adventure",
+  "what": "Pixel art buttons, panels and bars for adventure games",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/ui-pack-pixel-adventure/07714c9849-1725434429/sample.png"
+ },
+ {
+  "name": "Kenney UI Pack: Sci-Fi",
+  "url": "https://kenney.nl/assets/ui-pack-sci-fi",
+  "what": "Clean sci-fi panels, bars and buttons",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png"
+ },
+ {
+  "name": "Keyboard Keys for UI",
+  "url": "https://dreammix.itch.io/keyboard-keys-for-ui",
+  "what": "Pixel art keyboard key sprites with pressed states",
+  "license": "Check page",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzg3NTg4MDkucG5n/original/M4kqs4.png"
+ },
+ {
+  "name": "Kyrise's Free 16x16 RPG Icon Pack",
+  "url": "https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack",
+  "what": "16x16 pixel RPG items, weapons, armor and consumables",
+  "license": "CC BY",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzU0NTc4MTgucG5n/original/eSdn2Z.png"
+ },
+ {
+  "name": "Painterly Spell Icons",
+  "url": "https://opengameart.org/content/painterly-spell-icons-part-1",
+  "what": "Hand-painted fantasy spell and ability icons",
+  "license": "CC BY-SA, credit required",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/header1.jpg"
+ },
+ {
+  "name": "Pixel Mart",
+  "url": "https://ghostpixxells.itch.io/pixel-mart",
+  "what": "32x32 pixel grocery, snack and shop item icons",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzUxMzQ0OTkucG5n/original/xtLp44.png"
+ },
+ {
+  "name": "Pixel Potions Pack (Free Samples)",
+  "url": "https://pixelcampgames.itch.io/pixel-potions-pack-free-samples",
+  "what": "Pixel art potion bottles and flasks",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzE0MjE3ODg5LnBuZw==/original/%2B9eRPm.png"
+ },
+ {
+  "name": "Pocket Inventory Player UI",
+  "url": "https://humblepixel.itch.io/pocket-inventory-series-5-player-status",
+  "what": "Pixel HUD status bars, hearts and inventory UI",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzIxNDI0NjA4LmdpZg==/original/LITx9L.gif"
+ },
+ {
+  "name": "Prinbles",
+  "url": "https://prinbles.itch.io",
+  "what": "Flat and cartoon GUI kits and button packs",
+  "license": "Check page",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzEzMzg2MTUyLnBuZw==/508x254%23b/FfKpp%2B.png"
+ },
+ {
+  "name": "Roguelike/RPG Items",
+  "url": "https://opengameart.org/content/roguelikerpg-items",
+  "what": "Pixel art weapons, potions, scrolls and dungeon loot",
+  "license": "CC BY-SA, credit required",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/roguelikeitemsx3_1.png"
+ },
+ {
+  "name": "RPG Game UI",
+  "url": "https://opengameart.org/content/rpg-game-ui",
+  "what": "Fantasy HUD panels, bars and inventory frames",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/muestra-final.png"
+ },
+ {
+  "name": "RPG GUI Construction Kit",
+  "url": "https://opengameart.org/content/rpg-gui-construction-kit-v10",
+  "what": "Stone and wood RPG panels, frames, bars and buttons",
+  "license": "CC BY",
+  "category": "Icons and UI",
+  "image": "https://opengameart.org/sites/default/files/preview_6.jpg"
+ },
+ {
+  "name": "Shikashi's Fantasy Icons Pack",
+  "url": "https://shikashipx.itch.io/shikashis-fantasy-icons-pack",
+  "what": "32x32 pixel weapons, potions, food and RPG item icons",
+  "license": "CC BY",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1hZ2UvMjczNjkxLzEzMjUyODkuZ2lm/original/FCGtFM.gif"
+ },
+ {
+  "name": "Simple Pixel Cursors",
+  "url": "https://gabl18.itch.io/simple-pixel-cursors",
+  "what": "Light and dark pixel mouse pointers in CUR and ANI formats",
+  "license": "CC0",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzI1Nzg2ODM0LmdpZg==/original/%2FbdSj1.gif"
+ },
+ {
+  "name": "Sprout Lands UI Pack",
+  "url": "https://cupnooble.itch.io/sprout-lands-ui-pack",
+  "what": "Cozy pixel menu frames, buttons, sliders and icons",
+  "license": "Free, non-commercial",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzk0NjEwNTYuZ2lm/original/PrU8Iu.gif"
+ },
+ {
+  "name": "ToffeeCraft",
+  "url": "https://toffeecraft.itch.io",
+  "what": "Cozy, retro and fantasy pixel UI kits and buttons",
+  "license": "Check page",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzI1NDcxNDI3LnBuZw==/508x254%23b/jl4lF3.png"
+ },
+ {
+  "name": "Wenrexa",
+  "url": "https://wenrexa.itch.io",
+  "what": "Sci-fi, minimal and casual game UI kits and icons",
+  "license": "Check page",
+  "category": "Icons and UI",
+  "image": "https://img.itch.zone/aW1nLzYyNTc4MTMuanBn/508x254%23bb/uIcdgt.jpg"
  },
  {
   "name": "Quaternius",
@@ -556,6 +2434,406 @@
   "image": null
  },
  {
+  "name": "ACCAD Open Motion Project",
+  "url": "https://accad.osu.edu/research/motion-lab/mocap-system-and-data",
+  "what": "Human motion capture clips from Ohio State University",
+  "license": "CC BY",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "Ace Spectre",
+  "url": "https://ace-spectre.itch.io",
+  "what": "PS1-style low poly weapons, trains and rural house prefabs",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzE2NjU5NjkzLnBuZw==/508x254%23b/zGFGuq.png"
+ },
+ {
+  "name": "AlmsyONE",
+  "url": "https://almsyone.itch.io",
+  "what": "Low poly dungeon, medieval village, western and sci-fi kits",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMyODEyMDc4LnBuZw==/508x254%23b/ktvqJo.png"
+ },
+ {
+  "name": "Amano007",
+  "url": "https://amano007.itch.io",
+  "what": "Free low poly and PSX samplers for interiors, taverns and roadside stops",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzNTIyMzg2LnBuZw==/508x254%23b/CHyELX.png"
+ },
+ {
+  "name": "AssetHunts",
+  "url": "https://assethunts.itch.io",
+  "what": "Free modular 3D prototyping kits and stylized game props",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzI4ODU5NzU5LmdpZg==/original/3Hplb8.gif"
+ },
+ {
+  "name": "Avramania",
+  "url": "https://avramania.itch.io",
+  "what": "Low poly medieval, dungeon, ruins, food and market prop packs",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzM0MDM1OTU4LmpwZw==/original/NGtyiO.jpg"
+ },
+ {
+  "name": "Bandai Namco Research Motion Dataset",
+  "url": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset",
+  "what": "Stylized and everyday human motion capture clips in BVH format",
+  "license": "Free, non-commercial",
+  "category": "3D models",
+  "image": "https://opengraph.githubassets.com/f793d39b7a03f380254d4247c4883a84eca33a5615f0152c797f123bfa04d3c4/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset"
+ },
+ {
+  "name": "BigFe",
+  "url": "https://bigfe.itch.io",
+  "what": "Free PSX prop samplers for horror and winter cabin scenes",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzM0MTQxMzYyLnBuZw==/508x254%23b/NIm2vd.png"
+ },
+ {
+  "name": "Bitkiln",
+  "url": "https://bitkiln.itch.io",
+  "what": "Free PSX starter samplers for horror monsters, rooms and FPS arms",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMwODg5OTkyLnBuZw==/508x254%23b/%2F%2BisiW.png"
+ },
+ {
+  "name": "Blend Swap",
+  "url": "https://blendswap.com",
+  "what": "Community library of Blender 3D models and rigs, free account",
+  "license": "Varies",
+  "category": "3D models",
+  "image": "https://blendswap.com/android-chrome-512x512.png"
+ },
+ {
+  "name": "Blender Demo Files",
+  "url": "https://www.blender.org/download/demo-files/",
+  "what": "Official Blender demo scenes and CC0 human base meshes",
+  "license": "Varies",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "Blendkit",
+  "url": "https://www.blendkit.com",
+  "what": "Searchable Blender 3D model library with a free tier",
+  "license": "Varies",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "Broken Vector: Free Low Poly Pack",
+  "url": "https://brokenvector.itch.io/free-low-poly-pack",
+  "what": "Low poly trees, rocks, vehicles and environment props",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1hZ2UvMTU2MzAzLzcxNzM0My5qcGc=/original/1oL9mP.jpg"
+ },
+ {
+  "name": "Broken Vector: Ultimate Low Poly Dungeon",
+  "url": "https://brokenvector.itch.io/ultimate-low-poly-dungeon",
+  "what": "Stylized modular dungeon tiles, walls and props",
+  "license": "CC BY",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzgwMTI2MTMucG5n/original/h5v0Oy.png"
+ },
+ {
+  "name": "CC0Tree",
+  "url": "https://github.com/SkywolfGameStudios/CC0Tree",
+  "what": "Low poly 3D props, structures and nature models in FBX format",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://opengraph.githubassets.com/0875052c7ab84d269990668e663cc64cf62108faa4b7bf28858435829c455fe4/SkywolfGameStudios/CC0Tree"
+ },
+ {
+  "name": "Cenji",
+  "url": "https://cenji.itch.io",
+  "what": "Low poly modular dungeon, interior and vehicle packs",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzExMTYwMTExLnBuZw==/508x254%23b/mHAb3C.png"
+ },
+ {
+  "name": "Cinevva Animations",
+  "url": "https://cinevva.itch.io",
+  "what": "Browser library of humanoid animations and static poses",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzM0MDE2NDM0LmpwZw==/508x254%23b/m6EOep.jpg"
+ },
+ {
+  "name": "Deezbunz",
+  "url": "https://deezbunz.itch.io",
+  "what": "Low poly PS1-style horror clutter, furniture and graveyard props",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzMzAwNDEzLnBuZw==/508x254%23bb/Hunycv.png"
+ },
+ {
+  "name": "Dev Assets",
+  "url": "https://devassets.com",
+  "what": "Game-ready 3D packs including weapons, terrain and environments",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "image": "http://devassets.com/img/dev-assets-promo.jpg"
+ },
+ {
+  "name": "Elbolilloduro",
+  "url": "https://elbolilloduro.itch.io",
+  "what": "PSX-style low poly buildings, interiors, roads, props and characters",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzM0MTAzNTk4LnBuZw==/508x254%23b/s84j9A.png"
+ },
+ {
+  "name": "Fab",
+  "url": "https://www.fab.com",
+  "what": "Marketplace with free 3D models, characters and environments",
+  "license": "Varies",
+  "category": "3D models",
+  "image": "https://static.fab.com/static/builds/web/dist/frontend/assets/images/seo/fdf942ac474b5c4825413520bb6fd4eb-v1.webp"
+ },
+ {
+  "name": "Fertile Soil Productions",
+  "url": "https://fertile-soil-productions.itch.io",
+  "what": "Modular low poly villages, temples, terrain and spaceship blocks",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzI5MDgzODU0LnBuZw==/original/HXvGHU.png"
+ },
+ {
+  "name": "Gobkit",
+  "url": "https://gobkit.itch.io",
+  "what": "Rigged and animated low poly characters, animals and dinosaurs",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMxMTEwMjgyLmpwZw==/508x254%23b/PPeIwk.jpg"
+ },
+ {
+  "name": "Gravy Assets",
+  "url": "https://gravyassets.itch.io",
+  "what": "Low poly nature kits, PSX trees, grass and horror props",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzOTk2MDYzLnBuZw==/508x254%23b/L1P7h4.png"
+ },
+ {
+  "name": "Jinvira",
+  "url": "https://jinvira.itch.io",
+  "what": "Free low poly rock, tree and Unreal character animation samples",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzE2MzI1Mjg5LnBuZw==/508x254%23b/p1Pefr.png"
+ },
+ {
+  "name": "Kenney 3D assets",
+  "url": "https://kenney.nl/assets/category:3D",
+  "what": "Modular low poly kits for cities, nature, cars, space and dungeons",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://kenney.nl/data/img/kenney-promo.png"
+ },
+ {
+  "name": "Khronos glTF Sample Assets",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "what": "Reference glTF and GLB 3D models with PBR materials",
+  "license": "Varies",
+  "category": "3D models",
+  "image": "https://opengraph.githubassets.com/031f3cc9f3e5885bc576d29f2e3810b0d0a651e0d1eb7856a6ba63c3b52f7d13/KhronosGroup/glTF-Sample-Assets"
+ },
+ {
+  "name": "KinemIQ Studio",
+  "url": "https://kinemiq.app",
+  "what": "Browser library of game-ready humanoid animations in FBX, GLB and BVH",
+  "license": "Varies",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "LIFTLINE Frames: Pack 01",
+  "url": "https://gallaex253.itch.io/liftline-frames-pack-01",
+  "what": "4 rigged and textured mech characters in GLB and FBX",
+  "license": "CC BY",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMyNDA4NzI0LnBuZw==/original/uZFiXe.png"
+ },
+ {
+  "name": "Low Poly People",
+  "url": "https://davidjalbert.itch.io/low-poly-people",
+  "what": "18 rigged low poly humanoid characters by David Jalbert",
+  "license": "CC BY",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzE0Njk4MDc3LnBuZw==/original/VZqdYE.png"
+ },
+ {
+  "name": "Lowbit Lab",
+  "url": "https://lowbitlab.itch.io",
+  "what": "Free PSX horror NPC, house and environment samplers",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzM0MDg4NDUyLnBuZw==/508x254%23b/ukA%2Bw%2B.png"
+ },
+ {
+  "name": "Monogon",
+  "url": "https://monogon.itch.io",
+  "what": "Voxel towns, dungeons, robots, spaceships and vehicles by Max Parata",
+  "license": "Check page",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "NaiveGoblin",
+  "url": "https://naivegoblin.itch.io",
+  "what": "Low poly winter, western town and modular environment kits",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzI3ODcxOTY4LnBuZw==/508x254%23b/xn4u4e.png"
+ },
+ {
+  "name": "NASA 3D Resources",
+  "url": "https://science.nasa.gov/3d-resources/",
+  "what": "Official 3D models of spacecraft, rovers, satellites and planets",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/3d/web/images/3d-portal-top-background.png?w=1024&h=576&fit=clip"
+ },
+ {
+  "name": "Orvakoz",
+  "url": "https://orvakoz.itch.io",
+  "what": "Low poly modular fishing village and nature environment kits",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzNTA2MTk4LnBuZw==/508x254%23b/N%2BKHoa.png"
+ },
+ {
+  "name": "Polyfork Catalog",
+  "url": "https://github.com/lucas-martinic/polyfork-catalog",
+  "what": "Low poly GLB 3D model catalog for web and game engines",
+  "license": "CC BY",
+  "category": "3D models",
+  "image": "https://opengraph.githubassets.com/792e257103739ed75dc19dcd1d033027c17e397cac74f605dcf6566b71c086ea/lucas-martinic/polyfork-catalog"
+ },
+ {
+  "name": "Polygonal Mind CC0 3D Models",
+  "url": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "what": "Over 900 low poly GLB buildings, props and environment pieces",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://opengraph.githubassets.com/62eebed428327d2903288fd0c691283cb6c935d6ea6f46473023056c03080f1c/ToxSam/cc0-models-Polygonal-Mind"
+ },
+ {
+  "name": "PSX Style Cars",
+  "url": "https://ggbot.itch.io/psx-style-cars",
+  "what": "Retro low poly cars with textures and sound effects by GGBotNet",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzEwMDE0MjA3LmpwZw==/original/E2vCgZ.jpg"
+ },
+ {
+  "name": "Retro 3D Graphics Collection",
+  "url": "https://github.com/Miziziziz/Retro3DGraphicsCollection",
+  "what": "Community collection of PS1-style retro 3D models",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://opengraph.githubassets.com/ffa82c27f006ec87fa87ce9d083fc3dcebdb60c3ac244aeb0ad26504b39ba648/Miziziziz/Retro3DGraphicsCollection"
+ },
+ {
+  "name": "SciFi Vehicles Demo Pack",
+  "url": "https://vaelntn.itch.io/scifi-vehicles-demo-pack",
+  "what": "10 stylized sci-fi vehicles in GLB, FBX and OBJ formats",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzNjMxNjg1LnBuZw==/original/pevnMs.png"
+ },
+ {
+  "name": "SFU Motion Capture Database",
+  "url": "https://mocap.cs.sfu.ca",
+  "what": "Academic human and martial arts motion capture data",
+  "license": "Free, non-commercial",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "Smithsonian 3D Digitization",
+  "url": "https://3d.si.edu",
+  "what": "Photogrammetry 3D scans of museum artifacts, fossils and specimens",
+  "license": "Check page",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "Stark Crafts",
+  "url": "https://starkcrafts.itch.io",
+  "what": "PS1-style dark fantasy horror, forest and dungeon 3D packs",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzIwNjU0NDA2LnBuZw==/508x254%23b/VJ2P3h.png"
+ },
+ {
+  "name": "The Fool's Foundry",
+  "url": "https://the-fools-foundry.itch.io",
+  "what": "Modular low poly medieval tavern and village kits",
+  "license": "CC0",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzODE4ODQwLnBuZw==/508x254%23b/6%2BNzzM.png"
+ },
+ {
+  "name": "Tiny Treats",
+  "url": "https://tinytreats.itch.io",
+  "what": "Stylized low poly interiors, furniture, cafes and food props",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzM0MTI2MDMzLnBuZw==/508x254%23b/676iFj.png"
+ },
+ {
+  "name": "To.ony",
+  "url": "https://to-ony.itch.io",
+  "what": "Stylized 3D western town, tree and nature environment packs",
+  "license": "Check page",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "VoxelGameAssets: Modern Interiors",
+  "url": "https://voxelgameassets.itch.io/free-modern-interiors-3d-voxel-asset-pack",
+  "what": "Voxel interior furniture and room props in DAE and OBJ formats",
+  "license": "Check page",
+  "category": "3D models",
+  "image": null
+ },
+ {
+  "name": "Vuena",
+  "url": "https://vuena.itch.io",
+  "what": "Free low poly and PBR samplers for animals, interiors and props",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMzNzc0MDQ2LmpwZw==/508x254%23b/iuyfGL.jpg"
+ },
+ {
+  "name": "WillowBoxArt",
+  "url": "https://willowboxart.itch.io",
+  "what": "Stylized toon modular props, kitchen and seasonal 3D samples",
+  "license": "Check page",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzMyNzg5NDU1LnBuZw==/508x254%23b/jXRNfg.png"
+ },
+ {
+  "name": "Zsky",
+  "url": "https://zsky2000.itch.io",
+  "what": "Low poly medieval villages, RPG props, animals, food and weapons",
+  "license": "CC BY",
+  "category": "3D models",
+  "image": "https://img.itch.zone/aW1nLzExMjg5Mzk2LmdpZg==/original/uqk7Au.gif"
+ },
+ {
   "name": "Poly Haven",
   "url": "https://polyhaven.com",
   "what": "HDRIs, PBR textures and models",
@@ -588,7 +2866,8 @@
   "what": "PBR textures",
   "license": "CC0",
   "category": "Textures and HDRIs",
-  "image": null
+  "image": null,
+  "thumb": "thumbs/cgbookcase.jpg"
  },
  {
   "name": "3DTextures.me",
@@ -598,6 +2877,206 @@
   "category": "Textures and HDRIs",
   "image": null,
   "thumb": "thumbs/3dtextures-me.jpg"
+ },
+ {
+  "name": "3DAssets.one",
+  "url": "https://3dassets.one",
+  "what": "Search engine indexing free PBR textures, HDRIs and models across sites",
+  "license": "Varies",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Crunch PSX Free",
+  "url": "https://khurdbeen.itch.io/crunch-psx-free",
+  "what": "10 tileable 64px and 128px PS1-style textures",
+  "license": "CC0",
+  "category": "Textures and HDRIs",
+  "image": "https://img.itch.zone/aW1nLzMzMDQ0MjkzLnBuZw==/original/MyQDsk.png"
+ },
+ {
+  "name": "FreePBR",
+  "url": "https://freepbr.com",
+  "what": "Seamless PBR texture sets for game engines",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "FreeStylized",
+  "url": "https://freestylized.com",
+  "what": "Hand-painted stylized PBR materials, textures and skyboxes",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": "https://freestylized.com/wp-content/uploads/2023/08/webview-seo-fs.jpg"
+ },
+ {
+  "name": "HDRI-Skies",
+  "url": "https://hdri-skies.com/free-hdri/",
+  "what": "Panoramic 360 HDRI sky maps, free section",
+  "license": "Free, no redistribution",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "HDRMaps Freebies",
+  "url": "https://hdrmaps.com/freebies/",
+  "what": "High-resolution EXR HDRI skies and environment maps",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": "https://hdrmaps.com/wp-content/uploads/2022/04/Social_Thumbnail.jpg"
+ },
+ {
+  "name": "Kenney Prototype Textures",
+  "url": "https://kenney.nl/assets/prototype-textures",
+  "what": "Over 75 grid textures for 3D level greyboxing and blockouts",
+  "license": "CC0",
+  "category": "Textures and HDRIs",
+  "image": "https://kenney.nl/media/pages/assets/prototype-textures/f2ebc51899-1677578302/sample.png"
+ },
+ {
+  "name": "LazyTextures",
+  "url": "https://lazytextures.com",
+  "what": "Seamless PBR materials and environment textures",
+  "license": "CC0",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Little Martian",
+  "url": "https://little-martian.itch.io",
+  "what": "Retro low-resolution texture packs for PS1-style 3D projects",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "LotPixel",
+  "url": "https://www.lotpixel.com",
+  "what": "Scanned PBR materials and decals with a free tier",
+  "license": "Free, no redistribution",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "NASA SVS Deep Star Maps",
+  "url": "https://svs.gsfc.nasa.gov/4851/",
+  "what": "High-resolution EXR 360 starfield and Milky Way skyboxes",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Nidorx MatCaps",
+  "url": "https://github.com/nidorx/matcaps",
+  "what": "Library of PNG MatCap shading spheres for 3D materials",
+  "license": "Varies",
+  "category": "Textures and HDRIs",
+  "image": "https://repository-images.githubusercontent.com/223796982/4acf3a80-1250-11ea-90b4-877cb5ea7693"
+ },
+ {
+  "name": "NoEmotion HDRs",
+  "url": "https://noemotionhdrs.net",
+  "what": "150 spherical 15K HDRI sky and daylight maps",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "OpenFootage",
+  "url": "https://www.openfootage.net",
+  "what": "360 HDRIs and textures for non-commercial projects",
+  "license": "Free, non-commercial",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "PhilipK Texture Sets",
+  "url": "https://www.philipk.net/",
+  "what": "Modular sci-fi, industrial and ancient seamless texture packs",
+  "license": "CC BY",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Planet Surface Skyboxes",
+  "url": "https://screamingbrainstudios.itch.io/planet-surface-skyboxes",
+  "what": "64 alien and planetary surface skyboxes in cubemap and panorama formats",
+  "license": "CC0",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "PSX Texture Pack Free Sampler",
+  "url": "https://lothbroklabs.itch.io/psx-texture-pack-free-sampler",
+  "what": "20 seamless PS1-style wall, floor and metal textures",
+  "license": "Free, no redistribution",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "ShareTextures",
+  "url": "https://www.sharetextures.com",
+  "what": "Seamless PBR materials up to 4K and 3D models",
+  "license": "Free, no redistribution",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Solar System Scope Textures",
+  "url": "https://www.solarsystemscope.com/textures/",
+  "what": "Equirectangular planet, moon and Milky Way skybox textures",
+  "license": "CC BY",
+  "category": "Textures and HDRIs",
+  "image": "https://www.solarsystemscope.com/images/sss_og.jpg"
+ },
+ {
+  "name": "StylizedTextures",
+  "url": "https://stylizedtextures.com",
+  "what": "Seamless stylized PBR material sets up to 4K",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": "https://stylizedtextures.com/images/og-image.jpg"
+ },
+ {
+  "name": "Texture Ninja",
+  "url": "https://texture.ninja",
+  "what": "Photo-based public domain surface textures by Joost Vanhoutte",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "TextureBox",
+  "url": "https://texturebox.com",
+  "what": "Seamless PBR materials, free account and credit required",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "TextureCan",
+  "url": "https://www.texturecan.com",
+  "what": "Seamless 4K PBR materials and procedural textures",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Textures.com",
+  "url": "https://www.textures.com",
+  "what": "Large PBR and photo texture library with free daily credits",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": null
+ },
+ {
+  "name": "Yughues (Nobiax) on OpenGameArt",
+  "url": "https://opengameart.org/users/yughues",
+  "what": "Large archive of seamless PBR surface textures and 3D foliage",
+  "license": "Check page",
+  "category": "Textures and HDRIs",
+  "image": "https://opengameart.org/sites/default/files/pictures/picture-1170-1499781339.jpg"
  },
  {
   "name": "Kenney audio",
@@ -650,8 +3129,7 @@
   "what": "Huge community sound library",
   "license": "Varies",
   "category": "Sound effects",
-  "image": null,
-  "thumb": "thumbs/freesound.jpg"
+  "image": null
  },
  {
   "name": "Mixkit game sounds",
@@ -721,6 +3199,615 @@
   "what": "Large sound library, free account",
   "license": "Check page",
   "category": "Sound effects",
+  "image": null,
+  "thumb": "thumbs/zapsplat.jpg"
+ },
+ {
+  "name": "10 8-Bit Coin Sounds",
+  "url": "https://opengameart.org/content/10-8bit-coin-sounds",
+  "what": "Retro 8-bit coin and collectible chimes by Luke.RUSTLTD",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/coin.mp3.png"
+ },
+ {
+  "name": "100 CC0 Metal and Wood SFX",
+  "url": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+  "what": "100 metallic and wooden hits, clangs and foley by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/metal_wood_prev.ogg.png"
+ },
+ {
+  "name": "100 CC0 SFX",
+  "url": "https://opengameart.org/content/100-cc0-sfx",
+  "what": "100 general game sound effects by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sfx_prev_0.ogg.png"
+ },
+ {
+  "name": "100 CC0 SFX #2",
+  "url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "what": "Second collection of 100 general game sounds by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sfx100v2_prev.ogg.png"
+ },
+ {
+  "name": "100+ Game Sound Effects",
+  "url": "https://opengameart.org/content/100-plus-game-sound-effects-wavoggm4a",
+  "what": "General arcade, action and platformer sounds by Damaged Panda",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/GAME%20SOUND%20FX.mp3.png"
+ },
+ {
+  "name": "11 Male Human Pain and Death Sounds",
+  "url": "https://opengameart.org/content/11-male-human-paindeath-sounds",
+  "what": "Male character hurt, grunt and death vocalizations",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/p_0.mp3.png"
+ },
+ {
+  "name": "20 Sword Sound Effects (Attacks and Clashes)",
+  "url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+  "what": "Sword swings, blade clashes and metallic hits by StarNinjas",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sword_preview_1.ogg.png"
+ },
+ {
+  "name": "35 Wooden Cracks, Hits and Destructions",
+  "url": "https://opengameart.org/content/35-wooden-crackshitsdestructions",
+  "what": "Wood impacts, splinters and breaking foley by independent.nu",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/wood.mp3.png"
+ },
+ {
+  "name": "50 CC0 Retro Synth SFX",
+  "url": "https://opengameart.org/content/50-cc0-retro-synth-sfx",
+  "what": "50 retro synth and arcade sound effects by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/retro_sfx_prev.ogg.png"
+ },
+ {
+  "name": "50 CC0 Sci-Fi SFX",
+  "url": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+  "what": "50 sci-fi lasers, engines and futuristic sounds by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sci-fi-prev.ogg.png"
+ },
+ {
+  "name": "75 CC0 Breaking, Falling and Hit SFX",
+  "url": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+  "what": "75 impacts, crashes, falls and breakage sounds by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/bfh1_prev.ogg.png"
+ },
+ {
+  "name": "8 Magic Attacks",
+  "url": "https://opengameart.org/content/8-magic-attacks",
+  "what": "Fantasy magic attack sound effects by Leohpaz",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/04_fire_explosion_04_medium.ogg.png"
+ },
+ {
+  "name": "8-bit Sound Effect Pack",
+  "url": "https://opengameart.org/content/8-bit-sound-effect-pack",
+  "what": "Retro 8-bit jumps, coins, hits and arcade sounds",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/RetroSounds.mp3.png"
+ },
+ {
+  "name": "8-Bit Sound Effects Library",
+  "url": "https://opengameart.org/content/8-bit-sound-effects-library",
+  "what": "Retro 8-bit jumps, hits, menus and pickups by Little Robot Sound Factory",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/8-Bit%20Sample.mp3.png"
+ },
+ {
+  "name": "80 CC0 Creature SFX",
+  "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+  "what": "80 creature vocalizations, growls and monster noises by rubberduck",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/creatures_sfx_prev_0.ogg.png"
+ },
+ {
+  "name": "8bit-sfx",
+  "url": "https://github.com/cportka/8bit-sfx",
+  "what": "Open-source synthesized 8-bit chiptune sound effects library",
+  "license": "Free",
+  "category": "Sound effects",
+  "image": "https://opengraph.githubassets.com/0ae6cec28c76a6061c24c9843ef90aa8702ccd1bb28ad0179a1a244ec1bc09f1/cportka/8bit-sfx"
+ },
+ {
+  "name": "99Sounds",
+  "url": "https://99sounds.org/",
+  "what": "Curated sci-fi, cinematic, foley and ambient sound design packs",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Adobe Audition Sound Effects",
+  "url": "https://www.adobe.com/products/audition/offers/AdobeAuditionDLCSFX.html",
+  "what": "Thousands of uncompressed WAV foley, footsteps, ambience and UI sounds",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": "https://www.adobe.com/products/audition/offers/media_1bea861ea1ef405b44f72dc809388b23fa45a1c38.png?width=1200&#x26;format=pjpg&#x26;optimize=medium"
+ },
+ {
+  "name": "BBC Sound Effects",
+  "url": "https://sound-effects.bbcrewind.co.uk/",
+  "what": "Over 33,000 archive field recordings and everyday sound effects",
+  "license": "Free, non-commercial",
+  "category": "Sound effects",
+  "image": "https://ichef.bbci.co.uk/images/ic/480xn/p0btcpk0.png"
+ },
+ {
+  "name": "BigSoundBank",
+  "url": "https://bigsoundbank.com/",
+  "what": "Foley, nature, animals, vehicles and everyday sound recordings",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "blip8 sounds",
+  "url": "https://sindriax.itch.io/blip8-sounds",
+  "what": "181 synthesized 8-bit chiptune sound effects",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzI5MjY5MDMyLnBuZw==/original/JBv8eB.png"
+ },
+ {
+  "name": "Cici Fyre Bright Female Voice Clips",
+  "url": "https://cicifyre.itch.io/free-voice-clips-pack-bright-female",
+  "what": "Bright female character voice reactions, laughs and greetings",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzE5ODQ2MjYucG5n/original/9q2FbX.png"
+ },
+ {
+  "name": "Cici Fyre RPG Voice Starter Pack",
+  "url": "https://cicifyre.itch.io/rpg-voice-starter-pack",
+  "what": "RPG combat grunts, magic chants and vocal cues",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzIwNDgxMDUucG5n/original/CALs2T.png"
+ },
+ {
+  "name": "ColorAlpha 50 Menu Interface SFX",
+  "url": "https://coloralpha.itch.io/50-menu-interface-sfx",
+  "what": "50 UI button, hover, confirm and menu navigation sounds",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzg5MTgwMDEucG5n/original/xLpmsH.png"
+ },
+ {
+  "name": "Door Open, Door Close Set",
+  "url": "https://opengameart.org/content/door-open-door-close-set",
+  "what": "Recorded door opening and closing foley by qubodup",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montage-sfx-20121116%40113925.ogg.png"
+ },
+ {
+  "name": "Fantasy Sound Effects Library",
+  "url": "https://opengameart.org/content/fantasy-sound-effects-library",
+  "what": "Fantasy spells, creatures, traps and RPG sounds by Little Robot Sound Factory",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Fantasy%20Sample.mp3.png"
+ },
+ {
+  "name": "Fantozzi's Footsteps (Grass, Sand, Stone)",
+  "url": "https://opengameart.org/content/fantozzis-footsteps-grasssand-stone",
+  "what": "Outdoor footstep recordings on grass, sand and stone",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/fallfantozi.ogg.png"
+ },
+ {
+  "name": "Footsteps on Different Surfaces",
+  "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+  "what": "Walking and running footsteps across wood, gravel, stone and dirt",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/preview_43.ogg.png"
+ },
+ {
+  "name": "Free To Use Sounds",
+  "url": "https://www.freetousesounds.com/",
+  "what": "Field recordings, cityscapes and nature ambiences (selected free packs)",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "http://static1.squarespace.com/static/65cee41ba1eea5083618a177/t/67cfcc682d078e3282591785/1781242164480/Free+to+Use+Sounds+-+All+in+One+Bundle.jpg?format=1500w"
+ },
+ {
+  "name": "GameSounds.xyz",
+  "url": "https://gamesounds.xyz/",
+  "what": "Searchable browser for Sonniss GDC and other royalty-free game sound packs",
+  "license": "Varies",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Ghosthack Free Sample Packs",
+  "url": "https://www.ghosthack.de/free_sample_packs/",
+  "what": "Free cinematic impacts, risers, foley and sci-fi sound packs",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": "https://www.ghosthack.de/media/81/4e/c1/1793639479/gh-logo.png"
+ },
+ {
+  "name": "Horror Sound Effects Library",
+  "url": "https://opengameart.org/content/horror-sound-effects-library",
+  "what": "Eerie stingers, drones and horror foley by Little Robot Sound Factory",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Horror%20Sample.mp3.png"
+ },
+ {
+  "name": "Hove Audio Free Sci-Fi UI SFX Pack",
+  "url": "https://hoveaudio.itch.io/free-sci-fi-ui-sound-effects-pack",
+  "what": "Futuristic sci-fi HUD beeps, alerts and interface clicks",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzE2OTQ5ODIwLnBuZw==/original/P7YmuZ.png"
+ },
+ {
+  "name": "Hove Audio Lightning Magic SFX (Free)",
+  "url": "https://hoveaudio.itch.io/lightning-magic-sound-effects-pack-free-version",
+  "what": "Electric spell casts, thunder cracks and magic zaps",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzE2OTQ5NDI0LnBuZw==/original/hS1oh4.png"
+ },
+ {
+  "name": "Hove Audio Sword Combat SFX (Free)",
+  "url": "https://hoveaudio.itch.io/sword-combat-sound-effects-pack-free-version",
+  "what": "Sword swings, blade clashes and melee hit sound effects",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzE2OTUwMDg3LnBuZw==/original/E2tNK%2F.png"
+ },
+ {
+  "name": "Interface Sounds Starter Pack",
+  "url": "https://opengameart.org/content/interface-sounds-starter-pack",
+  "what": "Menu clicks, switches and interface cues by p0ss",
+  "license": "CC BY-SA, credit required",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/interfaceprev.mp3.png"
+ },
+ {
+  "name": "Inventory Sound Effects",
+  "url": "https://opengameart.org/content/inventory-sound-effects",
+  "what": "Coins, potions, armor, bags and item handling sounds by artisticdude",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montageAudio-20120408%40143359.mp3.png"
+ },
+ {
+  "name": "Krotos Free Sound Effects",
+  "url": "https://www.krotosaudio.com/free-krotos-sound-effects/",
+  "what": "Free cinematic, weapon and monster sound packs (newsletter signup)",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Lasers and Beams",
+  "url": "https://opengameart.org/content/lasers-and-beams",
+  "what": "Sci-fi laser shots and energy beam sounds by Rawdanitsu",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/preview_122.png"
+ },
+ {
+  "name": "Level Up, Power Up, Coin Get (13 Sounds)",
+  "url": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+  "what": "Short pickup, coin and power-up jingles",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/SoundPack01-Preview.mp3.png"
+ },
+ {
+  "name": "Library of Game Sounds",
+  "url": "https://opengameart.org/content/library-of-game-sounds",
+  "what": "Community compiled collection of general game sound effects",
+  "license": "Varies",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Magic SFX: Spells, Sparkles, Teleports & Portals",
+  "url": "https://qvantor.itch.io/magic-sfx-spells-sparkles-teleports-portals",
+  "what": "21 synthesized magic spells, sparkles and teleport sounds",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzMyNDM5MTc5LnBuZw==/original/VRw0fe.png"
+ },
+ {
+  "name": "Mayra Free Footsteps Sound Effects",
+  "url": "https://mayragandra.itch.io/free-footsteps-sound-effects",
+  "what": "Footstep foley across common indoor and outdoor surfaces",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzM3MTg4MDgucG5n/original/8in7e1.png"
+ },
+ {
+  "name": "Monster Sound Effects 2",
+  "url": "https://opengameart.org/content/monster-sound-effects-2",
+  "what": "Additional monster growls, screeches and vocalizations by Ogrebane",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/monster2.mp3.png"
+ },
+ {
+  "name": "Monster Sound Pack Volume 1",
+  "url": "https://opengameart.org/content/monster-sound-pack-volume-1",
+  "what": "Monster roars, growls and attack sounds by Ogrebane",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/mon.mp3.png"
+ },
+ {
+  "name": "NASA on SoundCloud",
+  "url": "https://soundcloud.com/nasa",
+  "what": "Downloadable spaceflight, launch and mission audio clips",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://i1.sndcdn.com/avatars-JUvAAPvAA86fmbVE-SH0i6g-t500x500.jpg"
+ },
+ {
+  "name": "NES 8-Bit Sound Effects",
+  "url": "https://opengameart.org/content/nes-8-bit-sound-effects",
+  "what": "NES chip sound effects by shiru8bit",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/preview_21.mp3.png"
+ },
+ {
+  "name": "Nox Sound Essentials Series",
+  "url": "https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound",
+  "what": "Over 1,600 field-recorded foley, impact, UI and environment sounds",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzEwMDE4ODE0LnBuZw==/original/qgHruN.png"
+ },
+ {
+  "name": "ObsydianX Horror SFX Volume 1",
+  "url": "https://obsydianx.itch.io/horror-sfx-volume-1",
+  "what": "Dark drones, stingers and retro horror sound effects",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1hZ2UvMjg5MDE5LzE0MDk5MjAuZ2lm/original/eU2C9d.gif"
+ },
+ {
+  "name": "ObsydianX Interface SFX Pack 1",
+  "url": "https://obsydianx.itch.io/interface-sfx-pack-1",
+  "what": "Retro and clean menu clicks, selections and UI cues",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzE5OTM0OTQuZ2lm/original/aCJftb.gif"
+ },
+ {
+  "name": "Orange Free Sounds",
+  "url": "https://www.orangefreesounds.com/",
+  "what": "General sound effects, ambience and audio clips",
+  "license": "Varies",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "PacDV Free Sound Effects",
+  "url": "https://www.pacdv.com/sounds/",
+  "what": "Interface, mechanical, ambience and everyday foley clips",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "plinkfx",
+  "url": "https://github.com/maximilianfeix/plinkfx",
+  "what": "300 procedural game sound effects with CLI WAV and OGG export",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengraph.githubassets.com/e66ea6f9fcb3951376cbd2a7ed2aa52164ada0b82fa8088aa6802116269f5b07/maximilianfeix/plinkfx"
+ },
+ {
+  "name": "Pro Sound Effects Core Free Sampler",
+  "url": "https://hello.prosoundeffects.com/core-free-sampler",
+  "what": "Free sampler of film and game sound effects",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": "https://hello.prosoundeffects.com/hubfs/CORE%206%20Free%20Sampler_Share.png"
+ },
+ {
+  "name": "PSX Ambient Pack",
+  "url": "https://captnphantom.itch.io/psx-ambient-pack",
+  "what": "Retro PS1-style atmospheric and liminal ambient loops",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzI5MTk0NjE0LnBuZw==/original/MOi0Xm.png"
+ },
+ {
+  "name": "Punches, Hits, Swords and Squishes",
+  "url": "https://opengameart.org/content/punches-hits-swords-and-squishes",
+  "what": "Melee punches, blade hits and wet impacts by Socapex",
+  "license": "CC BY-SA, credit required",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Socapex%20-%20Evol%20Online%20all.mp3.png"
+ },
+ {
+  "name": "Retro 8-Bit SFX Pack (380 Sounds)",
+  "url": "https://alfa-afdas.itch.io/retro-8-bit-sfx-pack-380-chiptune-sound-effects-cc0",
+  "what": "380 synthesized retro platformer, shooter and UI sound effects",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzMwNTA4MTk3LnBuZw==/original/tCzQFj.png"
+ },
+ {
+  "name": "RPG Sound Pack",
+  "url": "https://opengameart.org/content/rpg-sound-pack",
+  "what": "Fantasy RPG combat, interface, spell and item sounds by artisticdude",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montageAudio-20120206%40223055.mp3.png"
+ },
+ {
+  "name": "SampleSwap",
+  "url": "https://sampleswap.org/",
+  "what": "Community collection of sound effects, field recordings and samples",
+  "license": "Varies",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Sci-Fi Sound Effects Library",
+  "url": "https://opengameart.org/content/sci-fi-sound-effects-library",
+  "what": "Lasers, explosions, alarms and computer sounds by Little Robot Sound Factory",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Sci-Fi%20Sample.mp3.png"
+ },
+ {
+  "name": "sfx-kit",
+  "url": "https://github.com/wyzowl/sfx-kit",
+  "what": "320 original UI, animation and transition sound effects",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengraph.githubassets.com/77313b5d5a55653c10fa27a7caef88ea0ee6d901b768a749a3456afcd17e65a6/wyzowl/sfx-kit"
+ },
+ {
+  "name": "SoundBible",
+  "url": "https://soundbible.com/",
+  "what": "Community sound clips covering animals, weapons, cartoons and foley",
+  "license": "Varies",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "SoundEffects+",
+  "url": "https://www.soundeffectsplus.com/",
+  "what": "Free foley, UI, mechanical and everyday sound effects",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "SoundJay",
+  "url": "https://www.soundjay.com/",
+  "what": "Everyday foley, button clicks, mechanical and nature sounds",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Soundly",
+  "url": "https://getsoundly.com/",
+  "what": "Sound effects desktop browser with a free cloud library",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": "https://getsoundly.com/images/photos/soundlyhero.jpg"
+ },
+ {
+  "name": "Spell Sounds Starter Pack",
+  "url": "https://opengameart.org/content/spell-sounds-starter-pack",
+  "what": "Fantasy spell casts and magical impacts by p0ss",
+  "license": "CC BY-SA, credit required",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/spellspreview.mp3.png"
+ },
+ {
+  "name": "Swishes Sound Pack",
+  "url": "https://opengameart.org/content/swishes-sound-pack",
+  "what": "Melee weapon swings and air whooshes by artisticdude",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/swishprev.mp3.png"
+ },
+ {
+  "name": "Sword Fighter SFX Vol. 1",
+  "url": "https://crevient.itch.io/sfx-focus-package-vol1-sword-fighter",
+  "what": "Sword slashes, parries, guards and fighter footsteps",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzI2NDA4MjYzLnBuZw==/original/%2FFxeZ5.png"
+ },
+ {
+  "name": "The Free Firearm Sound Library",
+  "url": "https://opengameart.org/content/the-free-firearm-sound-library",
+  "what": "Recorded gunshots, reloads and firearm mechanical foley",
+  "license": "CC0",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/ak47.ogg.png"
+ },
+ {
+  "name": "Tim Beek Casual SoundFX Pack",
+  "url": "https://timbeek.itch.io/casual-soundfx-pack",
+  "what": "Casual and puzzle game clicks, pops, chimes and rewards",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzI3NzUzODQucG5n/original/fo%2BEyS.png"
+ },
+ {
+  "name": "TomMusic Free Fantasy 200 SFX Pack",
+  "url": "https://tommusic.itch.io/free-fantasy-200-sfx-pack",
+  "what": "200 fantasy combat, magic, foley and RPG sound effects",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": "https://img.itch.zone/aW1nLzEyODU5MjYzLnBuZw==/original/Yw2Mv0.png"
+ },
+ {
+  "name": "UI Sound Effects Library",
+  "url": "https://opengameart.org/content/ui-sound-effects-library",
+  "what": "Interface clicks, hovers, alerts and menu cues by Little Robot Sound Factory",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/UI%20Demo.mp3.png"
+ },
+ {
+  "name": "Uppbeat SFX",
+  "url": "https://uppbeat.io/sfx",
+  "what": "Game and video sound effects with a credit-required free tier",
+  "license": "Check page",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "VOiD1 Gaming HALFTONE SFX Pack Lite",
+  "url": "https://void1gaming.itch.io/halftone-sound-effects-pack-lite",
+  "what": "Retro arcade, UI, weapon and pickup sound effects",
+  "license": "Free, no redistribution",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Wikimedia Commons Sound Effects",
+  "url": "https://commons.wikimedia.org/wiki/Category:Sound_effects",
+  "what": "Openly licensed sound effects uploaded by the Wikimedia community",
+  "license": "Varies",
+  "category": "Sound effects",
+  "image": null
+ },
+ {
+  "name": "Zombies Sound Pack",
+  "url": "https://opengameart.org/content/zombies-sound-pack",
+  "what": "Zombie groans, bites and vocalizations by artisticdude",
+  "license": "CC0",
+  "category": "Sound effects",
   "image": null
  },
  {
@@ -756,8 +3843,7 @@
   "what": "Hundreds of tracks in every mood",
   "license": "CC BY",
   "category": "Music",
-  "image": null,
-  "thumb": "thumbs/incompetech-kevin-macleod.jpg"
+  "image": null
  },
  {
   "name": "Free Music Archive",
@@ -775,6 +3861,334 @@
   "category": "Music",
   "image": "https://img.itch.zone/aW1nLzU2MjEzNjAucG5n/original/SIsUZ%2F.png",
   "thumb": "thumbs/free-action-music-pack.jpg"
+ },
+ {
+  "name": "16-Bit Fantasy and Adventure Music Pack",
+  "url": "https://xdeviruchi.itch.io/16-bit-fantasy-adventure-music-pack",
+  "what": "SNES-style RPG and adventure tracks by xDeviruchi",
+  "license": "Free, no redistribution",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "16-Bit Starter Pack (Bit By Bit Sound)",
+  "url": "https://bit-by-bit-sound.itch.io/16-bit-starter-pack",
+  "what": "Retro 16-bit tracks by Bert Cole",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "4 Chiptunes (Adventure)",
+  "url": "https://opengameart.org/content/4-chiptunes-adventure",
+  "what": "Four loopable retro adventure tracks by Juhani Junkala",
+  "license": "CC0",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "5 Chiptunes (Action)",
+  "url": "https://opengameart.org/content/5-chiptunes-action",
+  "what": "Five fast-paced 8-bit action loops by Juhani Junkala",
+  "license": "CC0",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "8 Free Horror Chiptune Tracks",
+  "url": "https://lentikula.itch.io/8-free-horror-chiptune-tracks-loopable",
+  "what": "Eight loopable spooky chiptune tracks by lentikula",
+  "license": "CC0",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "8-Bit Fantasy and Adventure Music Pack",
+  "url": "https://xdeviruchi.itch.io/8-bit-fantasy-adventure-music-pack",
+  "what": "NES-style fantasy exploration and battle loops by xDeviruchi",
+  "license": "CC BY-SA, credit required",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "A Journey To Remember (Cyberleaf Studio)",
+  "url": "https://cyberleaf.itch.io/a-journey-to-remember",
+  "what": "Orchestral adventure music kit by Andrea Baroni",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Alkakrab",
+  "url": "https://alkakrab.itch.io",
+  "what": "Fantasy RPG, sci-fi, cozy and piano free music packs",
+  "license": "Check page",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzMxNzc1MzQ1LnBuZw==/508x254%23b/QQh1gF.png"
+ },
+ {
+  "name": "BoxCat Games",
+  "url": "https://boxcat.bandcamp.com",
+  "what": "Upbeat electronic and retro game soundtracks",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "ccMixter",
+  "url": "https://dig.ccmixter.org",
+  "what": "Community music and instrumental loops under Creative Commons",
+  "license": "Varies",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Chosic free music",
+  "url": "https://www.chosic.com/free-music/all/",
+  "what": "Searchable background music catalog with license filters",
+  "license": "Varies",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "CreatorChords (Alexander Nakarada)",
+  "url": "https://creatorchords.com",
+  "what": "Fantasy, medieval, folk, metal and cinematic game tracks",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://d19p7hqu4j8vx0.cloudfront.net/media/images/Screenshot_2026-05-29_at_17.33.21.original.png"
+ },
+ {
+  "name": "Darren Curtis Music",
+  "url": "https://www.darrencurtismusic.com",
+  "what": "Horror, fantasy, medieval and orchestral background tracks",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "DavidKBD",
+  "url": "https://davidkbd.itch.io",
+  "what": "Synthwave, metal, dungeon and cosmic game music packs",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzMzNTM1NjMyLnBuZw==/508x254%23b/tpdLNm.png"
+ },
+ {
+  "name": "Eric Skiff: Resistor Anthems",
+  "url": "https://ericskiff.com/music/",
+  "what": "Upbeat 8-bit chiptune tracks for retro games",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Free Stock Music",
+  "url": "https://www.free-stock-music.com",
+  "what": "Curated library of Creative Commons tracks by independent composers",
+  "license": "Varies",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Helton Yan",
+  "url": "https://heltonyan.itch.io",
+  "what": "Sci-fi horror, dark ambient and pixel RPG music packs",
+  "license": "Check page",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzIxMzQ2MjIyLnBuZw==/508x254%23b/WXi%2BSR.png"
+ },
+ {
+  "name": "High Quality 16-bit RPG Music",
+  "url": "https://hydrogene.itch.io/high-quality-16-bit-music",
+  "what": "Twenty-eight SNES-style RPG tracks by HydroGene",
+  "license": "CC0",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzIxMzM4Mjc5LnBuZw==/original/FdWOOR.png"
+ },
+ {
+  "name": "JDSherbert",
+  "url": "https://jdsherbert.itch.io",
+  "what": "Ambient, minigame and nostalgia game music packs",
+  "license": "Check page",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzMyNzAzMzg1LnBuZw==/508x254%23b/ykG6zN.png"
+ },
+ {
+  "name": "Kenney Music Jingles",
+  "url": "https://kenney.nl/assets/music-jingles",
+  "what": "Short musical stingers and jingles for game events and menus",
+  "license": "CC0",
+  "category": "Music",
+  "image": "https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png"
+ },
+ {
+  "name": "Leohpaz Space Music Pack",
+  "url": "https://leohpaz.itch.io/space-music-pack",
+  "what": "Ambient and electronic tracks for sci-fi and space games",
+  "license": "Free, no redistribution",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzYzMzU4NjAuanBn/original/GNTxIX.jpg"
+ },
+ {
+  "name": "Loyalty Freak Music",
+  "url": "https://loyaltyfreakmusic.com",
+  "what": "Electronic, chiptune, upbeat and quirky music catalog",
+  "license": "Check page",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzIzMjMyODg0LmdpZg==/original/HOkPaL.gif"
+ },
+ {
+  "name": "Musopen",
+  "url": "https://musopen.org/music/",
+  "what": "Public domain classical and orchestral recordings",
+  "license": "Check page",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "NES Shooter Music",
+  "url": "https://opengameart.org/content/nes-shooter-music-5-tracks-3-jingles",
+  "what": "Five NES shoot-em-up tracks and three jingles by SketchyLogic",
+  "license": "CC0",
+  "category": "Music",
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Boss.ogg.png"
+ },
+ {
+  "name": "Not Jam Music Pack",
+  "url": "https://not-jam.itch.io/not-jam-music-pack",
+  "what": "Chiptune loops made for game jams and indie games",
+  "license": "CC0",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzg0NzE0MzQucG5n/original/FRe8pD.png"
+ },
+ {
+  "name": "Patrick de Arteaga",
+  "url": "https://patrickdearteaga.com/royalty-free-music/",
+  "what": "Loopable arcade, chiptune, RPG and action music",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://patrickdearteaga.com/wp-content/uploads/2018/06/woman-sound-silence-1.jpg"
+ },
+ {
+  "name": "PeriTune",
+  "url": "https://peritune.com",
+  "what": "Orchestral, fantasy, folk, gothic and battle game tracks",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://peritune.com/wp-content/themes/affinger/images/no-img.png"
+ },
+ {
+  "name": "Pixabay Music",
+  "url": "https://pixabay.com/music/",
+  "what": "Large searchable library of music across many genres",
+  "license": "Free, no redistribution",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "PlayOnLoop",
+  "url": "https://www.playonloop.com",
+  "what": "Short seamless music loops for menus, action and casual games",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://www.playonloop.com/wp-content/uploads/2018/06/ico-music-catalog.png"
+ },
+ {
+  "name": "Rolemusic",
+  "url": "https://freemusicarchive.org/music/Rolemusic/",
+  "what": "Retro chiptune and tracker albums for arcade and platformer games",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "RPG Orchestral Essentials",
+  "url": "https://opengameart.org/content/rpg-orchestral-essentials",
+  "what": "Orchestral RPG themes for exploration, towns and battles",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Scott Buckley",
+  "url": "https://www.scottbuckley.com.au/library/",
+  "what": "Cinematic, orchestral, ambient and dramatic music library",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Silverman Sound Studios",
+  "url": "https://www.silvermansound.com/free-music",
+  "what": "Royalty-free tracks across cinematic, jazz, rock and ambient styles",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Tabletop Audio",
+  "url": "https://tabletopaudio.com",
+  "what": "Ten-minute ambient and orchestral soundscapes for fantasy and sci-fi",
+  "license": "Free, non-commercial",
+  "category": "Music",
+  "image": "https://images.tabletopaudio.com/og_tta_main_2a.jpg"
+ },
+ {
+  "name": "TeknoAXE",
+  "url": "https://teknoaxe.com",
+  "what": "Large catalog of rock, metal, electronic, synth and orchestral tracks",
+  "license": "CC BY",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "The Game Creator's Pack (Jonathan So)",
+  "url": "https://jonathan-so.itch.io/creatorpack",
+  "what": "Chiptune FamiTracker music and retro game sprites",
+  "license": "CC0",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1hZ2UvMTM5OTY1LzkxMzc2Ny5naWY=/original/xlXQdk.gif"
+ },
+ {
+  "name": "Tim Beek Royalty Free Music Pack",
+  "url": "https://timbeek.itch.io/royalty-free-music-pack",
+  "what": "Multi-genre game music bundle with loopable tracks",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzI3NjAyMDQuanBn/original/V2hhtT.jpg"
+ },
+ {
+  "name": "TomMusic Cyberpunk and Synthwave Pack",
+  "url": "https://tommusic.itch.io/free-cyberpunk-and-synthwave-music-pack-fluorescent-horizons",
+  "what": "Synthwave and cyberpunk tracks for sci-fi games",
+  "license": "Free, no redistribution",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzIzODUzOTEyLnBuZw==/original/h851gI.png"
+ },
+ {
+  "name": "VOiD1 Gaming Free Horror Music Pack",
+  "url": "https://void1gaming.itch.io/free-horror-music-pack",
+  "what": "Tense horror and thriller background music loops",
+  "license": "Check page",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzU4NDEzNzYuanBn/original/PKD0rS.jpg"
+ },
+ {
+  "name": "White Bat Audio (Karl Casey)",
+  "url": "https://whitebataudio.com",
+  "what": "Synthwave, cyberpunk, darksynth and horror tracks",
+  "license": "Check page",
+  "category": "Music",
+  "image": null
+ },
+ {
+  "name": "Yogi (Tronimal)",
+  "url": "https://tronimal.itch.io",
+  "what": "Game Boy music packs and sound effects in UGE and WAV",
+  "license": "CC BY",
+  "category": "Music",
+  "image": "https://img.itch.zone/aW1nLzIwNzk4NTc3LnBuZw==/508x254%23b/a0u%2F7U.png"
  },
  {
   "name": "monogram",
@@ -800,8 +4214,7 @@
   "what": "Pixel and bitmap fonts",
   "license": "Varies",
   "category": "Fonts",
-  "image": null,
-  "thumb": "thumbs/dafont-bitmap-fonts.jpg"
+  "image": null
  },
  {
   "name": "Public Pixel",
@@ -830,6 +4243,238 @@
   "image": null
  },
  {
+  "name": "Ark Pixel Font",
+  "url": "https://github.com/TakWolf/ark-pixel-font",
+  "what": "Pan-CJK open source pixel font in 10px, 12px and 16px sizes",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://repository-images.githubusercontent.com/366474401/2ed92de3-8afc-4217-8a73-dc187f56964a"
+ },
+ {
+  "name": "Collletttivo",
+  "url": "https://www.collletttivo.it",
+  "what": "Open source display and title typefaces",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://www.collletttivo.it/_og/d/c_Homepage%2Cs__rLE742agz2CGP6A.png"
+ },
+ {
+  "name": "Cozette",
+  "url": "https://github.com/slavfox/Cozette",
+  "what": "Crisp bitmap pixel font for UI and terminals",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://repository-images.githubusercontent.com/237546482/f3d13323-e36f-401d-8bc0-f5144d299061"
+ },
+ {
+  "name": "Departure Mono",
+  "url": "https://departuremono.com",
+  "what": "Retro-futuristic monospace pixel font",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://departuremono.com/assets/departure-og.png"
+ },
+ {
+  "name": "Fibberish",
+  "url": "https://caffinate.itch.io/fibberish",
+  "what": "Chunky 7x9 pixel font for UI and speech bubbles",
+  "license": "CC0",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzUzMTQ3MDEucG5n/original/B2X2lg.png"
+ },
+ {
+  "name": "Font End Dev (jeti)",
+  "url": "https://fontenddev.com/fonts",
+  "what": "Over 35 pixel fonts in fantasy, sci-fi and retro styles",
+  "license": "CC BY",
+  "category": "Fonts",
+  "image": null
+ },
+ {
+  "name": "Font Library",
+  "url": "https://fontlibrary.org/",
+  "what": "Directory of libre and open source fonts",
+  "license": "Varies",
+  "category": "Fonts",
+  "image": null
+ },
+ {
+  "name": "Font Squirrel",
+  "url": "https://www.fontsquirrel.com/",
+  "what": "Curated directory of free commercial-use fonts",
+  "license": "Varies",
+  "category": "Fonts",
+  "image": null
+ },
+ {
+  "name": "Fontshare",
+  "url": "https://www.fontshare.com/",
+  "what": "Free display and body typefaces for commercial projects",
+  "license": "Free, no redistribution",
+  "category": "Fonts",
+  "image": "https://www.fontshare.com/assets/images/share.f415a558.jpg"
+ },
+ {
+  "name": "Fusion Pixel Font",
+  "url": "https://github.com/TakWolf/fusion-pixel-font",
+  "what": "Multilingual pixel font in 8px, 10px and 12px sizes",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://repository-images.githubusercontent.com/470222777/b5610ef1-739d-408c-a17f-25517be0c02f"
+ },
+ {
+  "name": "Humble Fonts (Free)",
+  "url": "https://somepx.itch.io/humble-fonts-free",
+  "what": "Free sampler of RPG pixel fonts by somepx",
+  "license": "Check page",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1hZ2UvMjk4NDM1LzE0NTk2OTgucG5n/original/TPt4WH.png"
+ },
+ {
+  "name": "Kenney Fonts",
+  "url": "https://kenney.nl/assets/kenney-fonts",
+  "what": "Pixel and bold display fonts for game UIs",
+  "license": "CC0",
+  "category": "Fonts",
+  "image": "https://kenney.nl/media/pages/assets/kenney-fonts/703183582c-1677661704/preview.png"
+ },
+ {
+  "name": "LanaPixel",
+  "url": "https://opengameart.org/content/lanapixel-localization-friendly-pixel-font",
+  "what": "Localization-friendly pixel font covering Latin, Cyrillic and CJK",
+  "license": "CC BY",
+  "category": "Fonts",
+  "image": null
+ },
+ {
+  "name": "m3x6",
+  "url": "https://managore.itch.io/m3x6",
+  "what": "Compact pixel font for low-resolution games",
+  "license": "Check page",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1hZ2UvODI4MjIvMzg5NDk4LnBuZw==/original/p6k5%2Bb.png"
+ },
+ {
+  "name": "m6x11",
+  "url": "https://managore.itch.io/m6x11",
+  "what": "Chunky readable pixel font for menus and dialogue",
+  "license": "Check page",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1hZ2UvMjk4NzcxLzE0NjE2OTYucG5n/original/w8oXLp.png"
+ },
+ {
+  "name": "Monocraft",
+  "url": "https://github.com/IdreesInc/Monocraft",
+  "what": "Blocky pixel monospace font",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://repository-images.githubusercontent.com/522358431/e9aa5526-8238-4d64-9efe-ca4d2615e229"
+ },
+ {
+  "name": "NB Pixel Font Bundle",
+  "url": "https://nimblebeastscollective.itch.io/nb-pixel-font-bundle",
+  "what": "20 pixel fonts with built-in game icon glyphs",
+  "license": "CC0",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzk5ODg3ODQucG5n/original/gQsfrt.png"
+ },
+ {
+  "name": "NB Pixel Font Bundle 2",
+  "url": "https://nimblebeastscollective.itch.io/nb-pixel-font-bundle-2",
+  "what": "Second bundle of 20 public domain pixel fonts",
+  "license": "CC0",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzk5OTU4OTYucG5n/original/Ybj8ra.png"
+ },
+ {
+  "name": "Not Jam Font Pack",
+  "url": "https://not-jam.itch.io/not-jam-font-pack",
+  "what": "Collection of around 30 pixel fonts in varied styles",
+  "license": "CC0",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzEyODMxNDQzLnBuZw==/original/i807ub.png"
+ },
+ {
+  "name": "Open Foundry",
+  "url": "https://open-foundry.com/",
+  "what": "Curated catalog of open source fonts",
+  "license": "Varies",
+  "category": "Fonts",
+  "image": "https://maas.nbg1.your-objectstorage.com/251202-maas-open-foundry-preview-1200x630.jpg"
+ },
+ {
+  "name": "Peaberry Pixel Font",
+  "url": "https://emhuo.itch.io/peaberry-pixel-font",
+  "what": "Rounded readable pixel font for UI and dialogue",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzc2Njc4MjcucG5n/original/YcEaPE.png"
+ },
+ {
+  "name": "Silver",
+  "url": "https://poppyworks.itch.io/silver",
+  "what": "Multilingual pixel font with embedded controller glyphs",
+  "license": "CC BY",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzM4MTIyMzMuZ2lm/original/a4TT7S.gif"
+ },
+ {
+  "name": "Thaleah",
+  "url": "https://tinyworlds.itch.io/free-pixel-font-thaleah",
+  "what": "Bold fantasy-style pixel display font",
+  "license": "CC BY",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzE4NjU3MjMucG5n/original/l71I0G.png"
+ },
+ {
+  "name": "The League of Moveable Type",
+  "url": "https://www.theleagueofmoveabletype.com/",
+  "what": "Open source display and UI fonts",
+  "license": "Free",
+  "category": "Fonts",
+  "image": "https://www.theleagueofmoveabletype.com/opengraph-image?352406f8afac03ca"
+ },
+ {
+  "name": "The Oldschool PC Font Resource",
+  "url": "https://int10h.org/oldschool-pc-fonts/",
+  "what": "Bitmap fonts from classic DOS and home computers",
+  "license": "CC BY-SA, credit required",
+  "category": "Fonts",
+  "image": null
+ },
+ {
+  "name": "Three Little Bitmap Fonts",
+  "url": "https://opengameart.org/content/three-little-bitmap-fonts",
+  "what": "Three tiny bitmap pixel fonts by Buch",
+  "license": "CC0",
+  "category": "Fonts",
+  "image": "https://opengameart.org/sites/default/files/fonts_preview.png"
+ },
+ {
+  "name": "Uncut",
+  "url": "https://uncut.wtf",
+  "what": "Contemporary open source display and sans fonts",
+  "license": "Varies",
+  "category": "Fonts",
+  "image": null
+ },
+ {
+  "name": "V3X3D",
+  "url": "https://v3x3d.itch.io",
+  "what": "Fantasy, retro and micro pixel font packs",
+  "license": "Check page",
+  "category": "Fonts",
+  "image": "https://img.itch.zone/aW1nLzMzODY1MDI5LnBuZw==/508x254%23b/qZvCel.png"
+ },
+ {
+  "name": "Velvetyne Type Foundry",
+  "url": "https://velvetyne.fr/",
+  "what": "Open source display and stylized typefaces",
+  "license": "Varies",
+  "category": "Fonts",
+  "image": "https://velvetyne.fr/site/templates/img/og.gif"
+ },
+ {
   "name": "ChipTone",
   "url": "https://sfbgames.itch.io/chiptone",
   "what": "Retro sound effect generator, sounds you make are CC0",
@@ -853,8 +4498,7 @@
   "what": "Sound effect generator",
   "license": "Free",
   "category": "Tools to make your own",
-  "image": null,
-  "thumb": "thumbs/bfxr.jpg"
+  "image": null
  },
  {
   "name": "Piskel",
@@ -871,8 +4515,7 @@
   "what": "Desktop pixel art and animation editor",
   "license": "Free, open source",
   "category": "Tools to make your own",
-  "image": null,
-  "thumb": "thumbs/libresprite.jpg"
+  "image": null
  },
  {
   "name": "Tiled",
@@ -918,5 +4561,389 @@
   "category": "Tools to make your own",
   "image": "https://img.itch.zone/aW1nLzU2NDg4NDcucG5n/original/1SWdcO.png",
   "thumb": "thumbs/space-background-generator.jpg"
+ },
+ {
+  "name": "Audacity",
+  "url": "https://www.audacityteam.org",
+  "what": "Open-source audio recorder and editor for sound effects and loops",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://www.audacityteam.org/og-image.png"
+ },
+ {
+  "name": "Azgaar's Fantasy Map Generator",
+  "url": "https://azgaar.github.io/Fantasy-Map-Generator/",
+  "what": "Browser procedural fantasy world and continent map generator",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://azgaar.github.io/Fantasy-Map-Generator/images/preview.png"
+ },
+ {
+  "name": "BeepBox",
+  "url": "https://www.beepbox.co",
+  "what": "Browser chiptune and instrumental loop composer",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "BitFontMaker2",
+  "url": "https://www.pentacom.jp/pentacom/bitfontmaker2/",
+  "what": "Browser bitmap pixel font editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Blender",
+  "url": "https://www.blender.org",
+  "what": "Open-source 3D modeling, sculpting, rigging and animation suite",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Bosca Ceoil Blue",
+  "url": "https://yurisizov.itch.io/boscaceoil-blue",
+  "what": "Open-source remake of the grid-based game music loop maker",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://img.itch.zone/aW1nLzIwMTU4Mjg2LnBuZw==/original/u5MO49.png"
+ },
+ {
+  "name": "Dust3D",
+  "url": "https://dust3d.org",
+  "what": "Open-source 3D modeler with auto-rigging and UV unwrapping",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Effekseer",
+  "url": "https://effekseer.github.io/en/",
+  "what": "Open-source 2D and 3D particle effect editor with engine plugins",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "FamiStudio",
+  "url": "https://famistudio.org",
+  "what": "Open-source NES and Famicom chiptune music editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://famistudio.org/twitter_card.png"
+ },
+ {
+  "name": "FontForge",
+  "url": "https://fontforge.org",
+  "what": "Open-source desktop font editor for outline and bitmap fonts",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Free Texture Packer",
+  "url": "https://github.com/odrick/free-tex-packer",
+  "what": "Open-source sprite sheet and texture atlas packer",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://opengraph.githubassets.com/c358ad817f9de0e04e7c0e28d50f67b24591171be820303688eb4f264fa4c1f0/odrick/free-tex-packer"
+ },
+ {
+  "name": "Furnace",
+  "url": "https://github.com/tildearrow/furnace",
+  "what": "Open-source multi-system chiptune tracker for retro sound chips",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://opengraph.githubassets.com/744b363fcaf7a601d9abe654f7ee0bd6f13d68fc5edb46db3ea0ec8362a362ab/tildearrow/furnace"
+ },
+ {
+  "name": "GIMP",
+  "url": "https://www.gimp.org",
+  "what": "Open-source raster image, sprite and texture editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://www.gimp.org/images/frontpage/wilber-big.png"
+ },
+ {
+  "name": "Goxel",
+  "url": "https://goxel.xyz",
+  "what": "Open-source cross-platform 3D voxel editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "GrafX2",
+  "url": "https://gitlab.com/GrafX2/grafX2",
+  "what": "Classic open-source indexed-color bitmap pixel art editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://gitlab.com/uploads/-/system/project/avatar/2773265/grafx2.png?v=1796295293"
+ },
+ {
+  "name": "GraphicsGale",
+  "url": "https://graphicsgale.com/us/",
+  "what": "Freeware Windows pixel art and frame animation editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "hUGETracker",
+  "url": "https://github.com/SuperDisk/hUGETracker",
+  "what": "Open-source music tracker built for Nintendo Game Boy audio",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://repository-images.githubusercontent.com/137700138/6fc96b80-8a9a-11eb-8b8c-78ce70ba98e3"
+ },
+ {
+  "name": "Inkscape",
+  "url": "https://inkscape.org",
+  "what": "Open-source vector editor for UI, icons and 2D game art",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://media.inkscape.org/static/images/inkscape-og-front.svg"
+ },
+ {
+  "name": "Instant Meshes",
+  "url": "https://github.com/wjakob/instant-meshes",
+  "what": "Open-source automatic quad retopology tool for 3D models",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://opengraph.githubassets.com/e2e61a200e7add8da39bcf1f49a9e85b68eb28f0782afcc81792ce53fea8edb0/wjakob/instant-meshes"
+ },
+ {
+  "name": "Krita",
+  "url": "https://krita.org",
+  "what": "Open-source digital painting and 2D frame-by-frame animation tool",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "LabChirp",
+  "url": "https://labbed.net/software/labchirp/",
+  "what": "Lightweight Windows generator for retro and sci-fi sound effects",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Laigter",
+  "url": "https://azagaya.itch.io/laigter",
+  "what": "Open-source normal, specular and parallax map generator for 2D sprites",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://img.itch.zone/aW1nLzM4MjcwMTcucG5n/original/gtlX9e.png"
+ },
+ {
+  "name": "Leshy SpriteSheet Tool",
+  "url": "https://www.leshylabs.com/apps/sstool/",
+  "what": "Browser sprite sheet packer and atlas generator",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://www.leshylabs.com/images/apps/sstool_big.png"
+ },
+ {
+  "name": "LMMS",
+  "url": "https://lmms.io",
+  "what": "Open-source digital audio workstation for composing game music",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Lospec Pixel Editor",
+  "url": "https://lospec.com/pixel-editor",
+  "what": "Lightweight browser pixel art editor with built-in palettes",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://cdn.lospec.com/static/homepage/pixel-editor.png"
+ },
+ {
+  "name": "MagicaVoxel",
+  "url": "https://ephtracy.github.io",
+  "what": "Free voxel model editor and path-tracing renderer",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Material Maker",
+  "url": "https://www.materialmaker.org",
+  "what": "Open-source node-based procedural PBR texture generator",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://www.materialmaker.org/data/materials/material_61.webp"
+ },
+ {
+  "name": "MeshLab",
+  "url": "https://www.meshlab.net",
+  "what": "Open-source 3D mesh cleaning, decimation and processing tool",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "MilkyTracker",
+  "url": "https://milkytracker.org",
+  "what": "Open-source cross-platform Fasttracker II chiptune tracker",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "MuseScore Studio",
+  "url": "https://musescore.org",
+  "what": "Open-source music notation and orchestral composition software",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "NormalMap-Online",
+  "url": "https://cpetry.github.io/NormalMap-Online/",
+  "what": "Browser generator for normal, displacement, specular and AO maps",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Ogmo Editor 3",
+  "url": "https://ogmo-editor-3.github.io",
+  "what": "Open-source 2D tile and entity level editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://raw.githubusercontent.com/Ogmo-Editor-3/Ogmo-Editor-3.github.io/master/img/cover.png"
+ },
+ {
+  "name": "OpenMPT",
+  "url": "https://openmpt.org",
+  "what": "Open-source Windows module tracker for MOD, XM, S3M and IT files",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://openmpt.org/img/logo256.png"
+ },
+ {
+  "name": "OpenToonz",
+  "url": "https://opentoonz.github.io/e/",
+  "what": "Open-source 2D hand-drawn and cutout animation software",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://opentoonz.github.io/e/img/ogp_e.jpg"
+ },
+ {
+  "name": "Pixelorama",
+  "url": "https://pixelorama.org",
+  "what": "Open-source desktop and browser pixel art and sprite editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://www.pixelorama.org/img/undraw_online.svg"
+ },
+ {
+  "name": "PixiEditor",
+  "url": "https://pixieditor.net",
+  "what": "Open-source 2D pixel, vector and procedural graphics editor",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://pixieditor.net/img/og.png"
+ },
+ {
+  "name": "Pixilart",
+  "url": "https://www.pixilart.com",
+  "what": "Browser pixel art drawing and animation tool",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "rFXGen",
+  "url": "https://raylibtech.itch.io/rfxgen",
+  "what": "Simple retro sound effect generator by raylib technologies",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://img.itch.zone/aW1nLzMzNTc0MTEucG5n/original/qZ0FQJ.png"
+ },
+ {
+  "name": "Sonic Pi",
+  "url": "https://sonic-pi.net",
+  "what": "Open-source live coding synthesizer for electronic music and loops",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://sonic-pi.net/site/media/images/social-card.png"
+ },
+ {
+  "name": "Sprite Fusion",
+  "url": "https://www.spritefusion.com",
+  "what": "Browser 2D tilemap editor with auto-tiling and engine export",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://www.spritefusion.com/images/preview.webp"
+ },
+ {
+  "name": "SunVox",
+  "url": "https://warmplace.ru/soft/sunvox/",
+  "what": "Modular synthesizer and pattern tracker, free on desktop",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Surge XT",
+  "url": "https://surge-synthesizer.github.io",
+  "what": "Open-source hybrid wavetable and FM synthesizer plugin",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "TIC-80",
+  "url": "https://tic80.com",
+  "what": "Open-source fantasy computer with built-in sprite, map and music editors",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "TreeIt",
+  "url": "https://www.evolved-software.com/treeit/treeit",
+  "what": "Free 3D tree and foliage generator with mesh export",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "TrenchBroom",
+  "url": "https://trenchbroom.github.io",
+  "what": "Open-source 3D brush level editor for Quake, Godot and Unity",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "UltraBox",
+  "url": "https://ultraabox.github.io",
+  "what": "BeepBox mod supporting custom samples and extra synths",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://ultraabox.github.io/icon_maskable_192.png"
+ },
+ {
+  "name": "VRoid Studio",
+  "url": "https://vroid.com/en/studio",
+  "what": "Free 3D anime-style character creator with VRM export",
+  "license": "Check page",
+  "category": "Tools to make your own",
+  "image": null
+ },
+ {
+  "name": "Watabou's Procgen Arcana",
+  "url": "https://watabou.github.io",
+  "what": "Browser generators for medieval cities, villages and dungeons",
+  "license": "Free",
+  "category": "Tools to make your own",
+  "image": "https://watabou.github.io/images/twitter_card.jpg"
  }
 ]
