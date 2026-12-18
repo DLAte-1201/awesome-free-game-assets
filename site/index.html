@@ -19,15 +19,19 @@
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 Inter, system-ui, sans-serif; }
   a { color:inherit; }
-  header { padding:48px 20px 24px; text-align:center;
-           background: radial-gradient(ellipse at top, #2b1f4d 0%, var(--bg) 70%); }
-  h1 { font-family:Silkscreen, monospace; font-weight:400; font-size:clamp(28px,5vw,48px); margin:0 0 8px;
-       color:var(--gold); text-shadow:4px 4px 0 #6b3fd1; letter-spacing:1px; }
-  header p { margin:0 auto 20px; max-width:620px; color:var(--muted); }
-  .links { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
-  .btn { font-family:Silkscreen, monospace; text-decoration:none; padding:10px 16px; border:2px solid var(--gold);
-         color:var(--gold); box-shadow:4px 4px 0 #6b3fd1; background:var(--panel); }
-  .btn:hover { transform:translate(-1px,-1px); box-shadow:5px 5px 0 #6b3fd1; }
+  header { max-width:1240px; margin:0 auto; padding:28px 20px 18px; }
+  .top { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+  h1 { font-family:Silkscreen, monospace; font-weight:400; font-size:clamp(26px,4vw,38px); margin:0; color:var(--gold);
+       text-shadow:3px 3px 0 #6b3fd1; line-height:1.1; }
+  .tag { margin:8px 0 0; color:var(--muted); font-size:15px; }
+  nav { display:flex; gap:14px; align-items:center; font-size:14px; }
+  nav a { color:var(--muted); text-decoration:none; }
+  nav a:hover { color:var(--text); }
+  .btn { font-family:Silkscreen, monospace; font-size:12px; padding:8px 12px; border:2px solid var(--gold);
+         color:var(--gold) !important; box-shadow:3px 3px 0 #6b3fd1; }
+  .btn:hover { transform:translate(-1px,-1px); box-shadow:4px 4px 0 #6b3fd1; }
+  .stats { display:flex; gap:22px; margin-top:18px; font-size:13px; color:var(--muted); }
+  .stats b { color:var(--text); font-size:18px; font-weight:600; margin-right:4px; }
   main { max-width:1240px; margin:0 auto; padding:0 20px 60px; }
   .bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:14px 0; border-bottom:2px solid var(--line); }
   .filters { display:grid; grid-template-columns:1fr 190px 170px; gap:8px; }
@@ -58,13 +62,17 @@
 </head>
 <body>
 <header>
-  <h1>Free Game Assets</h1>
-  <p>Hand-checked sprites, tilesets, 3D models, sound, music and fonts from itch.io, GitHub and the web.
-     Every pack shows its license, so you know what you can ship.</p>
-  <div class="links">
-    <a class="btn" href="https://github.com/loocnguyn/awesome-free-game-assets">Star on GitHub</a>
-    <a class="btn" href="https://github.com/loocnguyn/awesome-free-game-assets/blob/main/CONTRIBUTING.md">Add an asset</a>
+  <div class="top">
+    <div>
+      <h1>Free Game Assets</h1>
+      <p class="tag">Free stuff for your game. The license is on every card.</p>
+    </div>
+    <nav>
+      <a href="https://github.com/loocnguyn/awesome-free-game-assets">GitHub</a>
+      <a class="btn" href="https://github.com/loocnguyn/awesome-free-game-assets/blob/main/CONTRIBUTING.md">+ Add a pack</a>
+    </nav>
   </div>
+  <div class="stats" id="stats"></div>
 </header>
 <main>
   <div class="bar">
@@ -129,7 +137,14 @@ let t;
 document.getElementById("q").addEventListener("input", (e) => {
   clearTimeout(t); t = setTimeout(() => { query = e.target.value.trim(); render(); }, 150);
 });
-fetch("assets.json").then((r) => r.json()).then((d) => { all = d; render(); });
+fetch("assets.json").then((r) => r.json()).then((d) => {
+  all = d;
+  const n = (f) => d.filter((a) => f(a.license)).length;
+  document.getElementById("stats").innerHTML = [[d.length, "packs"], [n(LIC[1][1]), "CC0"],
+    [n(LIC[2][1]), "OK for commercial games"], [new Set(d.map((a) => a.category)).size, "categories"]]
+    .map(([v, l]) => `<span><b>${v}</b>${l}</span>`).join("");
+  render();
+});
 </script>
 </body>
 </html>
