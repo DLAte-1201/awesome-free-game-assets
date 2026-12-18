@@ -91,7 +91,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Penusbmic](https://penusbmic.itch.io) | Dark fantasy and sci-fi characters and monsters | Check page |
 | [Elthen](https://elthen.itch.io) | Animated pixel monsters and creatures | Check page |
 | [Clembod](https://clembod.itch.io) | Animated pixel bosses and enemies | Check page |
-| [Ansimuz](https://ansimuz.itch.io) | Gothicvania and other platformer sets with characters and enemies | CC0 on many packs, check page |
+| [Ansimuz](https://ansimuz.itch.io) | Gothicvania and other platformer sets with characters and enemies | Varies |
 | [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | Top down heroes, monsters, tiles, sounds and music in one pack | CC0 |
 | [The Adventurer (female)](https://sscary.itch.io/the-adventurer-female) | Animated side view heroine with attacks | Free, no redistribution |
 | [Elementals: Fire Knight](https://chierit.itch.io/elementals-fire-knight) | Flashy animated fire knight with skill effects | CC BY |
@@ -335,7 +335,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 |---|---|---|
 | [game-icons.net](https://game-icons.net) | Over 4000 vector game icons, recolor online | CC BY |
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack) | Buttons, panels, sliders and more | CC0 |
-| [Lospec palettes](https://lospec.com/palette-list) | Pixel art color palettes to keep a consistent look | Free to use |
+| [Lospec palettes](https://lospec.com/palette-list) | Pixel art color palettes to keep a consistent look | Free |
 | [Complete UI Essential Pack](https://crusenho.itch.io/complete-ui-essential-pack) | Pixel buttons, bars, panels and icons | CC BY |
 | [0x72 DungeonUI](https://0x72.itch.io/dungeonui) | 16x16 pixel dungeon frames, bars and menu panels | CC0 |
 | [100 Glitch Icons](https://opengameart.org/content/100-glitch-icons) | 100 painted fantasy icons and inventory items | CC0 |
@@ -383,7 +383,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | Name | What | License |
 |---|---|---|
 | [Quaternius](https://quaternius.com) | Rigged and animated low poly characters and props | CC0 |
-| [Kay Lousberg (KayKit)](https://kaylousberg.itch.io) | Stylized 3D characters, dungeons and props | CC0 on free packs, check page |
+| [Kay Lousberg (KayKit)](https://kaylousberg.itch.io) | Stylized 3D characters, dungeons and props | Varies |
 | [Poly Haven models](https://polyhaven.com/models) | Photoreal scanned props | CC0 |
 | [Poly Pizza](https://poly.pizza) | Low poly model search | CC0 or CC BY, per model |
 | [Sketchfab free models](https://sketchfab.com/features/free-3d-models) | Huge searchable 3D model library | Varies |
@@ -574,7 +574,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | Name | What | License |
 |---|---|---|
 | [Music Loop Bundle (Abstraction)](https://tallbeard.itch.io/music-loop-bundle) | Dozens of loopable game tracks | CC0 |
-| [Soundimage (Eric Matyas)](https://soundimage.org) | Hundreds of game tracks and loops | Free with credit, check page |
+| [Soundimage (Eric Matyas)](https://soundimage.org) | Hundreds of game tracks and loops | Check page |
 | [OpenGameArt music](https://opengameart.org) | Community game music | Varies |
 | [Incompetech (Kevin MacLeod)](https://incompetech.com/music/royalty-free/) | Hundreds of tracks in every mood | CC BY |
 | [Free Music Archive](https://freemusicarchive.org) | Large library of free music | Varies |
@@ -626,7 +626,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | Name | What | License |
 |---|---|---|
 | [monogram](https://datagoblin.itch.io/monogram) | Monospace pixel font | CC0 |
-| [Google Fonts](https://fonts.google.com) | Over 1500 font families | Open Font License, free |
+| [Google Fonts](https://fonts.google.com) | Over 1500 font families | Free |
 | [DaFont bitmap fonts](https://www.dafont.com/bitmap.php) | Pixel and bitmap fonts | Varies |
 | [Public Pixel](https://ggbot.itch.io/public-pixel-font) | Clean 8x8 pixel font | CC0 |
 | [m5x7](https://managore.itch.io/m5x7) | Small readable pixel font | CC0 |
@@ -668,11 +668,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [ChipTone](https://sfbgames.itch.io/chiptone) | Retro sound effect generator, sounds you make are CC0 | Free |
 | [jsfxr](https://sfxr.me) | Browser sound effect generator | Free |
 | [Bfxr](https://www.bfxr.net) | Sound effect generator | Free |
-| [Piskel](https://www.piskelapp.com) | Browser pixel art and animation editor | Free, open source |
-| [LibreSprite](https://libresprite.github.io) | Desktop pixel art and animation editor | Free, open source |
-| [Tiled](https://www.mapeditor.org) | Tile map editor | Free, open source |
-| [LDtk](https://ldtk.io) | Modern 2D level editor | Free, open source |
-| [Blockbench](https://www.blockbench.net) | Low poly 3D modeling and animation | Free, open source |
+| [Piskel](https://www.piskelapp.com) | Browser pixel art and animation editor | Free |
+| [LibreSprite](https://libresprite.github.io) | Desktop pixel art and animation editor | Free |
+| [Tiled](https://www.mapeditor.org) | Tile map editor | Free |
+| [LDtk](https://ldtk.io) | Modern 2D level editor | Free |
+| [Blockbench](https://www.blockbench.net) | Low poly 3D modeling and animation | Free |
 | [Pixel Planet Generator](https://deep-fold.itch.io/pixel-planet-generator) | Make animated pixel planets in the browser | Free |
 | [Space Background Generator](https://deep-fold.itch.io/space-background-generator) | Make pixel space backgrounds in the browser | Free |
 | [Audacity](https://www.audacityteam.org) | Open-source audio recorder and editor for sound effects and loops | Free |

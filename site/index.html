@@ -93,7 +93,7 @@
 const LIC = [
   ["All licenses", () => true],
   ["CC0", (l) => l.startsWith("CC0")],
-  ["Commercial OK", (l) => !/non-commercial|Check page|Varies|^Free$/.test(l)],
+  ["Commercial OK", (l) => /^(CC0|CC BY|CC BY-SA, credit required|Free, no redistribution|CC0 or CC BY, per model)$/.test(l)],
   ["CC BY", (l) => l.startsWith("CC BY")],
 ];
 const color = (l) => l.startsWith("CC0") ? "var(--cc0)" : l.startsWith("CC BY") ? "var(--by)"
