@@ -3,7 +3,7 @@
 Drops duplicates and dead links. On itch.io pages the "Asset license" field wins over the worker's tag, and a CC0
 claim without proof becomes "Check page". Run: python -I tools/merge_candidates.py
 """
-import concurrent.futures as cf, glob, html, os, re, urllib.request
+import concurrent.futures as cf, glob, html, os, re, time, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROW = re.compile(r"^\| \[(.+?)\]\((https?://[^)\s]+)\) \| (.+?) \| (.+?) \|\s*$")
@@ -13,20 +13,29 @@ TAGS = ["CC0", "CC BY", "CC BY-SA, credit required", "Free, no redistribution", 
 def norm(u):
     return re.sub(r"^https?://(www\.)?", "", u.strip()).rstrip("/").lower()
 
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
 def fetch(url):
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            return r.status, r.read(600_000).decode("utf8", "replace")
-    except urllib.error.HTTPError as e:
-        return e.code, ""
-    except Exception:
-        return 0, ""
+    code = 0
+    for wait in (0, 5, 15, 30):  # itch.io answers 429 to fast clients: retry, never count it as alive
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.status, r.read(600_000).decode("utf8", "replace")
+        except urllib.error.HTTPError as e:
+            code = e.code
+            if code != 429:
+                break
+        except Exception:
+            return 0, ""
+    return code, ""
 
 def check(row):
     name, url, what, tag = row
     code, page = fetch(url)
-    if code == 404 or code == 410:
+    if code in (404, 410, 429):
         return None, f"dead {code}"
     if code == 0:
         return None, "no answer"
@@ -47,6 +56,7 @@ def main():
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf8").read().replace("\r\n", "\n")
     have = {norm(m.group(2)) for m in map(ROW.match, readme.split("\n")) if m}
     sections = re.findall(r"^## (.+)$", readme, re.M)
+    names = {slug(m.group(1)) for m in map(ROW.match, readme.split("\n")) if m}
     todo, seen = {}, set(have)
     for path in sorted(glob.glob(os.path.join(ROOT, "candidates", "*.md"))):
         section = None
@@ -56,16 +66,17 @@ def main():
                 section = h.group(1).strip()
                 continue
             m = ROW.match(line)
-            if not m or section not in sections or norm(m.group(2)) in seen:
+            if not m or section not in sections or norm(m.group(2)) in seen or slug(m.group(1)) in names:
                 continue
             if "\u00b7" in line or re.search(r"spriters-resource|models-resource|sounds-resource", line):
                 continue
             seen.add(norm(m.group(2)))
+            names.add(slug(m.group(1)))
             todo.setdefault(section, []).append(m.groups())
     rows = [(s, r) for s, rs in todo.items() for r in rs]
     print("candidates:", len(rows))
     kept, dropped = {}, 0
-    with cf.ThreadPoolExecutor(16) as ex:
+    with cf.ThreadPoolExecutor(4) as ex:
         for (s, _), (res, why) in zip(rows, ex.map(lambda x: check(x[1]), rows)):
             if res:
                 kept.setdefault(s, []).append(res)
