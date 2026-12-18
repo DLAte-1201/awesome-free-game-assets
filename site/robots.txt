@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awesome-free-game-assets.vercel.app/sitemap.xml

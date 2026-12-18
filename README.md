@@ -4,13 +4,14 @@
 
 **Browse the gallery with previews, search and license filters: [awesome-free-game-assets.vercel.app](https://awesome-free-game-assets.vercel.app)**
 
-A hand-checked list of free game assets from itch.io, GitHub and the wider web: characters, monsters, tilesets,
+A checked list of 600+ free game assets from itch.io, GitHub and the wider web: characters, monsters, tilesets,
 items, effects, 3D models, textures, sound effects, music, fonts and the tools to make your own.
 
 This repo links to the original pages. It does not host anyone's files: most free packs forbid redistribution, and the
 creators deserve the page views. Every entry shows its license, so you know at a glance what you can ship.
 
-Found something good? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request.
+Found something good? [Suggest a pack](https://github.com/loocnguyn/awesome-free-game-assets/issues/new?template=suggest-a-pack.yml) or read [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request.
+New here? Pick a [good first issue](https://github.com/loocnguyn/awesome-free-game-assets/labels/good%20first%20issue).
 
 ## Contents
 
