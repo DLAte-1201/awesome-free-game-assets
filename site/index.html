@@ -30,14 +30,14 @@
   .btn:hover { transform:translate(-1px,-1px); box-shadow:5px 5px 0 #6b3fd1; }
   main { max-width:1240px; margin:0 auto; padding:0 20px 60px; }
   .bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:14px 0; border-bottom:2px solid var(--line); }
-  input { width:100%; padding:12px 14px; background:var(--panel); border:2px solid var(--line); color:var(--text);
+  .filters { display:grid; grid-template-columns:1fr 190px 170px; gap:8px; }
+  @media (max-width:640px) { .filters { grid-template-columns:1fr 1fr; } .filters input { grid-column:1 / -1; } }
+  select { padding:0 12px; height:46px; background:var(--panel); border:2px solid var(--line); color:var(--gold);
+           font:12px Silkscreen, monospace; outline:none; cursor:pointer; }
+  select:focus { border-color:var(--gold); }
+  input { width:100%; height:46px; padding:12px 14px; background:var(--panel); border:2px solid var(--line); color:var(--text);
           font:inherit; outline:none; }
   input:focus { border-color:var(--gold); }
-  .chips { display:flex; gap:6px; margin-top:10px; overflow-x:auto; scrollbar-width:none; }
-  .chips::-webkit-scrollbar { display:none; }
-  .chip { cursor:pointer; padding:5px 10px; border:2px solid var(--line); background:transparent; color:var(--muted);
-          font:12px Silkscreen, monospace; white-space:nowrap; flex:none; }
-  .chip.on { border-color:var(--gold); color:var(--gold); background:#2a2140; }
   .count { color:var(--muted); font-size:13px; margin:14px 0 10px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:16px; }
   .card { display:flex; flex-direction:column; text-decoration:none; background:var(--panel); border:2px solid var(--line);
@@ -68,9 +68,11 @@
 </header>
 <main>
   <div class="bar">
-    <input id="q" type="search" placeholder="Search: knight, dungeon, 8-bit, ui..." aria-label="Search assets">
-    <div class="chips" id="cats"></div>
-    <div class="chips" id="lics"></div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search: knight, dungeon, 8-bit, ui..." aria-label="Search assets">
+      <select id="cats" aria-label="Category"></select>
+      <select id="lics" aria-label="License"></select>
+    </div>
   </div>
   <div class="count" id="count"></div>
   <div class="grid" id="grid"></div>
@@ -89,15 +91,22 @@ const color = (l) => l.startsWith("CC0") ? "var(--cc0)" : l.startsWith("CC BY") 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 let all = [], cat = "All", lic = 0, query = "";
 
-function chips(el, labels, active, onPick) {
-  el.innerHTML = labels.map((l, i) => `<button class="chip${i === active ? " on" : ""}" data-i="${i}">${esc(l)}</button>`).join("");
-  el.onclick = (e) => { const b = e.target.closest(".chip"); if (b) onPick(+b.dataset.i); };
+const SHORT = { "Big libraries": "Libraries", "2D characters and heroes": "Characters", "2D tilesets and environments": "Tilesets",
+  "Effects and particles": "Effects", "Icons and UI": "Icons and UI", "3D models": "3D models", "Textures and HDRIs": "Textures",
+  "Sound effects": "Sound effects", "Music": "Music", "Fonts": "Fonts", "Tools to make your own": "Tools" };
+const short = (c) => SHORT[c] || c;
+function fill(el, labels, active, onPick) {
+  if (!el.options.length) {
+    el.innerHTML = labels.map((l, i) => `<option value="${i}">${esc(l)}</option>`).join("");
+    el.onchange = () => onPick(+el.value);
+  }
+  el.value = active;
 }
 
 function render() {
   const cats = ["All", ...new Set(all.map((a) => a.category))];
-  chips(document.getElementById("cats"), cats, cats.indexOf(cat), (i) => { cat = cats[i]; render(); });
-  chips(document.getElementById("lics"), LIC.map((x) => x[0]), lic, (i) => { lic = i; render(); });
+  fill(document.getElementById("cats"), cats.map((c) => c === "All" ? "All categories" : short(c)), cats.indexOf(cat), (i) => { cat = cats[i]; render(); });
+  fill(document.getElementById("lics"), LIC.map((x) => x[0]), lic, (i) => { lic = i; render(); });
   const q = query.toLowerCase();
   const list = all.filter((a) => (cat === "All" || a.category === cat) && LIC[lic][1](a.license)
     && (!q || `${a.name} ${a.what} ${a.category}`.toLowerCase().includes(q)));
@@ -110,7 +119,7 @@ function render() {
       <div class="body">
         <div class="name">${esc(a.name)}</div>
         <div class="what">${esc(a.what)}</div>
-        <div class="meta"><span class="cat">${esc(a.category)}</span>
+        <div class="meta"><span class="cat">${esc(short(a.category))}</span>
           <span class="lic" style="color:${color(a.license)}">${esc(a.license)}</span></div>
       </div>
     </a>`).join("") : `<div class="empty">Nothing matches. Know a pack? Add it on GitHub.</div>`;
