@@ -515,6 +515,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | Name | What | License |
 |---|---|---|
 | [Kenney audio](https://kenney.nl/assets/category:Audio) | UI clicks, impacts, voices and retro sounds | CC0 |
+| [Awesome Free Game Sounds](https://github.com/loocnguyn/awesome-free-game-sounds) | 120 sounds for menus, combat, magic, footsteps and retro games | CC0 |
 | [512 Sound Effects (8-bit)](https://opengameart.org/content/512-sound-effects-8-bit-style) | Large retro sound pack by Juhani Junkala | CC0 |
 | [Kronbits Free SFX](https://kronbits.itch.io/freesfx) | Retro game sounds | CC0 |
 | [RPG Essentials SFX](https://leohpaz.itch.io/rpg-essentials-sfx-free) | Spells, hits, items and UI for RPGs | Free, no redistribution |
