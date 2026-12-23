@@ -400,6 +400,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Iconito Game Food Icons](https://iconi.to/game-food-icons) | Food icons for cooking, farming and cozy games | Free |
 | [Iconmonstr](https://iconmonstr.com/) | Simple black interface icons | Check page |
 | [Kenney Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack) | Full card deck with backs, chips and dice | CC0 |
+| [World Pixel UI free samples](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker) | Pixel UI samples for Godot 4 and RPG Maker plus 100 icons, AI assisted (script-drawn); free for commercial games | Free, no redistribution |
 
 ## 3D models
 
